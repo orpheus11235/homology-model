@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 280" width="860" height="280" role="img" font-family="Liberation Sans, Arial, Helvetica, sans-serif"><title>Probing: a submodule D is frozen and only a very small network added after it is trained</title><defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.8 L9,5 L0,9.2 z" fill="#5c5c5c"/></marker></defs><rect width="860" height="280" fill="#ffffff"/><rect x="20.0" y="90.0" width="130.0" height="70.0" rx="8" fill="#dcebfb" stroke="#257de0" stroke-width="1.5"/>
+<text x="85.0" y="121.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">any graph</text>
+<text x="85.0" y="139.7" font-size="13" fill="#5c5c5c" text-anchor="middle">random</text>
+<line x1="154.0" y1="125.0" x2="226.0" y2="125.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
+<rect x="230.0" y="70.0" width="190.0" height="110.0" rx="8" fill="#f3f3f1" stroke="#5c5c5c" stroke-width="3"/>
+<text x="325.0" y="108.0" font-size="26" fill="#191919" text-anchor="middle" font-weight="600">D</text>
+<text x="325.0" y="132.0" font-size="13" fill="#191919" text-anchor="middle">taken from the trained</text>
+<text x="325.0" y="149.6" font-size="13" fill="#191919" text-anchor="middle">network, then FROZEN</text>
+<line x1="424.0" y1="125.0" x2="496.0" y2="125.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="460.0" y="113.0" font-size="13" fill="#5c5c5c" text-anchor="middle">output</text>
+<rect x="500.0" y="85.0" width="160.0" height="80.0" rx="8" fill="#fde6da" stroke="#f47230" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="580.0" y="118.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">tiny network</text>
+<text x="580.0" y="142.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">TRAINED</text>
+<line x1="664.0" y1="125.0" x2="706.0" y2="125.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
+<rect x="710.0" y="90.0" width="130.0" height="70.0" rx="8" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
+<text x="775.0" y="121.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_0, H_1</text>
+<text x="775.0" y="139.7" font-size="13" fill="#5c5c5c" text-anchor="middle">of the graph</text>
+<line x1="580.0" y1="250.0" x2="580.0" y2="172.0" stroke="#f47230" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="590.0" y="232.0" font-size="14" fill="#191919" text-anchor="start">training signal stops here: D never changes</text></svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 270" width="860" height="270" role="img" font-family="Liberation Sans, Arial, Helvetica, sans-serif"><title>A hexagon and two triangles have equal counts but different homology</title><defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.8 L9,5 L0,9.2 z" fill="#5c5c5c"/></marker></defs><rect width="860" height="270" fill="#ffffff"/><path d="M218.0,110.0 L184.0,168.9 L116.0,168.9 L82.0,110.0 L116.0,51.1 L184.0,51.1 Z" stroke="#257de0" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="218.0" cy="110.0" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<circle cx="184.0" cy="168.9" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<circle cx="116.0" cy="168.9" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<circle cx="82.0" cy="110.0" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<circle cx="116.0" cy="51.1" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<circle cx="184.0" cy="51.1" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="150.0" y="28.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">hexagon</text>
+<text x="150.0" y="208.0" font-size="14" fill="#5c5c5c" text-anchor="middle">6 vertices, 6 edges</text>
+<text x="150.0" y="234.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_0: 1, H_1: 1</text>
+<path d="M355.0,67.0 L396.6,139.0 L313.4,139.0 Z" stroke="#257de0" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="355.0" cy="67.0" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<circle cx="396.6" cy="139.0" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<circle cx="313.4" cy="139.0" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<path d="M470.0,67.0 L511.6,139.0 L428.4,139.0 Z" stroke="#257de0" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="470.0" cy="67.0" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<circle cx="511.6" cy="139.0" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<circle cx="428.4" cy="139.0" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="412.0" y="28.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">two triangles</text>
+<text x="412.0" y="208.0" font-size="14" fill="#5c5c5c" text-anchor="middle">6 vertices, 6 edges</text>
+<text x="412.0" y="234.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_0: 2, H_1: 2</text>
+<text x="585.0" y="82.0" font-size="14" fill="#5c5c5c" text-anchor="start">The counts are the same, so a network</text>
+<text x="585.0" y="100.9" font-size="14" fill="#5c5c5c" text-anchor="start">that only counts must give both the</text>
+<text x="585.0" y="119.8" font-size="14" fill="#5c5c5c" text-anchor="start">same answer, and gets one wrong.</text>
+<text x="585.0" y="138.7" font-size="14" fill="#5c5c5c" text-anchor="start"></text>
+<text x="585.0" y="157.6" font-size="14" fill="#5c5c5c" text-anchor="start">Test sets built from such look-alikes</text>
+<text x="585.0" y="176.5" font-size="14" fill="#5c5c5c" text-anchor="start">are called “count-matched” here.</text></svg>

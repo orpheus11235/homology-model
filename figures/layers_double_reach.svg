@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 285" width="890" height="285" role="img" font-family="Liberation Sans, Arial, Helvetica, sans-serif"><title>Each layer can at best double how far a vertex sees</title><defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.8 L9,5 L0,9.2 z" fill="#5c5c5c"/></marker></defs><rect width="890" height="285" fill="#ffffff"/><text x="430.0" y="28.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">how far the left-most vertex can see along a path</text>
+<text x="150.0" y="77.0" font-size="14" fill="#5c5c5c" text-anchor="end">start</text>
+<line x1="190.0" y1="72.0" x2="250.0" y2="72.0" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<line x1="250.0" y1="72.0" x2="310.0" y2="72.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="310.0" y1="72.0" x2="370.0" y2="72.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="370.0" y1="72.0" x2="430.0" y2="72.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="430.0" y1="72.0" x2="490.0" y2="72.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="490.0" y1="72.0" x2="550.0" y2="72.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="550.0" y1="72.0" x2="610.0" y2="72.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="610.0" y1="72.0" x2="670.0" y2="72.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="670.0" y1="72.0" x2="730.0" y2="72.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="730.0" y1="72.0" x2="790.0" y2="72.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<circle cx="190.0" cy="72.0" r="9" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<circle cx="250.0" cy="72.0" r="9" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<circle cx="310.0" cy="72.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="370.0" cy="72.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="430.0" cy="72.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="490.0" cy="72.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="550.0" cy="72.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="610.0" cy="72.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="670.0" cy="72.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="730.0" cy="72.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="790.0" cy="72.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<text x="815.0" y="77.0" font-size="14" fill="#191919" text-anchor="start">1 step</text>
+<text x="150.0" y="127.0" font-size="14" fill="#5c5c5c" text-anchor="end">after 1 layer</text>
+<line x1="190.0" y1="122.0" x2="250.0" y2="122.0" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<line x1="250.0" y1="122.0" x2="310.0" y2="122.0" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<line x1="310.0" y1="122.0" x2="370.0" y2="122.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="370.0" y1="122.0" x2="430.0" y2="122.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="430.0" y1="122.0" x2="490.0" y2="122.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="490.0" y1="122.0" x2="550.0" y2="122.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="550.0" y1="122.0" x2="610.0" y2="122.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="610.0" y1="122.0" x2="670.0" y2="122.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="670.0" y1="122.0" x2="730.0" y2="122.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="730.0" y1="122.0" x2="790.0" y2="122.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<circle cx="190.0" cy="122.0" r="9" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<circle cx="250.0" cy="122.0" r="9" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<circle cx="310.0" cy="122.0" r="9" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<circle cx="370.0" cy="122.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="430.0" cy="122.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="490.0" cy="122.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="550.0" cy="122.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="610.0" cy="122.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="670.0" cy="122.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="730.0" cy="122.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="790.0" cy="122.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<text x="815.0" y="127.0" font-size="14" fill="#191919" text-anchor="start">2 steps</text>
+<text x="150.0" y="177.0" font-size="14" fill="#5c5c5c" text-anchor="end">after 2 layers</text>
+<line x1="190.0" y1="172.0" x2="250.0" y2="172.0" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<line x1="250.0" y1="172.0" x2="310.0" y2="172.0" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<line x1="310.0" y1="172.0" x2="370.0" y2="172.0" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<line x1="370.0" y1="172.0" x2="430.0" y2="172.0" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<line x1="430.0" y1="172.0" x2="490.0" y2="172.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="490.0" y1="172.0" x2="550.0" y2="172.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="550.0" y1="172.0" x2="610.0" y2="172.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="610.0" y1="172.0" x2="670.0" y2="172.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="670.0" y1="172.0" x2="730.0" y2="172.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="730.0" y1="172.0" x2="790.0" y2="172.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<circle cx="190.0" cy="172.0" r="9" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<circle cx="250.0" cy="172.0" r="9" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<circle cx="310.0" cy="172.0" r="9" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<circle cx="370.0" cy="172.0" r="9" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<circle cx="430.0" cy="172.0" r="9" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<circle cx="490.0" cy="172.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="550.0" cy="172.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="610.0" cy="172.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="670.0" cy="172.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="730.0" cy="172.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="790.0" cy="172.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<text x="815.0" y="177.0" font-size="14" fill="#191919" text-anchor="start">4 steps</text>
+<text x="150.0" y="227.0" font-size="14" fill="#5c5c5c" text-anchor="end">after 3 layers</text>
+<line x1="190.0" y1="222.0" x2="250.0" y2="222.0" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<line x1="250.0" y1="222.0" x2="310.0" y2="222.0" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<line x1="310.0" y1="222.0" x2="370.0" y2="222.0" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<line x1="370.0" y1="222.0" x2="430.0" y2="222.0" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<line x1="430.0" y1="222.0" x2="490.0" y2="222.0" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<line x1="490.0" y1="222.0" x2="550.0" y2="222.0" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<line x1="550.0" y1="222.0" x2="610.0" y2="222.0" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<line x1="610.0" y1="222.0" x2="670.0" y2="222.0" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<line x1="670.0" y1="222.0" x2="730.0" y2="222.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<line x1="730.0" y1="222.0" x2="790.0" y2="222.0" stroke="#c9c9c9" stroke-width="2" stroke-linecap="round"/>
+<circle cx="190.0" cy="222.0" r="9" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<circle cx="250.0" cy="222.0" r="9" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<circle cx="310.0" cy="222.0" r="9" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<circle cx="370.0" cy="222.0" r="9" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<circle cx="430.0" cy="222.0" r="9" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<circle cx="490.0" cy="222.0" r="9" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<circle cx="550.0" cy="222.0" r="9" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<circle cx="610.0" cy="222.0" r="9" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<circle cx="670.0" cy="222.0" r="9" fill="#257de0" stroke="#257de0" stroke-width="2"/>
+<circle cx="730.0" cy="222.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<circle cx="790.0" cy="222.0" r="9" fill="#ffffff" stroke="#5c5c5c" stroke-width="2"/>
+<text x="815.0" y="227.0" font-size="14" fill="#191919" text-anchor="start">8 steps</text>
+<text x="445.0" y="268.0" font-size="14" fill="#5c5c5c" text-anchor="middle">To tell whether the two ends are connected, the network needs enough layers to see that far.</text></svg>

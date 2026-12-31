@@ -1,0 +1,11 @@
+[blank_fixed_cost0_s19_price] 400 loss 3.488 H0,H1,H2 [0.84, 0.04, 0.41] all 0.020 modules [0, 1, 0] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 0.46 49s
+[blank_fixed_cost0_s19_price] 800 loss 0.441 H0,H1,H2 [0.99, 0.62, 0.99] all 0.610 modules [0, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 106s
+[blank_fixed_cost0_s19_price] 1200 loss 0.076 H0,H1,H2 [0.98, 0.94, 0.97] all 0.940 modules [0, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 153s
+[blank_fixed_cost0_s19_price] 1600 loss 0.099 H0,H1,H2 [1.0, 1.0, 1.0] all 0.997 modules [0, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 189s
+[blank_fixed_cost0_s19_price] 2000 loss 0.001 H0,H1,H2 [1.0, 1.0, 1.0] all 1.000 modules [0, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 221s
+[blank_fixed_cost0_s19_price] 2400 loss 0.007 H0,H1,H2 [1.0, 1.0, 1.0] all 0.997 modules [0, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 257s
+[blank_fixed_cost0_s19_price] 2800 loss 0.000 H0,H1,H2 [1.0, 1.0, 1.0] all 0.997 modules [0, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 287s
+[blank_fixed_cost0_s19_price] 3200 loss 0.000 H0,H1,H2 [1.0, 1.0, 1.0] all 0.997 modules [0, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 328s
+[blank_fixed_cost0_s19_price] 3600 loss 0.002 H0,H1,H2 [1.0, 1.0, 1.0] all 0.997 modules [0, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 397s
+[blank_fixed_cost0_s19_price] 4000 loss 0.000 H0,H1,H2 [1.0, 1.0, 1.0] all 1.000 modules [0, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 440s
+final {'parts': 'blank', 'wiring': 'fixed', 'cost': 0.0, 'seed': 19, 'steps': 8000, 'd': 56, 'pieces': 1, 'commit': 0.5, 'policy_lr': 0.02, 'entropy': 0.05, 'reward': 'own', 'teacher': False, 'own_count': False, 'stop': 4000, 'matched': 0.999, 'H0_H1_H2': [0.9997, 0.999, 0.9993], 'choice': {'m_detect': 0, 'm_h0': 1, 'm_h2': 1, 'h0_nodes': 0, 'h0_joins': 1, 'h0_side': 0, 'h0_minus1': 0, 'h2_nodes': 2, 'h2_joins': 1, 'h2_side': 1, 'h2_minus1': 1, 'formula': 24}, 'distinct_modules': 2, 'wiring_with_perfect_parts': [1.0, 1.0, 1.0], 'recall': {'min': 1.0, 'regular': 1.0, 'saddle': 1.0, 'max': 1.0}, 'seconds': 446}

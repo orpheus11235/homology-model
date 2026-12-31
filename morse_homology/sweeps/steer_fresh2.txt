@@ -1,0 +1,36 @@
+after 2 layers 1/size     +1: mean change H0 +0.05 H1 -0.07 H2 +0.01   H0 moved by exactly +1: 5%
+after 2 layers 1/size     -1: mean change H0 -0.10 H1 +0.06 H2 -0.03   H0 moved by exactly -1: 10%
+after 2 layers neighbours +1: mean change H0 -0.02 H1 +0.17 H2 -0.01   H0 moved by exactly +1: 0%
+after 2 layers neighbours -1: mean change H0 +0.02 H1 -0.15 H2 +0.01   H0 moved by exactly -1: 0%
+after 2 layers random a   +1: mean change H0 +0.00 H1 -0.00 H2 +0.00   H0 moved by exactly +1: 0%
+after 2 layers random a   -1: mean change H0 -0.02 H1 -0.00 H2 -0.01   H0 moved by exactly -1: 2%
+after 2 layers random b   +1: mean change H0 +0.00 H1 -0.00 H2 -0.00   H0 moved by exactly +1: 0%
+after 2 layers random b   -1: mean change H0 -0.00 H1 -0.01 H2 -0.01   H0 moved by exactly -1: 0%
+after 4 layers 1/size     +1: mean change H0 +0.05 H1 -0.02 H2 +0.01   H0 moved by exactly +1: 5%
+after 4 layers 1/size     -1: mean change H0 -0.11 H1 -0.01 H2 -0.03   H0 moved by exactly -1: 11%
+after 4 layers neighbours +1: mean change H0 -0.01 H1 +0.21 H2 -0.01   H0 moved by exactly +1: 0%
+after 4 layers neighbours -1: mean change H0 +0.01 H1 -0.20 H2 +0.00   H0 moved by exactly -1: 0%
+after 4 layers random a   +1: mean change H0 +0.00 H1 +0.00 H2 +0.00   H0 moved by exactly +1: 0%
+after 4 layers random a   -1: mean change H0 -0.01 H1 -0.01 H2 -0.01   H0 moved by exactly -1: 1%
+after 4 layers random b   +1: mean change H0 -0.00 H1 +0.00 H2 -0.00   H0 moved by exactly +1: 0%
+after 4 layers random b   -1: mean change H0 -0.01 H1 -0.01 H2 -0.00   H0 moved by exactly -1: 1%
+after 6 layers 1/size     +1: mean change H0 +0.11 H1 +0.03 H2 +0.02   H0 moved by exactly +1: 11%
+after 6 layers 1/size     -1: mean change H0 -0.26 H1 -0.09 H2 -0.08   H0 moved by exactly -1: 26%
+after 6 layers 1/size     +2: mean change H0 +0.61 H1 +0.08 H2 +0.07   H0 moved by exactly +1: 58%
+after 6 layers 1/size     +4: mean change H0 +1.18 H1 +0.08 H2 +0.31   H0 moved by exactly +1: 53%
+after 6 layers 1/size     -4: mean change H0 -1.26 H1 +0.14 H2 -0.55   H0 moved by exactly -1: 70%
+after 6 layers neighbours +1: mean change H0 -0.02 H1 +0.29 H2 -0.00   H0 moved by exactly +1: 0%
+after 6 layers neighbours -1: mean change H0 +0.01 H1 -0.21 H2 +0.00   H0 moved by exactly -1: 0%
+after 6 layers neighbours +2: mean change H0 -0.07 H1 +0.91 H2 +0.03   H0 moved by exactly +1: 1%
+after 6 layers neighbours +4: mean change H0 +0.20 H1 +1.85 H2 +0.44   H0 moved by exactly +1: 15%
+after 6 layers neighbours -4: mean change H0 +0.05 H1 -1.60 H2 +0.01   H0 moved by exactly -1: 1%
+after 6 layers random a   +1: mean change H0 -0.00 H1 -0.01 H2 +0.00   H0 moved by exactly +1: 0%
+after 6 layers random a   -1: mean change H0 -0.01 H1 +0.00 H2 -0.02   H0 moved by exactly -1: 1%
+after 6 layers random a   +2: mean change H0 -0.01 H1 -0.05 H2 +0.00   H0 moved by exactly +1: 0%
+after 6 layers random a   +4: mean change H0 -0.03 H1 -0.26 H2 +0.10   H0 moved by exactly +1: 1%
+after 6 layers random a   -4: mean change H0 +0.02 H1 +0.29 H2 -0.32   H0 moved by exactly -1: 10%
+after 6 layers random b   +1: mean change H0 -0.00 H1 -0.01 H2 -0.00   H0 moved by exactly +1: 0%
+after 6 layers random b   -1: mean change H0 -0.00 H1 +0.00 H2 -0.00   H0 moved by exactly -1: 0%
+after 6 layers random b   +2: mean change H0 -0.01 H1 -0.03 H2 +0.01   H0 moved by exactly +1: 1%
+after 6 layers random b   +4: mean change H0 +0.62 H1 +0.34 H2 +0.63   H0 moved by exactly +1: 26%
+after 6 layers random b   -4: mean change H0 -0.11 H1 -0.01 H2 -0.38   H0 moved by exactly -1: 11%

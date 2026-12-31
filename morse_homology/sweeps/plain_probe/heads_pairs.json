@@ -1,0 +1,907 @@
+{
+ "nothing": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 1 row all heads": [
+  0.12999999523162842,
+  0.20499999821186066,
+  0.014999999664723873
+ ],
+ "layer 1 row head 1": [
+  0.5149999856948853,
+  0.48500001430511475,
+  0.8299999833106995
+ ],
+ "layer 1 row head 2": [
+  0.8849999904632568,
+  0.75,
+  0.9399999976158142
+ ],
+ "layer 1 row head 3": [
+  0.9150000214576721,
+  0.4300000071525574,
+  0.4099999964237213
+ ],
+ "layer 1 row head 4": [
+  0.1599999964237213,
+  0.41499999165534973,
+  0.5350000262260437
+ ],
+ "layer 1 col all heads": [
+  0.5,
+  0.5049999952316284,
+  0.47999998927116394
+ ],
+ "layer 1 col head 1": [
+  0.9950000047683716,
+  0.9350000023841858,
+  0.8700000047683716
+ ],
+ "layer 1 col head 2": [
+  1.0,
+  0.9200000166893005,
+  1.0
+ ],
+ "layer 1 col head 3": [
+  0.9700000286102295,
+  0.9750000238418579,
+  0.9950000047683716
+ ],
+ "layer 1 col head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 1 diag all heads": [
+  0.9950000047683716,
+  1.0,
+  0.9950000047683716
+ ],
+ "layer 1 diag head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 1 diag head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 1 diag head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 1 diag head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 2 row all heads": [
+  0.8050000071525574,
+  0.26499998569488525,
+  0.7450000047683716
+ ],
+ "layer 2 row head 1": [
+  0.9950000047683716,
+  0.3100000023841858,
+  0.9950000047683716
+ ],
+ "layer 2 row head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 2 row head 3": [
+  1.0,
+  0.4650000035762787,
+  1.0
+ ],
+ "layer 2 row head 4": [
+  0.8999999761581421,
+  0.8299999833106995,
+  0.9049999713897705
+ ],
+ "layer 2 col all heads": [
+  1.0,
+  0.949999988079071,
+  1.0
+ ],
+ "layer 2 col head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 2 col head 2": [
+  1.0,
+  0.9950000047683716,
+  1.0
+ ],
+ "layer 2 col head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 2 col head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 2 diag all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 2 diag head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 2 diag head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 2 diag head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 2 diag head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 3 row all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 3 row head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 3 row head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 3 row head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 3 row head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 3 col all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 3 col head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 3 col head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 3 col head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 3 col head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 3 diag all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 3 diag head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 3 diag head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 3 diag head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 3 diag head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 4 row all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 4 row head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 4 row head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 4 row head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 4 row head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 4 col all heads": [
+  1.0,
+  0.9900000095367432,
+  1.0
+ ],
+ "layer 4 col head 1": [
+  1.0,
+  0.9900000095367432,
+  1.0
+ ],
+ "layer 4 col head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 4 col head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 4 col head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 4 diag all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 4 diag head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 4 diag head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 4 diag head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 4 diag head 4": [
+  1.0,
+  0.9950000047683716,
+  1.0
+ ],
+ "layer 5 row all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 5 row head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 5 row head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 5 row head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 5 row head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 5 col all heads": [
+  1.0,
+  0.9950000047683716,
+  1.0
+ ],
+ "layer 5 col head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 5 col head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 5 col head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 5 col head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 5 diag all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 5 diag head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 5 diag head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 5 diag head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 5 diag head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 6 row all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 6 row head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 6 row head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 6 row head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 6 row head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 6 col all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 6 col head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 6 col head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 6 col head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 6 col head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 6 diag all heads": [
+  1.0,
+  0.9850000143051147,
+  1.0
+ ],
+ "layer 6 diag head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 6 diag head 2": [
+  1.0,
+  0.9850000143051147,
+  1.0
+ ],
+ "layer 6 diag head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 6 diag head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 7 row all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 7 row head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 7 row head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 7 row head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 7 row head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 7 col all heads": [
+  1.0,
+  0.8799999952316284,
+  1.0
+ ],
+ "layer 7 col head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 7 col head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 7 col head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 7 col head 4": [
+  1.0,
+  0.8999999761581421,
+  1.0
+ ],
+ "layer 7 diag all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 7 diag head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 7 diag head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 7 diag head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 7 diag head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 8 row all heads": [
+  1.0,
+  0.9950000047683716,
+  1.0
+ ],
+ "layer 8 row head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 8 row head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 8 row head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 8 row head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 8 col all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 8 col head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 8 col head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 8 col head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 8 col head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 8 diag all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 8 diag head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 8 diag head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 8 diag head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 8 diag head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 9 row all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 9 row head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 9 row head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 9 row head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 9 row head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 9 col all heads": [
+  1.0,
+  0.925000011920929,
+  1.0
+ ],
+ "layer 9 col head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 9 col head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 9 col head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 9 col head 4": [
+  1.0,
+  0.949999988079071,
+  1.0
+ ],
+ "layer 9 diag all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 9 diag head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 9 diag head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 9 diag head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 9 diag head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 10 row all heads": [
+  1.0,
+  0.9950000047683716,
+  1.0
+ ],
+ "layer 10 row head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 10 row head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 10 row head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 10 row head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 10 col all heads": [
+  1.0,
+  0.9800000190734863,
+  1.0
+ ],
+ "layer 10 col head 1": [
+  1.0,
+  0.9950000047683716,
+  1.0
+ ],
+ "layer 10 col head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 10 col head 3": [
+  1.0,
+  0.9950000047683716,
+  1.0
+ ],
+ "layer 10 col head 4": [
+  1.0,
+  0.9950000047683716,
+  1.0
+ ],
+ "layer 10 diag all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 10 diag head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 10 diag head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 10 diag head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 10 diag head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 11 row all heads": [
+  1.0,
+  0.9950000047683716,
+  1.0
+ ],
+ "layer 11 row head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 11 row head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 11 row head 3": [
+  1.0,
+  0.9950000047683716,
+  1.0
+ ],
+ "layer 11 row head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 11 col all heads": [
+  1.0,
+  0.9950000047683716,
+  1.0
+ ],
+ "layer 11 col head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 11 col head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 11 col head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 11 col head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 11 diag all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 11 diag head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 11 diag head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 11 diag head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 11 diag head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 12 row all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 12 row head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 12 row head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 12 row head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 12 row head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 12 col all heads": [
+  1.0,
+  0.9900000095367432,
+  1.0
+ ],
+ "layer 12 col head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 12 col head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 12 col head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 12 col head 4": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 12 diag all heads": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 12 diag head 1": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 12 diag head 2": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 12 diag head 3": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "layer 12 diag head 4": [
+  1.0,
+  1.0,
+  1.0
+ ]
+}

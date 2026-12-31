@@ -1,0 +1,48 @@
+[scratch s0] step 1600 loss 1.7096 soft 0.286 hard 0.0 239s
+[scratch s0] step 3200 loss 1.1321 soft 0.318 hard 0.0 448s
+[scratch s0] step 4800 loss 0.9220 soft 0.494 hard 0.0 654s
+[scratch s0] step 6400 loss 0.9069 soft 0.522 hard 0.0 851s
+[scratch s0] step 8000 loss 0.9197 soft 0.516 hard 0.0 942s
+{
+ "mode": "scratch",
+ "seed": 0,
+ "g": "runs/morse_g_d32_L2_s0.pt",
+ "steps": 8000,
+ "params": 69168,
+ "counts_baseline": 0.461,
+ "relative_weight_change": {
+  "detect": 0.56,
+  "min_g": 1.072,
+  "max_g": 0.521
+ },
+ "hard": 0.0,
+ "soft": 0.5247,
+ "soft_b0_b1_b2": [
+  0.9997,
+  0.7873,
+  0.577
+ ],
+ "detector_recall": {
+  "min": 0.0,
+  "regular": 0.0,
+  "saddle": 0.0,
+  "max": 1.0
+ },
+ "copies_on_random_graphs": {
+  "detect": [
+   0.011,
+   0.0085,
+   0.0008
+  ],
+  "min_g": [
+   0.3708,
+   0.0018,
+   0.0008
+  ],
+  "max_g": [
+   0.22,
+   0.0008,
+   0.0005
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" role="img" font-family="Liberation Sans, Arial, Helvetica, sans-serif"><title>Two correct ways to H_2; the one the network found spoils H_1</title><defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.8 L9,5 L0,9.2 z" fill="#5c5c5c"/></marker></defs><rect width="860" height="440" fill="#ffffff"/><text x="215.0" y="28.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">the wiring we designed</text>
+<text x="72.0" y="87.0" font-size="14" fill="#5c5c5c" text-anchor="end">detector</text>
+<rect x="84.0" y="50.0" width="320.0" height="62.0" rx="8" fill="#dcebfb" stroke="#257de0" stroke-width="1.5"/>
+<text x="244.0" y="77.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">finds critical points</text>
+<text x="244.0" y="95.7" font-size="13" fill="#5c5c5c" text-anchor="middle">exact numbers at every vertex</text>
+<line x1="244.0" y1="116.0" x2="244.0" y2="144.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="72.0" y="185.0" font-size="14" fill="#5c5c5c" text-anchor="end">H_2</text>
+<rect x="84.0" y="148.0" width="320.0" height="62.0" rx="8" fill="#dcebfb" stroke="#257de0" stroke-width="1.5"/>
+<text x="244.0" y="175.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">pieces of the graph of maxima</text>
+<text x="244.0" y="193.7" font-size="13" fill="#5c5c5c" text-anchor="middle">joined at saddles, walking up</text>
+<line x1="244.0" y1="214.0" x2="244.0" y2="242.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="72.0" y="283.0" font-size="14" fill="#5c5c5c" text-anchor="end">H_1</text>
+<rect x="84.0" y="246.0" width="320.0" height="62.0" rx="8" fill="#dcebfb" stroke="#257de0" stroke-width="1.5"/>
+<text x="244.0" y="273.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_1 = H_0 + H_2 - Euler count</text>
+<text x="244.0" y="291.7" font-size="13" fill="#5c5c5c" text-anchor="middle">works: the count is exact</text>
+<text x="645.0" y="28.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">the wiring all five runs found</text>
+<text x="502.0" y="87.0" font-size="14" fill="#5c5c5c" text-anchor="end">detector</text>
+<rect x="514.0" y="50.0" width="320.0" height="62.0" rx="8" fill="#fde6da" stroke="#f47230" stroke-width="1.5"/>
+<text x="674.0" y="77.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">finds minima, and little else</text>
+<text x="674.0" y="95.7" font-size="13" fill="#5c5c5c" text-anchor="middle">blurred numbers elsewhere</text>
+<line x1="674.0" y1="116.0" x2="674.0" y2="144.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="502.0" y="185.0" font-size="14" fill="#5c5c5c" text-anchor="end">H_2</text>
+<rect x="514.0" y="148.0" width="320.0" height="62.0" rx="8" fill="#fde6da" stroke="#f47230" stroke-width="1.5"/>
+<text x="674.0" y="175.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">pieces of the graph of minima</text>
+<text x="674.0" y="193.7" font-size="13" fill="#5c5c5c" text-anchor="middle">joined almost anywhere, walking down</text>
+<line x1="674.0" y1="214.0" x2="674.0" y2="242.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="502.0" y="283.0" font-size="14" fill="#5c5c5c" text-anchor="end">H_1</text>
+<rect x="514.0" y="246.0" width="320.0" height="62.0" rx="8" fill="#fde6da" stroke="#f47230" stroke-width="1.5"/>
+<text x="674.0" y="273.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_1 = H_0, a guess</text>
+<text x="674.0" y="291.7" font-size="13" fill="#5c5c5c" text-anchor="middle">the count is wrong, so it is not used</text>
+<line x1="430.0" y1="50.0" x2="430.0" y2="316.0" stroke="#c9c9c9" stroke-width="1.5" stroke-linecap="round"/>
+<text x="215.0" y="340.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_2 right, H_1 right</text>
+<text x="645.0" y="340.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_2 right (99.9%), H_1 mostly wrong (37%)</text>
+<text x="430.0" y="380.0" font-size="14" fill="#5c5c5c" text-anchor="middle">Both compute H_2 correctly (after closing the boundary with a cone and subtracting 1).</text>
+<text x="430.0" y="398.9" font-size="14" fill="#5c5c5c" text-anchor="middle">The second tolerates a blurred detector. That is fine for H_2, but H_1 then has nothing to work with.</text></svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 480" width="860" height="480" role="img" font-family="Liberation Sans, Arial, Helvetica, sans-serif"><title>Which kinds of vertex the detector learned to recognize, for each way of training from scratch</title><defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.8 L9,5 L0,9.2 z" fill="#5c5c5c"/></marker></defs><rect width="860" height="480" fill="#ffffff"/><text x="490.0" y="28.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">vertices of each kind labelled correctly (%), average of 5 runs</text>
+<text x="325.0" y="58.0" font-size="14" fill="#191919" text-anchor="middle">minimum</text>
+<text x="435.0" y="58.0" font-size="14" fill="#191919" text-anchor="middle">ordinary</text>
+<text x="545.0" y="58.0" font-size="14" fill="#191919" text-anchor="middle">saddle</text>
+<text x="655.0" y="58.0" font-size="14" fill="#191919" text-anchor="middle">maximum</text>
+<text x="20.0" y="92.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">original G</text>
+<text x="258.0" y="121.0" font-size="14" fill="#191919" text-anchor="end">separate weights, usual start</text>
+<rect x="272.0" y="100.0" width="106.0" height="32.0" rx="3" fill="#f6f6f4" stroke="#f6f6f4" stroke-width="0"/>
+<text x="325.0" y="121.0" font-size="14" fill="#191919" text-anchor="middle">0</text>
+<rect x="382.0" y="100.0" width="106.0" height="32.0" rx="3" fill="#f6f6f4" stroke="#f6f6f4" stroke-width="0"/>
+<text x="435.0" y="121.0" font-size="14" fill="#191919" text-anchor="middle">0</text>
+<rect x="492.0" y="100.0" width="106.0" height="32.0" rx="3" fill="#f6f6f4" stroke="#f6f6f4" stroke-width="0"/>
+<text x="545.0" y="121.0" font-size="14" fill="#191919" text-anchor="middle">0</text>
+<rect x="602.0" y="100.0" width="106.0" height="32.0" rx="3" fill="#124f9c" stroke="#124f9c" stroke-width="0"/>
+<text x="655.0" y="121.0" font-size="14" fill="#ffffff" text-anchor="middle">100</text>
+<text x="258.0" y="155.0" font-size="14" fill="#191919" text-anchor="end">shared weights, usual start</text>
+<rect x="272.0" y="134.0" width="106.0" height="32.0" rx="3" fill="#f6f6f4" stroke="#f6f6f4" stroke-width="0"/>
+<text x="325.0" y="155.0" font-size="14" fill="#191919" text-anchor="middle">0</text>
+<rect x="382.0" y="134.0" width="106.0" height="32.0" rx="3" fill="#f4f5f3" stroke="#f4f5f3" stroke-width="0"/>
+<text x="435.0" y="155.0" font-size="14" fill="#191919" text-anchor="middle">1</text>
+<rect x="492.0" y="134.0" width="106.0" height="32.0" rx="3" fill="#eceff0" stroke="#eceff0" stroke-width="0"/>
+<text x="545.0" y="155.0" font-size="14" fill="#191919" text-anchor="middle">4</text>
+<rect x="602.0" y="134.0" width="106.0" height="32.0" rx="3" fill="#6d92bf" stroke="#6d92bf" stroke-width="0"/>
+<text x="655.0" y="155.0" font-size="14" fill="#ffffff" text-anchor="middle">60</text>
+<text x="258.0" y="189.0" font-size="14" fill="#191919" text-anchor="end">separate weights, new start</text>
+<rect x="272.0" y="168.0" width="106.0" height="32.0" rx="3" fill="#84a2c8" stroke="#84a2c8" stroke-width="0"/>
+<text x="325.0" y="189.0" font-size="14" fill="#ffffff" text-anchor="middle">50</text>
+<rect x="382.0" y="168.0" width="106.0" height="32.0" rx="3" fill="#648bbc" stroke="#648bbc" stroke-width="0"/>
+<text x="435.0" y="189.0" font-size="14" fill="#ffffff" text-anchor="middle">64</text>
+<rect x="492.0" y="168.0" width="106.0" height="32.0" rx="3" fill="#c1cfe0" stroke="#c1cfe0" stroke-width="0"/>
+<text x="545.0" y="189.0" font-size="14" fill="#191919" text-anchor="middle">23</text>
+<rect x="602.0" y="168.0" width="106.0" height="32.0" rx="3" fill="#124f9c" stroke="#124f9c" stroke-width="0"/>
+<text x="655.0" y="189.0" font-size="14" fill="#ffffff" text-anchor="middle">100</text>
+<text x="258.0" y="223.0" font-size="14" fill="#191919" text-anchor="end">shared weights, new start</text>
+<rect x="272.0" y="202.0" width="106.0" height="32.0" rx="3" fill="#f6f6f4" stroke="#f6f6f4" stroke-width="0"/>
+<text x="325.0" y="223.0" font-size="14" fill="#191919" text-anchor="middle">0</text>
+<rect x="382.0" y="202.0" width="106.0" height="32.0" rx="3" fill="#5782b7" stroke="#5782b7" stroke-width="0"/>
+<text x="435.0" y="223.0" font-size="14" fill="#ffffff" text-anchor="middle">70</text>
+<rect x="492.0" y="202.0" width="106.0" height="32.0" rx="3" fill="#124f9c" stroke="#124f9c" stroke-width="0"/>
+<text x="545.0" y="223.0" font-size="14" fill="#ffffff" text-anchor="middle">100</text>
+<rect x="602.0" y="202.0" width="106.0" height="32.0" rx="3" fill="#124f9c" stroke="#124f9c" stroke-width="0"/>
+<text x="655.0" y="223.0" font-size="14" fill="#ffffff" text-anchor="middle">100</text>
+<text x="20.0" y="258.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">G repaired for empty graphs</text>
+<text x="258.0" y="287.0" font-size="14" fill="#191919" text-anchor="end">separate weights, usual start</text>
+<rect x="272.0" y="266.0" width="106.0" height="32.0" rx="3" fill="#84a2c8" stroke="#84a2c8" stroke-width="0"/>
+<text x="325.0" y="287.0" font-size="14" fill="#ffffff" text-anchor="middle">50</text>
+<rect x="382.0" y="266.0" width="106.0" height="32.0" rx="3" fill="#f6f6f4" stroke="#f6f6f4" stroke-width="0"/>
+<text x="435.0" y="287.0" font-size="14" fill="#191919" text-anchor="middle">0</text>
+<rect x="492.0" y="266.0" width="106.0" height="32.0" rx="3" fill="#eceff0" stroke="#eceff0" stroke-width="0"/>
+<text x="545.0" y="287.0" font-size="14" fill="#191919" text-anchor="middle">4</text>
+<rect x="602.0" y="266.0" width="106.0" height="32.0" rx="3" fill="#124f9c" stroke="#124f9c" stroke-width="0"/>
+<text x="655.0" y="287.0" font-size="14" fill="#ffffff" text-anchor="middle">100</text>
+<text x="258.0" y="321.0" font-size="14" fill="#191919" text-anchor="end">shared weights, usual start</text>
+<rect x="272.0" y="300.0" width="106.0" height="32.0" rx="3" fill="#f6f6f4" stroke="#f6f6f4" stroke-width="0"/>
+<text x="325.0" y="321.0" font-size="14" fill="#191919" text-anchor="middle">0</text>
+<rect x="382.0" y="300.0" width="106.0" height="32.0" rx="3" fill="#e5e9ed" stroke="#e5e9ed" stroke-width="0"/>
+<text x="435.0" y="321.0" font-size="14" fill="#191919" text-anchor="middle">8</text>
+<rect x="492.0" y="300.0" width="106.0" height="32.0" rx="3" fill="#7a9bc4" stroke="#7a9bc4" stroke-width="0"/>
+<text x="545.0" y="321.0" font-size="14" fill="#ffffff" text-anchor="middle">54</text>
+<rect x="602.0" y="300.0" width="106.0" height="32.0" rx="3" fill="#124f9c" stroke="#124f9c" stroke-width="0"/>
+<text x="655.0" y="321.0" font-size="14" fill="#ffffff" text-anchor="middle">100</text>
+<text x="258.0" y="355.0" font-size="14" fill="#191919" text-anchor="end">separate weights, new start</text>
+<rect x="272.0" y="334.0" width="106.0" height="32.0" rx="3" fill="#5e87b9" stroke="#5e87b9" stroke-width="0"/>
+<text x="325.0" y="355.0" font-size="14" fill="#ffffff" text-anchor="middle">67</text>
+<rect x="382.0" y="334.0" width="106.0" height="32.0" rx="3" fill="#13509d" stroke="#13509d" stroke-width="0"/>
+<text x="435.0" y="355.0" font-size="14" fill="#ffffff" text-anchor="middle">99</text>
+<rect x="492.0" y="334.0" width="106.0" height="32.0" rx="3" fill="#7597c2" stroke="#7597c2" stroke-width="0"/>
+<text x="545.0" y="355.0" font-size="14" fill="#ffffff" text-anchor="middle">57</text>
+<rect x="602.0" y="334.0" width="106.0" height="32.0" rx="3" fill="#124f9c" stroke="#124f9c" stroke-width="0"/>
+<text x="655.0" y="355.0" font-size="14" fill="#ffffff" text-anchor="middle">100</text>
+<text x="258.0" y="389.0" font-size="14" fill="#191919" text-anchor="end">shared weights, new start</text>
+<rect x="272.0" y="368.0" width="106.0" height="32.0" rx="3" fill="#537fb5" stroke="#537fb5" stroke-width="0"/>
+<text x="325.0" y="389.0" font-size="14" fill="#ffffff" text-anchor="middle">71</text>
+<rect x="382.0" y="368.0" width="106.0" height="32.0" rx="3" fill="#4e7bb3" stroke="#4e7bb3" stroke-width="0"/>
+<text x="435.0" y="389.0" font-size="14" fill="#ffffff" text-anchor="middle">73</text>
+<rect x="492.0" y="368.0" width="106.0" height="32.0" rx="3" fill="#225ba2" stroke="#225ba2" stroke-width="0"/>
+<text x="545.0" y="389.0" font-size="14" fill="#ffffff" text-anchor="middle">93</text>
+<rect x="602.0" y="368.0" width="106.0" height="32.0" rx="3" fill="#3368a9" stroke="#3368a9" stroke-width="0"/>
+<text x="655.0" y="389.0" font-size="14" fill="#ffffff" text-anchor="middle">85</text>
+<rect x="269.0" y="68.0" width="112.0" height="338.0" rx="6" fill="none" stroke="#f47230" stroke-width="3"/>
+<text x="430.0" y="432.0" font-size="14" fill="#5c5c5c" text-anchor="middle">No version ever labels a minimum correctly. One shared module with the new start and the</text>
+<text x="430.0" y="450.9" font-size="14" fill="#5c5c5c" text-anchor="middle">repaired G gets nearly everything else right. (With the usual start, separate modules call every</text>
+<text x="430.0" y="469.8" font-size="14" fill="#5c5c5c" text-anchor="middle">vertex a maximum, so their 100 means nothing.)</text></svg>

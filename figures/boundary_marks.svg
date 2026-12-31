@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img" font-family="Liberation Sans, Arial, Helvetica, sans-serif"><title>Boundary edges lie in one triangle, inner edges in two</title><defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.8 L9,5 L0,9.2 z" fill="#5c5c5c"/></marker></defs><rect width="860" height="330" fill="#ffffff"/><path d="M60,230 L150,90 L210,230 Z" stroke="#c9c9c9" stroke-width="1" fill="#dcebfb" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150,90 L210,230 L300,90 Z" stroke="#c9c9c9" stroke-width="1" fill="#dcebfb" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M210,230 L300,90 L360,230 Z" stroke="#c9c9c9" stroke-width="1" fill="#dcebfb" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="60.0" y1="230.0" x2="150.0" y2="90.0" stroke="#f47230" stroke-width="5" stroke-linecap="round"/>
+<circle cx="105.0" cy="160.0" r="12" fill="#ffffff" stroke="#f47230" stroke-width="2"/>
+<text x="105.0" y="165.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<line x1="150.0" y1="90.0" x2="300.0" y2="90.0" stroke="#f47230" stroke-width="5" stroke-linecap="round"/>
+<circle cx="225.0" cy="90.0" r="12" fill="#ffffff" stroke="#f47230" stroke-width="2"/>
+<text x="225.0" y="95.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<line x1="300.0" y1="90.0" x2="360.0" y2="230.0" stroke="#f47230" stroke-width="5" stroke-linecap="round"/>
+<circle cx="330.0" cy="160.0" r="12" fill="#ffffff" stroke="#f47230" stroke-width="2"/>
+<text x="330.0" y="165.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<line x1="60.0" y1="230.0" x2="210.0" y2="230.0" stroke="#f47230" stroke-width="5" stroke-linecap="round"/>
+<circle cx="135.0" cy="230.0" r="12" fill="#ffffff" stroke="#f47230" stroke-width="2"/>
+<text x="135.0" y="235.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<line x1="210.0" y1="230.0" x2="360.0" y2="230.0" stroke="#f47230" stroke-width="5" stroke-linecap="round"/>
+<circle cx="285.0" cy="230.0" r="12" fill="#ffffff" stroke="#f47230" stroke-width="2"/>
+<text x="285.0" y="235.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<line x1="150.0" y1="90.0" x2="210.0" y2="230.0" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<circle cx="180.0" cy="160.0" r="12" fill="#ffffff" stroke="#257de0" stroke-width="2"/>
+<text x="180.0" y="165.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">2</text>
+<line x1="210.0" y1="230.0" x2="300.0" y2="90.0" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<circle cx="255.0" cy="160.0" r="12" fill="#ffffff" stroke="#257de0" stroke-width="2"/>
+<text x="255.0" y="165.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">2</text>
+<circle cx="60.0" cy="230.0" r="8" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="60.0" y="258.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">a</text>
+<circle cx="150.0" cy="90.0" r="8" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="150.0" y="74.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">b</text>
+<circle cx="210.0" cy="230.0" r="8" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="210.0" y="258.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">c</text>
+<circle cx="300.0" cy="90.0" r="8" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="300.0" y="74.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">d</text>
+<circle cx="360.0" cy="230.0" r="8" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="360.0" y="258.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">e</text>
+<text x="210.0" y="28.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">number = triangles containing that edge</text>
+<line x1="60.0" y1="295.0" x2="90.0" y2="295.0" stroke="#f47230" stroke-width="5" stroke-linecap="round"/>
+<text x="98.0" y="300.0" font-size="14" fill="#5c5c5c" text-anchor="start">boundary edge</text>
+<line x1="220.0" y1="295.0" x2="250.0" y2="295.0" stroke="#257de0" stroke-width="5" stroke-linecap="round"/>
+<text x="258.0" y="300.0" font-size="14" fill="#5c5c5c" text-anchor="start">inner edge</text>
+<text x="640.0" y="28.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">what the network is told about vertex c</text>
+<text x="460.0" y="62.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">before</text>
+<text x="483.0" y="86.0" font-size="13" fill="#5c5c5c" text-anchor="middle">a</text>
+<rect x="460.0" y="93.0" width="46.0" height="34.0" rx="5" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="483.0" y="116.0" font-size="16" fill="#191919" text-anchor="middle">1</text>
+<text x="535.0" y="86.0" font-size="13" fill="#5c5c5c" text-anchor="middle">b</text>
+<rect x="512.0" y="93.0" width="46.0" height="34.0" rx="5" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="535.0" y="116.0" font-size="16" fill="#191919" text-anchor="middle">1</text>
+<text x="587.0" y="86.0" font-size="13" fill="#5c5c5c" text-anchor="middle">c</text>
+<rect x="564.0" y="93.0" width="46.0" height="34.0" rx="5" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="587.0" y="116.0" font-size="16" fill="#191919" text-anchor="middle">0</text>
+<text x="639.0" y="86.0" font-size="13" fill="#5c5c5c" text-anchor="middle">d</text>
+<rect x="616.0" y="93.0" width="46.0" height="34.0" rx="5" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="639.0" y="116.0" font-size="16" fill="#191919" text-anchor="middle">1</text>
+<text x="691.0" y="86.0" font-size="13" fill="#5c5c5c" text-anchor="middle">e</text>
+<rect x="668.0" y="93.0" width="46.0" height="34.0" rx="5" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="691.0" y="116.0" font-size="16" fill="#191919" text-anchor="middle">1</text>
+<text x="460.0" y="150.0" font-size="14" fill="#5c5c5c" text-anchor="start">“a, b, d and e are neighbours”</text>
+<text x="460.0" y="188.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">after: marked edges</text>
+<text x="483.0" y="212.0" font-size="13" fill="#5c5c5c" text-anchor="middle">a</text>
+<rect x="460.0" y="219.0" width="46.0" height="34.0" rx="5" fill="#fde6da" stroke="#f47230" stroke-width="1.5"/>
+<text x="483.0" y="242.0" font-size="16" fill="#191919" text-anchor="middle">1</text>
+<text x="535.0" y="212.0" font-size="13" fill="#5c5c5c" text-anchor="middle">b</text>
+<rect x="512.0" y="219.0" width="46.0" height="34.0" rx="5" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="535.0" y="242.0" font-size="16" fill="#191919" text-anchor="middle">2</text>
+<text x="587.0" y="212.0" font-size="13" fill="#5c5c5c" text-anchor="middle">c</text>
+<rect x="564.0" y="219.0" width="46.0" height="34.0" rx="5" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="587.0" y="242.0" font-size="16" fill="#191919" text-anchor="middle">0</text>
+<text x="639.0" y="212.0" font-size="13" fill="#5c5c5c" text-anchor="middle">d</text>
+<rect x="616.0" y="219.0" width="46.0" height="34.0" rx="5" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="639.0" y="242.0" font-size="16" fill="#191919" text-anchor="middle">2</text>
+<text x="691.0" y="212.0" font-size="13" fill="#5c5c5c" text-anchor="middle">e</text>
+<rect x="668.0" y="219.0" width="46.0" height="34.0" rx="5" fill="#fde6da" stroke="#f47230" stroke-width="1.5"/>
+<text x="691.0" y="242.0" font-size="16" fill="#191919" text-anchor="middle">1</text>
+<text x="460.0" y="276.0" font-size="14" fill="#5c5c5c" text-anchor="start">“…and the edges to a and e are boundary”</text></svg>

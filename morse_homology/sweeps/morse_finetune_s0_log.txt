@@ -1,0 +1,48 @@
+[finetune s0] step 100 loss 0.1336 soft 1.0 hard 1.0 7s
+[finetune s0] step 200 loss 0.0054 soft 1.0 hard 0.998 16s
+[finetune s0] step 300 loss 0.0019 soft 1.0 hard 0.998 25s
+[finetune s0] step 400 loss 0.0009 soft 1.0 hard 1.0 35s
+[finetune s0] step 500 loss 0.0006 soft 1.0 hard 1.0 44s
+{
+ "mode": "finetune",
+ "seed": 0,
+ "g": "runs/morse_g_d32_L2_s0.pt",
+ "steps": 500,
+ "params": 69168,
+ "counts_baseline": 0.461,
+ "relative_weight_change": {
+  "detect": 0.07,
+  "min_g": 0.043,
+  "max_g": 0.061
+ },
+ "hard": 0.999,
+ "soft": 0.9993,
+ "soft_b0_b1_b2": [
+  1.0,
+  0.9993,
+  1.0
+ ],
+ "detector_recall": {
+  "min": 1.0,
+  "regular": 1.0,
+  "saddle": 1.0,
+  "max": 1.0
+ },
+ "copies_on_random_graphs": {
+  "detect": [
+   0.7778,
+   0.6497,
+   0.5685
+  ],
+  "min_g": [
+   0.9087,
+   0.7117,
+   0.6415
+  ],
+  "max_g": [
+   0.7078,
+   0.6837,
+   0.433
+  ]
+ }
+}

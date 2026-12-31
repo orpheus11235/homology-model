@@ -1,0 +1,21 @@
+[blank_fixed_cost0.05_s17_pricefull] 400 loss 2.840 H0,H1,H2 [0.94, 0.38, 0.35] all 0.123 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 0.38 117s
+[blank_fixed_cost0.05_s17_pricefull] 800 loss 0.424 H0,H1,H2 [1.0, 0.61, 0.98] all 0.607 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 0.99 205s
+[blank_fixed_cost0.05_s17_pricefull] 1200 loss 0.013 H0,H1,H2 [1.0, 0.98, 0.99] all 0.977 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 265s
+[blank_fixed_cost0.05_s17_pricefull] 1600 loss 0.097 H0,H1,H2 [1.0, 0.99, 0.99] all 0.993 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 315s
+[blank_fixed_cost0.05_s17_pricefull] 2000 loss 0.003 H0,H1,H2 [1.0, 0.99, 0.99] all 0.993 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 346s
+[blank_fixed_cost0.05_s17_pricefull] 2400 loss 0.002 H0,H1,H2 [1.0, 1.0, 1.0] all 0.997 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 393s
+[blank_fixed_cost0.05_s17_pricefull] 2800 loss 0.001 H0,H1,H2 [1.0, 1.0, 1.0] all 1.000 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 423s
+[blank_fixed_cost0.05_s17_pricefull] 3200 loss 0.001 H0,H1,H2 [1.0, 1.0, 1.0] all 0.997 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 450s
+[blank_fixed_cost0.05_s17_pricefull] 3600 loss 0.004 H0,H1,H2 [1.0, 1.0, 1.0] all 1.000 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 480s
+[blank_fixed_cost0.05_s17_pricefull] 4000 loss 0.005 H0,H1,H2 [1.0, 1.0, 1.0] all 0.997 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 522s
+[blank_fixed_cost0.05_s17_pricefull] 4400 loss 0.001 H0,H1,H2 [1.0, 1.0, 1.0] all 1.000 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 556s
+[blank_fixed_cost0.05_s17_pricefull] 4800 loss 0.001 H0,H1,H2 [1.0, 1.0, 1.0] all 0.997 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 587s
+[blank_fixed_cost0.05_s17_pricefull] 5200 loss 0.000 H0,H1,H2 [1.0, 1.0, 1.0] all 1.000 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 613s
+[blank_fixed_cost0.05_s17_pricefull] 5600 loss 0.000 H0,H1,H2 [1.0, 1.0, 1.0] all 1.000 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 656s
+[blank_fixed_cost0.05_s17_pricefull] 6000 loss 0.000 H0,H1,H2 [1.0, 1.0, 1.0] all 1.000 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 693s
+[blank_fixed_cost0.05_s17_pricefull] 6400 loss 0.000 H0,H1,H2 [1.0, 1.0, 1.0] all 1.000 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 732s
+[blank_fixed_cost0.05_s17_pricefull] 6800 loss 0.000 H0,H1,H2 [1.0, 1.0, 1.0] all 1.000 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 802s
+[blank_fixed_cost0.05_s17_pricefull] 7200 loss 0.000 H0,H1,H2 [1.0, 1.0, 1.0] all 1.000 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 872s
+[blank_fixed_cost0.05_s17_pricefull] 7600 loss 0.000 H0,H1,H2 [1.0, 1.0, 1.0] all 1.000 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 951s
+[blank_fixed_cost0.05_s17_pricefull] 8000 loss 0.000 H0,H1,H2 [1.0, 1.0, 1.0] all 1.000 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 1030s
+final {'parts': 'blank', 'wiring': 'fixed', 'cost': 0.05, 'seed': 17, 'steps': 8000, 'd': 56, 'pieces': 1, 'commit': 0.5, 'policy_lr': 0.02, 'entropy': 0.05, 'reward': 'own', 'teacher': False, 'own_count': False, 'stop': 0, 'matched': 0.9997, 'H0_H1_H2': [1.0, 0.9997, 1.0], 'choice': {'m_detect': 1, 'm_h0': 1, 'm_h2': 1, 'h0_nodes': 0, 'h0_joins': 1, 'h0_side': 0, 'h0_minus1': 0, 'h2_nodes': 2, 'h2_joins': 1, 'h2_side': 1, 'h2_minus1': 1, 'formula': 24}, 'distinct_modules': 1, 'wiring_with_perfect_parts': [1.0, 1.0, 1.0], 'recall': {'min': 1.0, 'regular': 0.8388, 'saddle': 1.0, 'max': 1.0}, 'seconds': 1038}

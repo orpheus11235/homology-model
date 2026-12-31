@@ -1,0 +1,9 @@
+test before: all three right 0.9780  7s
+test new edge output, old code: all three right 0.9687  21s
+test transformer parts: all three right 0.9687  34s
+test: transformer parts and old code give the same answer on 1.0000 of 1500 surfaces
+large before: all three right 0.8313  29s
+large new edge output, old code: all three right 0.8160  47s
+large transformer parts: all three right 0.8160  69s
+large: transformer parts and old code give the same answer on 1.0000 of 1500 surfaces
+trained weights 432207 (each counted once)

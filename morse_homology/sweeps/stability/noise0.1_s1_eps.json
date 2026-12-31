@@ -1,0 +1,675 @@
+{
+ "noise": 0.1,
+ "seed": 1,
+ "steps": 8000,
+ "eps": 0.0001,
+ "before": {
+  "hard": 0.3607,
+  "soft": 0.323,
+  "soft_b0_b1_b2": [
+   0.9997,
+   0.352,
+   0.916
+  ],
+  "detector_recall": {
+   "min": 1.0,
+   "regular": 0.896,
+   "saddle": 0.9976,
+   "max": 1.0
+  },
+  "copies_on_random_graphs": {
+   "detect": [
+    0.9488,
+    0.9128,
+    0.8648
+   ],
+   "min_g": [
+    0.9638,
+    0.9258,
+    0.892
+   ],
+   "max_g": [
+    0.981,
+    0.952,
+    0.94
+   ]
+  }
+ },
+ "hard": 0.0893,
+ "soft": 0.3107,
+ "soft_b0_b1_b2": [
+  1.0,
+  0.6607,
+  0.431
+ ],
+ "detector_recall": {
+  "min": 1.0,
+  "regular": 0.9673,
+  "saddle": 0.4372,
+  "max": 0.0
+ },
+ "copies_on_random_graphs": {
+  "detect": [
+   0.3955,
+   0.531,
+   0.118
+  ],
+  "min_g": [
+   0.416,
+   0.1465,
+   0.0547
+  ],
+  "max_g": [
+   0.4308,
+   0.215,
+   0.0077
+  ]
+ },
+ "swap_hard": {
+  "detect": 0.0687,
+  "min_g": 0.9993,
+  "max_g": 0.6473
+ },
+ "distances": {
+  "detect": {
+   "noise": 0.1034,
+   "end": 0.189,
+   "noise_left": 0.9853
+  },
+  "min_g": {
+   "noise": 0.1009,
+   "end": 0.1573,
+   "noise_left": 0.9895
+  },
+  "max_g": {
+   "noise": 0.0992,
+   "end": 0.2416,
+   "noise_left": 1.0088
+  }
+ },
+ "history": [
+  {
+   "step": 400,
+   "loss": 5.63714333839016e-05,
+   "soft": 1.0,
+   "hard": 1.0,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 1.0,
+    "saddle": 1.0,
+    "max": 1.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.1035,
+     "noise_left": 0.9984
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.101,
+     "noise_left": 0.9991
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.0993,
+     "noise_left": 0.9974
+    }
+   }
+  },
+  {
+   "step": 800,
+   "loss": 1.3074281177978264e-05,
+   "soft": 1.0,
+   "hard": 1.0,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 1.0,
+    "saddle": 1.0,
+    "max": 1.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.1036,
+     "noise_left": 0.9982
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.1013,
+     "noise_left": 0.9994
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.1033,
+     "noise_left": 0.9911
+    }
+   }
+  },
+  {
+   "step": 1200,
+   "loss": 1.7009440684318542,
+   "soft": 0.158,
+   "hard": 0.088,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 1.0,
+    "saddle": 0.1924,
+    "max": 0.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.1356,
+     "noise_left": 0.9904
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.136,
+     "noise_left": 0.9952
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.1793,
+     "noise_left": 1.0042
+    }
+   }
+  },
+  {
+   "step": 1600,
+   "loss": 1.3868605089187622,
+   "soft": 0.17,
+   "hard": 0.102,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 0.907,
+    "saddle": 0.1886,
+    "max": 0.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.1471,
+     "noise_left": 0.9893
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.144,
+     "noise_left": 0.9932
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.1906,
+     "noise_left": 1.0064
+    }
+   }
+  },
+  {
+   "step": 2000,
+   "loss": 1.4303530740737915,
+   "soft": 0.234,
+   "hard": 0.084,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 0.8622,
+    "saddle": 0.2519,
+    "max": 0.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.1545,
+     "noise_left": 0.9898
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.1464,
+     "noise_left": 0.992
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.1985,
+     "noise_left": 1.0083
+    }
+   }
+  },
+  {
+   "step": 2400,
+   "loss": 1.3462553119659424,
+   "soft": 0.198,
+   "hard": 0.106,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 0.8995,
+    "saddle": 0.1981,
+    "max": 0.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.1613,
+     "noise_left": 0.9898
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.1481,
+     "noise_left": 0.9921
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.2064,
+     "noise_left": 1.0104
+    }
+   }
+  },
+  {
+   "step": 2800,
+   "loss": 1.3547999930381776,
+   "soft": 0.224,
+   "hard": 0.106,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 0.8873,
+    "saddle": 0.1905,
+    "max": 0.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.1669,
+     "noise_left": 0.9893
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.1519,
+     "noise_left": 0.9889
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.2119,
+     "noise_left": 1.0116
+    }
+   }
+  },
+  {
+   "step": 3200,
+   "loss": 1.3202363753318787,
+   "soft": 0.26,
+   "hard": 0.034,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 0.8479,
+    "saddle": 0.3914,
+    "max": 0.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.1725,
+     "noise_left": 0.9907
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.1547,
+     "noise_left": 0.9905
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.216,
+     "noise_left": 1.0118
+    }
+   }
+  },
+  {
+   "step": 3600,
+   "loss": 1.2724530577659607,
+   "soft": 0.27,
+   "hard": 0.052,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 0.864,
+    "saddle": 0.3867,
+    "max": 0.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.1775,
+     "noise_left": 0.9901
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.1555,
+     "noise_left": 0.9898
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.2202,
+     "noise_left": 1.0123
+    }
+   }
+  },
+  {
+   "step": 4000,
+   "loss": 1.2175476670265197,
+   "soft": 0.294,
+   "hard": 0.102,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 0.9366,
+    "saddle": 0.4429,
+    "max": 0.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.1802,
+     "noise_left": 0.9885
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.1559,
+     "noise_left": 0.9908
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.2247,
+     "noise_left": 1.0118
+    }
+   }
+  },
+  {
+   "step": 4400,
+   "loss": 1.232206723690033,
+   "soft": 0.256,
+   "hard": 0.1,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 0.9314,
+    "saddle": 0.5181,
+    "max": 0.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.1832,
+     "noise_left": 0.9868
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.156,
+     "noise_left": 0.9906
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.2299,
+     "noise_left": 1.0117
+    }
+   }
+  },
+  {
+   "step": 4800,
+   "loss": 1.2224543070793152,
+   "soft": 0.292,
+   "hard": 0.094,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 0.957,
+    "saddle": 0.6143,
+    "max": 0.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.185,
+     "noise_left": 0.9861
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.156,
+     "noise_left": 0.9905
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.2319,
+     "noise_left": 1.0113
+    }
+   }
+  },
+  {
+   "step": 5200,
+   "loss": 1.2058087086677551,
+   "soft": 0.258,
+   "hard": 0.082,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 0.952,
+    "saddle": 0.5881,
+    "max": 0.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.1871,
+     "noise_left": 0.9859
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.1572,
+     "noise_left": 0.9895
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.235,
+     "noise_left": 1.011
+    }
+   }
+  },
+  {
+   "step": 5600,
+   "loss": 1.2035453081130982,
+   "soft": 0.264,
+   "hard": 0.11,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 0.9876,
+    "saddle": 0.4324,
+    "max": 0.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.1881,
+     "noise_left": 0.9852
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.1572,
+     "noise_left": 0.9895
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.2372,
+     "noise_left": 1.0109
+    }
+   }
+  },
+  {
+   "step": 6000,
+   "loss": 1.1643089699745177,
+   "soft": 0.292,
+   "hard": 0.108,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 0.9685,
+    "saddle": 0.5181,
+    "max": 0.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.1888,
+     "noise_left": 0.9855
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.1572,
+     "noise_left": 0.9895
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.239,
+     "noise_left": 1.0106
+    }
+   }
+  },
+  {
+   "step": 6400,
+   "loss": 1.1643622756004333,
+   "soft": 0.304,
+   "hard": 0.104,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 0.9821,
+    "saddle": 0.4429,
+    "max": 0.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.1888,
+     "noise_left": 0.9853
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.1573,
+     "noise_left": 0.9895
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.2399,
+     "noise_left": 1.0103
+    }
+   }
+  },
+  {
+   "step": 6800,
+   "loss": 1.170428159236908,
+   "soft": 0.302,
+   "hard": 0.11,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 0.9722,
+    "saddle": 0.4429,
+    "max": 0.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.189,
+     "noise_left": 0.9852
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.1573,
+     "noise_left": 0.9895
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.2407,
+     "noise_left": 1.0092
+    }
+   }
+  },
+  {
+   "step": 7200,
+   "loss": 1.1573927330970764,
+   "soft": 0.278,
+   "hard": 0.11,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 0.9672,
+    "saddle": 0.4429,
+    "max": 0.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.189,
+     "noise_left": 0.9853
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.1573,
+     "noise_left": 0.9895
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.2415,
+     "noise_left": 1.0089
+    }
+   }
+  },
+  {
+   "step": 7600,
+   "loss": 1.1232064390182495,
+   "soft": 0.318,
+   "hard": 0.11,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 0.9674,
+    "saddle": 0.4429,
+    "max": 0.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.189,
+     "noise_left": 0.9853
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.1573,
+     "noise_left": 0.9895
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.2416,
+     "noise_left": 1.0089
+    }
+   }
+  },
+  {
+   "step": 8000,
+   "loss": 1.1470806193351746,
+   "soft": 0.306,
+   "hard": 0.11,
+   "detector_recall": {
+    "min": 1.0,
+    "regular": 0.9667,
+    "saddle": 0.4429,
+    "max": 0.0
+   },
+   "distances": {
+    "detect": {
+     "noise": 0.1034,
+     "end": 0.189,
+     "noise_left": 0.9853
+    },
+    "min_g": {
+     "noise": 0.1009,
+     "end": 0.1573,
+     "noise_left": 0.9895
+    },
+    "max_g": {
+     "noise": 0.0992,
+     "end": 0.2416,
+     "noise_left": 1.0088
+    }
+   }
+  }
+ ],
+ "seconds": 639,
+ "solved": false,
+ "roles": false
+}

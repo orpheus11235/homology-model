@@ -1,0 +1,111 @@
+chosen entropy 0.03
+learn 100 test [0.9707, 0.3733, 0.9847, 0.3687] large [0.9433, 0.2653, 0.9707, 0.2533] 326s
+     H0: nodes [neighbours: above by distance & above by label | 0 pieces+loop, 1 piece+loop, 2+ pieces+loop] joined by [neighbours: not above by distance & not above by degree & even label | 0 pieces, 0 pieces+loop, 1 piece, 1 piece+loop] walking down by distance
+     H2: nodes [neighbours: above by distance & above by label | 0 pieces+loop, 1 piece+loop, 2+ pieces+loop] joined by [neighbours: above by distance & not above by degree & above by label & not even label | 0 pieces, 0 pieces+loop, 1 piece, 2+ pieces, 2+ pieces+loop] walking down by distance minus rim
+     H1: +1*H0 -1*b1 of [neighbours: not above by distance & not above by degree & even label | 0 pieces, 0 pieces+loop, 1 piece, 1 piece+loop] 
+     sampled accuracy: [[166, 0.025, 0.061], [332, 0.047, 0.102], [498, 0.043, 0.141], [664, 0.037, 0.328], [830, 0.689, 0.293], [996, 0.957, 0.977], [166, 0.033], [332, 0.039], [498, 0.069], [664, 0.27], [830, 0.32], [996, 0.318]]
+learn 101 test [0.97, 0.372, 0.72, 0.2747] large [0.9373, 0.2667, 0.536, 0.134] 289s
+     H0: nodes [neighbours: above by distance & above by label | 1 piece+loop, 2+ pieces+loop] joined by [neighbours: not above by degree & even label | 0 pieces, 0 pieces+loop, 1 piece, 1 piece+loop] walking down by distance
+     H2: nodes [neighbours: above by distance & above by label | 1 piece+loop, 2+ pieces+loop] joined by [neighbours: above by distance & even label | 0 pieces, 0 pieces+loop, 1 piece, 1 piece+loop, 2+ pieces] walking down by label minus rim
+     H1: +1*H0 -1*b1 of [neighbours: not above by degree & even label | 0 pieces, 0 pieces+loop, 1 piece, 1 piece+loop] 
+     sampled accuracy: [[166, 0.033, 0.066], [332, 0.039, 0.078], [498, 0.039, 0.111], [664, 0.031, 0.215], [830, 0.057, 0.316], [996, 0.961, 0.766], [166, 0.041], [332, 0.043], [498, 0.076], [664, 0.272], [830, 0.317], [996, 0.315]]
+learn 0 test [0.9707, 0.37, 0.9847, 0.3653] large [0.9433, 0.266, 0.9707, 0.254] 303s
+     H0: nodes [neighbours: above by distance & above by label | 1 piece+loop] joined by [neighbours: not above by distance & not above by degree & even label | 0 pieces, 1 piece, 1 piece+loop] walking down by distance
+     H2: nodes [neighbours: above by distance & above by label | 1 piece+loop] joined by [neighbours: above by distance & not above by degree & above by label & even label | 0 pieces, 1 piece, 1 piece+loop, 2+ pieces, 2+ pieces+loop] walking down by distance minus rim
+     H1: +1*H0 of [neighbours: not above by distance & not above by degree & even label | 0 pieces, 1 piece, 1 piece+loop] 
+     sampled accuracy: [[166, 0.027, 0.166], [332, 0.016, 0.332], [498, 0.057, 0.309], [664, 0.051, 0.357], [830, 0.947, 0.758], [996, 0.973, 0.984], [166, 0.263], [332, 0.282], [498, 0.307], [664, 0.32], [830, 0.305], [996, 0.322]]
+learn 1 test [0.9707, 0.37, 0.9847, 0.3653] large [0.9433, 0.266, 0.9707, 0.254] 389s
+     H0: nodes [neighbours: above by distance | 1 piece+loop] joined by [neighbours: not above by degree & not above by label & even label | 0 pieces, 1 piece, 1 piece+loop] walking down by distance
+     H2: nodes [neighbours: above by distance | 1 piece+loop] joined by [neighbours: above by degree & above by label & even label | 0 pieces, 1 piece, 1 piece+loop, 2+ pieces, 2+ pieces+loop] walking down by distance minus rim
+     H1: +1*H0 of [neighbours: not above by degree & not above by label & even label | 0 pieces, 1 piece, 1 piece+loop] 
+     sampled accuracy: [[166, 0.051, 0.143], [332, 0.051, 0.346], [498, 0.059, 0.348], [664, 0.812, 0.723], [830, 0.947, 0.957], [996, 0.984, 0.98], [166, 0.192], [332, 0.296], [498, 0.299], [664, 0.309], [830, 0.307], [996, 0.319]]
+learn 2 test [0.978, 0.374, 0.9847, 0.3687] large [0.9593, 0.2647, 0.9707, 0.2573] 391s
+     H0: nodes [neighbours: above by distance & above by label | 0 pieces+loop, 1 piece+loop, 2+ pieces+loop] joined by [neighbours: all | 1 piece, 1 piece+loop] walking down by distance
+     H2: nodes [neighbours: above by distance & above by label | 0 pieces+loop, 1 piece+loop, 2+ pieces+loop] joined by [neighbours: above by distance & above by degree & above by label & not even label | 0 pieces, 0 pieces+loop, 1 piece, 2+ pieces] walking down by distance minus rim
+     H1: +1*H0 of [neighbours: above by distance & above by degree & above by label & not even label | 0 pieces, 0 pieces+loop, 1 piece, 2+ pieces] 
+     sampled accuracy: [[166, 0.029, 0.146], [332, 0.041, 0.332], [498, 0.053, 0.346], [664, 0.418, 0.314], [830, 0.955, 0.979], [996, 0.971, 0.984], [166, 0.064], [332, 0.267], [498, 0.289], [664, 0.315], [830, 0.314], [996, 0.322]]
+learn 3 test [0.978, 0.8893, 0.9847, 0.884] large [0.9593, 0.7187, 0.9707, 0.7093] 408s
+     H0: nodes [neighbours: above by distance | 0 pieces+loop, 1 piece+loop] joined by [neighbours: all | 1 piece, 1 piece+loop] walking down by distance
+     H2: nodes [neighbours: above by distance | 0 pieces+loop, 1 piece+loop] joined by [neighbours: above by distance & not above by degree & above by label | 0 pieces, 0 pieces+loop, 1 piece, 1 piece+loop, 2+ pieces, 2+ pieces+loop] walking down by distance minus rim
+     H1: +1*H0 +1*H2 -1*one +1*b0 -1*b1 of [neighbours: above by distance | 0 pieces+loop, 1 piece+loop] 
+     sampled accuracy: [[166, 0.02, 0.148], [332, 0.047, 0.34], [498, 0.031, 0.326], [664, 0.723, 0.287], [830, 0.961, 0.988], [996, 0.965, 0.977], [166, 0.895], [332, 0.911], [498, 0.904], [664, 0.912], [830, 0.913], [996, 0.915]]
+learn 4 test [0.9707, 0.882, 0.9847, 0.8767] large [0.9433, 0.7033, 0.9707, 0.694] 362s
+     H0: nodes [neighbours: above by distance | 1 piece+loop, 2+ pieces+loop] joined by [neighbours: not above by distance & not above by degree & not above by label & even label | 0 pieces, 1 piece, 1 piece+loop] walking down by distance
+     H2: nodes [neighbours: above by distance | 1 piece+loop, 2+ pieces+loop] joined by [neighbours: above by distance & above by degree & above by label | 0 pieces, 0 pieces+loop, 1 piece, 1 piece+loop, 2+ pieces, 2+ pieces+loop] walking down by distance minus rim
+     H1: +1*H0 +1*H2 -1*one +1*b0 -1*b1 of [neighbours: above by distance | 1 piece+loop, 2+ pieces+loop] 
+     sampled accuracy: [[166, 0.033, 0.189], [332, 0.043, 0.301], [498, 0.822, 0.842], [664, 0.947, 0.969], [830, 0.975, 0.982], [996, 0.973, 0.986], [166, 0.893], [332, 0.903], [498, 0.901], [664, 0.914], [830, 0.906], [996, 0.911]]
+learn 5 test [0.978, 0.8893, 0.9847, 0.884] large [0.9593, 0.7187, 0.9707, 0.7093] 399s
+     H0: nodes [neighbours: above by distance | 0 pieces+loop, 1 piece+loop] joined by [neighbours: all | 0 pieces, 1 piece, 1 piece+loop] walking down by distance
+     H2: nodes [neighbours: above by distance | 0 pieces+loop, 1 piece+loop] joined by [neighbours: above by distance & above by label & even label | 0 pieces, 0 pieces+loop, 1 piece, 2+ pieces, 2+ pieces+loop] walking down by distance minus rim
+     H1: +1*H0 +1*H2 -1*one +1*b0 -1*b1 of [neighbours: above by distance | 0 pieces+loop, 1 piece+loop] 
+     sampled accuracy: [[166, 0.021, 0.107], [332, 0.059, 0.309], [498, 0.031, 0.305], [664, 0.84, 0.596], [830, 0.951, 0.986], [996, 0.945, 0.955], [166, 0.896], [332, 0.905], [498, 0.91], [664, 0.914], [830, 0.909], [996, 0.905]]
+learn 6 test [0.9707, 0.882, 0.9847, 0.8767] large [0.9433, 0.7033, 0.9707, 0.694] 421s
+     H0: nodes [neighbours: above by distance | 1 piece+loop, 2+ pieces+loop] joined by [neighbours: not above by distance & not above by degree & even label | 0 pieces, 0 pieces+loop, 1 piece, 1 piece+loop] walking down by distance
+     H2: nodes [neighbours: above by distance | 1 piece+loop, 2+ pieces+loop] joined by [neighbours: above by distance & above by degree & above by label | 0 pieces, 0 pieces+loop, 1 piece, 1 piece+loop, 2+ pieces, 2+ pieces+loop] walking down by distance minus rim
+     H1: +1*H0 +1*H2 -1*one +1*b0 -1*b1 of [neighbours: above by distance | 1 piece+loop, 2+ pieces+loop] 
+     sampled accuracy: [[166, 0.049, 0.123], [332, 0.016, 0.305], [498, 0.34, 0.336], [664, 0.902, 0.98], [830, 0.965, 0.984], [996, 0.979, 0.98], [166, 0.882], [332, 0.909], [498, 0.91], [664, 0.913], [830, 0.903], [996, 0.912]]
+learn 7 test [0.9707, 0.366, 0.9847, 0.36] large [0.9433, 0.254, 0.9707, 0.242] 415s
+     H0: nodes [neighbours: above by distance & above by label | 0 pieces+loop, 1 piece+loop, 2+ pieces+loop] joined by [neighbours: not above by degree & not above by label & even label | 0 pieces, 0 pieces+loop, 1 piece, 1 piece+loop] walking down by distance
+     H2: nodes [neighbours: above by distance & above by label | 0 pieces+loop, 1 piece+loop, 2+ pieces+loop] joined by [neighbours: above by distance & above by degree & above by label & even label | 0 pieces, 0 pieces+loop, 1 piece, 1 piece+loop, 2+ pieces, 2+ pieces+loop] walking down by distance minus rim
+     H1: +1*H0 -1*b1 of [neighbours: above by distance & above by degree & above by label & even label | 0 pieces, 0 pieces+loop, 1 piece, 1 piece+loop, 2+ pieces, 2+ pieces+loop] 
+     sampled accuracy: [[166, 0.068, 0.182], [332, 0.031, 0.293], [498, 0.797, 0.586], [664, 0.961, 0.971], [830, 0.982, 0.986], [996, 0.973, 0.986], [166, 0.235], [332, 0.283], [498, 0.305], [664, 0.31], [830, 0.31], [996, 0.318]]
+learn 8 test [0.978, 0.8893, 0.9847, 0.884] large [0.9593, 0.7187, 0.9707, 0.7093] 431s
+     H0: nodes [neighbours: above by distance | 1 piece+loop, 2+ pieces+loop] joined by [neighbours: all | 0 pieces+loop, 1 piece, 1 piece+loop] walking down by distance
+     H2: nodes [neighbours: above by distance | 1 piece+loop, 2+ pieces+loop] joined by [neighbours: above by distance & above by degree & not even label | 0 pieces, 0 pieces+loop, 1 piece, 1 piece+loop, 2+ pieces, 2+ pieces+loop] walking down by distance minus rim
+     H1: +1*H0 +1*H2 -1*one +1*b0 -1*b1 of [neighbours: above by distance | 1 piece+loop, 2+ pieces+loop] 
+     sampled accuracy: [[166, 0.037, 0.213], [332, 0.033, 0.34], [498, 0.082, 0.348], [664, 0.854, 0.914], [830, 0.986, 0.99], [996, 0.973, 0.984], [166, 0.901], [332, 0.914], [498, 0.907], [664, 0.921], [830, 0.913], [996, 0.92]]
+learn 9 test [0.9493, 0.8607, 0.9847, 0.8553] large [0.898, 0.662, 0.9707, 0.6533] 421s
+     H0: nodes [neighbours: above by distance | 1 piece+loop, 2+ pieces+loop] joined by [neighbours: not even label | 1 piece, 1 piece+loop] walking down by distance
+     H2: nodes [neighbours: above by distance | 1 piece+loop, 2+ pieces+loop] joined by [neighbours: above by distance & above by degree & above by label & even label | 0 pieces, 1 piece, 1 piece+loop, 2+ pieces] walking down by distance minus rim
+     H1: +1*H0 +1*H2 -1*one +1*b0 -1*b1 of [neighbours: above by distance | 1 piece+loop, 2+ pieces+loop] 
+     sampled accuracy: [[166, 0.066, 0.121], [332, 0.055, 0.25], [498, 0.49, 0.281], [664, 0.938, 0.988], [830, 0.967, 0.99], [996, 0.965, 0.99], [166, 0.879], [332, 0.895], [498, 0.901], [664, 0.9], [830, 0.895], [996, 0.901]]
+random 0 test [0.82, 0.82, 1.0, 0.82] large [0.7473, 0.7473, 1.0, 0.7473] 433s
+     H0: nodes [neighbours: above by degree | 0 pieces, 0 pieces+loop, 2+ pieces+loop] joined by [neighbours: above by degree & not above by label | 0 pieces, 1 piece, 2+ pieces] walking up by degree
+     H2: nodes [neighbours: above by degree | 0 pieces, 0 pieces+loop, 2+ pieces+loop] joined by [neighbours: above by distance & not above by degree & not above by label & even label | 0 pieces, 0 pieces+loop, 1 piece] walking up by degree minus rim
+     H1: +1*H0 +1*H2 -1*one +1*b0 -1*b1 of [neighbours: above by degree | 0 pieces, 0 pieces+loop, 2+ pieces+loop] 
+     sampled accuracy: []
+random 1 test [0.894, 0.3587, 0.4333, 0.1553] large [0.852, 0.262, 0.2613, 0.0753] 366s
+     H0: nodes [neighbours: above by distance & above by label | 0 pieces+loop, 1 piece+loop] joined by [neighbours: not above by distance & above by degree & even label | 0 pieces+loop, 1 piece, 1 piece+loop, 2+ pieces] walking down by distance
+     H2: nodes [neighbours: above by distance & above by label | 0 pieces+loop, 1 piece+loop] joined by [neighbours: not above by distance & above by degree & not above by label & not even label | 0 pieces] walking up by label minus rim
+     H1: +1*H0 of [neighbours: above by distance & above by label | 0 pieces+loop, 1 piece+loop] 
+     sampled accuracy: []
+random 2 test [0.4673, 0.3813, 0.9847, 0.3767] large [0.2833, 0.1273, 0.9707, 0.1193] 476s
+     H0: nodes [neighbours: above by distance | 0 pieces+loop, 1 piece+loop] joined by [neighbours: not above by distance & not above by degree & not above by label & even label | 0 pieces, 0 pieces+loop, 1 piece, 1 piece+loop, 2+ pieces, 2+ pieces+loop] walking up by degree
+     H2: nodes [neighbours: above by distance | 0 pieces+loop, 1 piece+loop] joined by [neighbours: above by degree & not above by label & even label | 0 pieces, 1 piece, 2+ pieces] walking down by distance minus rim
+     H1: +1*H0 +1*H2 -1*one +1*b0 -1*b1 of [neighbours: above by distance | 0 pieces+loop, 1 piece+loop] 
+     sampled accuracy: []
+random 3 test [0.3267, 0.378, 0.982, 0.1253] large [0.1773, 0.126, 0.9673, 0.0247] 424s
+     H0: nodes [neighbours: above by distance | 1 piece+loop] joined by [neighbours: not above by distance & not above by degree & not above by label & even label | 1 piece, 1 piece+loop, 2+ pieces, 2+ pieces+loop] walking up by label minus rim
+     H2: nodes [neighbours: above by distance | 1 piece+loop] joined by [neighbours: not above by distance & not above by degree & not above by label & even label | 1 piece, 1 piece+loop, 2+ pieces, 2+ pieces+loop] walking down by distance minus rim
+     H1: +1*H2 -1*one +1*b0 of [neighbours: above by distance | 1 piece+loop] 
+     sampled accuracy: []
+random 4 test [0.9113, 0.3487, 0.4333, 0.3453] large [0.8507, 0.11, 0.2613, 0.1053] 460s
+     H0: nodes [neighbours: above by distance | 1 piece+loop, 2+ pieces+loop] joined by [neighbours: above by label & even label | 0 pieces+loop, 1 piece, 2+ pieces+loop] walking down by distance
+     H2: nodes [neighbours: above by distance | 1 piece+loop, 2+ pieces+loop] joined by [neighbours: above by distance & not above by degree & above by label & even label | 1 piece+loop] walking down by distance minus rim
+     H1: -1*H0 +1*H2 -1*one +1*b0 +1*b1 of [neighbours: above by distance | 1 piece+loop, 2+ pieces+loop] 
+     sampled accuracy: []
+random 5 test [0.82, 0.564, 0.7327, 0.564] large [0.7473, 0.3347, 0.55, 0.3347] 459s
+     H0: nodes [neighbours: not above by distance | 0 pieces] joined by [neighbours: not above by distance & above by degree & above by label & not even label | 0 pieces, 0 pieces+loop, 1 piece] walking down by distance
+     H2: nodes [neighbours: not above by distance | 0 pieces] joined by [neighbours: not above by distance & above by degree & above by label & not even label | 0 pieces, 0 pieces+loop, 1 piece] walking down by label minus rim
+     H1: +1*H0 +1*H2 -1*one +1*b0 -1*b1 of [neighbours: not above by distance | 0 pieces] 
+     sampled accuracy: []
+random 6 test [0.2513, 0.3993, 0.994, 0.138] large [0.174, 0.3167, 0.9953, 0.088] 424s
+     H0: nodes [neighbours: above by degree | 0 pieces, 0 pieces+loop] joined by [neighbours: above by degree | 0 pieces, 0 pieces+loop] walking up by distance minus rim
+     H2: nodes [neighbours: above by degree | 0 pieces, 0 pieces+loop] joined by [neighbours: above by degree & even label | 0 pieces+loop, 1 piece, 2+ pieces, 2+ pieces+loop] walking up by degree minus rim
+     H1: +1*H0 -1*one +1*b0 -1*b1 of [neighbours: above by degree | 0 pieces, 0 pieces+loop] 
+     sampled accuracy: []
+random 7 test [0.822, 0.718, 0.772, 0.7107] large [0.7007, 0.6033, 0.7347, 0.5953] 486s
+     H0: nodes [neighbours: not above by distance | 0 pieces, 2+ pieces+loop] joined by [neighbours: above by degree & above by label & even label | 0 pieces, 0 pieces+loop, 1 piece, 2+ pieces+loop] walking down by distance
+     H2: nodes [neighbours: not above by distance | 0 pieces, 2+ pieces+loop] joined by [neighbours: above by degree & above by label & even label | 0 pieces, 0 pieces+loop, 1 piece, 2+ pieces+loop] walking down by distance minus rim
+     H1: +1*H0 +1*H2 -1*one +1*b0 -1*b1 of [neighbours: not above by distance | 0 pieces, 2+ pieces+loop] 
+     sampled accuracy: []
+random 8 test [0.464, 0.3487, 0.4333, 0.3453] large [0.282, 0.11, 0.2613, 0.1053] 455s
+     H0: nodes [neighbours: above by distance | 0 pieces+loop, 1 piece+loop, 2+ pieces+loop] joined by [neighbours: above by distance & above by degree & above by label & not even label | 0 pieces+loop, 1 piece+loop, 2+ pieces+loop] walking down by distance
+     H2: nodes [neighbours: above by distance | 0 pieces+loop, 1 piece+loop, 2+ pieces+loop] joined by [neighbours: above by distance & above by degree & above by label & not even label | 0 pieces+loop, 1 piece+loop, 2+ pieces+loop] walking up by degree minus rim
+     H1: +1*H0 +1*H2 -1*one +1*b0 -1*b1 of [neighbours: above by distance | 0 pieces+loop, 1 piece+loop, 2+ pieces+loop] 
+     sampled accuracy: []
+random 9 test [0.5213, 0.522, 0.984, 0.5207] large [0.346, 0.3433, 0.968, 0.3393] 345s
+     H0: nodes [neighbours: above by distance & above by label | 1 piece+loop] joined by [neighbours: above by degree | 0 pieces, 0 pieces+loop, 1 piece, 2+ pieces+loop] walking down by degree
+     H2: nodes [neighbours: above by distance & above by label | 1 piece+loop] joined by [neighbours: above by degree | 0 pieces, 0 pieces+loop, 1 piece, 2+ pieces+loop] walking down by distance minus rim
+     H1: +1*H0 +1*H2 -1*one +1*b0 -1*b1 of [neighbours: above by degree | 0 pieces, 0 pieces+loop, 1 piece, 2+ pieces+loop] 
+     sampled accuracy: []

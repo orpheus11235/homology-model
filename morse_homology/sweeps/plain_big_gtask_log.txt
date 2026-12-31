@@ -1,0 +1,10 @@
+[plain_d128_L6_gtask_s0] after G's task alone: 0.9428 on held-out small graphs, 1270s
+[plain_d128_L6_gtask_s0] step 1000 loss 2.117 val 0.371 matched test 0.302 2217s
+[plain_d128_L6_gtask_s0] step 2000 loss 1.7045 val 0.3907 matched test 0.31 3168s
+[plain_d128_L6_gtask_s0] step 3000 loss 1.5519 val 0.5077 matched test 0.472 4109s
+[plain_d128_L6_gtask_s0] step 4000 loss 1.4278 val 0.5013 matched test 0.472 5303s
+[plain_d128_L6_gtask_s0] step 5000 loss 1.3698 val 0.539 matched test 0.4953 6464s
+[plain_d128_L6_gtask_s0] step 6000 loss 1.2645 val 0.5767 matched test 0.5467 7657s
+[plain_d128_L6_gtask_s0] step 7000 loss 1.2218 val 0.5837 matched test 0.564 8644s
+[plain_d128_L6_gtask_s0] step 8000 loss 1.1574 val 0.6073 matched test 0.5927 9735s
+{"name": "plain_d128_L6_gtask_s0", "d": 128, "layers": 6, "g_task": true, "seed": 0, "params": 896718, "steps": 8000, "batch": 128, "lr": 0.0005, "columns": "H0,H1,H2,all", "train": [0.9823, 0.72, 0.806, 0.6187], "val": [0.986, 0.6997, 0.8073, 0.61], "val_counts_baseline": 0.7203333333333334, "test": [0.982, 0.7033, 0.776, 0.576], "large": [0.596, 0.3167, 0.6033, 0.202], "g_task_accuracy": 0.9747, "seconds": 9749}

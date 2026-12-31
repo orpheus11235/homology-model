@@ -1,0 +1,6 @@
+by hand matched {'n': 3000, 'all': 0.99967, 'each': [1.0, 0.99967, 0.99967]} 3s
+by hand 14-40 vertices {'n': 500, 'all': 1.0, 'each': [1.0, 1.0, 1.0]} 4s
+by hand 41-60 vertices {'n': 300, 'all': 1.0, 'each': [1.0, 1.0, 1.0]} 6s
+neural matched {'n': 3000, 'all': 1.0, 'each': [1.0, 1.0, 1.0]} 322s
+neural 14-40 vertices {'n': 500, 'all': 1.0, 'each': [1.0, 1.0, 1.0]} 398s
+neural 41-60 vertices {'n': 300, 'all': 0.99667, 'each': [1.0, 0.99667, 0.99667]} 534s

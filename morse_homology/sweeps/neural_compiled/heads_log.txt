@@ -1,0 +1,10 @@
+links step 600 | graph exact 0.9983 pieces 0.9983 (old head 0.9983 0.9983) 66s
+links step 1200 | graph exact 0.9983 pieces 0.9983 (old head 0.9983 0.9983) 133s
+links step 1800 | graph exact 0.9983 pieces 0.9983 (old head 0.9983 0.9983) 200s
+links step 2400 | graph exact 0.9983 pieces 0.9983 (old head 0.9983 0.9983) 268s
+links step 3000 | graph exact 0.9983 pieces 0.9983 (old head 0.9983 0.9983) 335s
+graph step 600 | graph exact 0.9400 pieces 1.0000 (old head 0.9483 1.0000) 131s
+graph step 1200 | graph exact 0.9400 pieces 1.0000 (old head 0.9483 1.0000) 257s
+graph step 1800 | graph exact 0.9433 pieces 1.0000 (old head 0.9483 1.0000) 385s
+graph step 2400 | graph exact 0.9483 pieces 1.0000 (old head 0.9483 1.0000) 512s
+graph step 3000 | graph exact 0.9433 pieces 1.0000 (old head 0.9483 1.0000) 624s

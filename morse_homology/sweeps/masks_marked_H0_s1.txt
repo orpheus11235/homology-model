@@ -1,0 +1,10 @@
+H_0 seed 1 step 100 loss 1.492 heads 20 neurons 1223 49s
+H_0 seed 1 step 200 loss 1.937 heads 11 neurons 729 102s
+H_0 seed 1 step 300 loss 1.553 heads 9 neurons 473 151s
+H_0 seed 1 step 400 loss 1.361 heads 9 neurons 361 195s
+H_0 seed 1 step 500 loss 1.275 heads 8 neurons 279 244s
+H_0 seed 1 step 600 loss 1.054 heads 7 neurons 238 273s
+H_0 seed 1 step 700 loss 1.018 heads 7 neurons 222 303s
+H_0 seed 1 step 800 loss 1.058 heads 7 neurons 204 351s
+H_0 seed 1 step 900 loss 0.909 heads 7 neurons 196 391s
+H_0 seed 1: kept heads 7/24 neurons 196/1536 accuracy with only these {'closed': [96.8, 37.3, 65.7], 'bounded': [94.0, 25.0, 59.9]}

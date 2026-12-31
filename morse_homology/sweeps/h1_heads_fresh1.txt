@@ -1,0 +1,30 @@
+H_1 heads [(0, 1), (1, 3)]  heads needed by all three [(0, 0), (0, 2), (0, 3), (1, 1), (1, 2)]
+intact                     closed  98.8  98.8  99.4  bounded  99.5  98.8  99.9
+all H_1 heads off          closed  96.9  66.7  95.6  bounded  96.6  57.0  98.9
+H_1 head (0, 1) off        closed  96.3  66.9  95.8  bounded  97.3  88.1  99.0
+H_1 head (1, 3) off        closed  97.6  83.1  96.5  bounded  98.1  69.8  98.2
+random slice 0 layer 0     closed  97.2  91.6  97.1  bounded  96.0  85.7  99.3
+random slice 1 layer 1     closed  98.8  97.4  98.8  bounded  98.7  96.9  99.6
+random slice 2 layer 0     closed  98.4  92.6  98.5  bounded  99.3  96.1  99.3
+random slice 3 layer 1     closed  99.1  97.9  99.1  bounded  98.5  96.4  99.5
+random slice 4 layer 0     closed  97.7  81.0  98.0  bounded  98.1  88.5  99.4
+random slice 5 layer 1     closed  99.0  98.4  99.0  bounded  98.9  96.4  99.6
+random slice 6 layer 0     closed  98.6  87.4  98.5  bounded  99.1  96.6  99.6
+random slice 7 layer 1     closed  98.7  97.7  98.7  bounded  98.1  96.8  99.6
+random slice 8 layer 0     closed  98.1  95.6  97.6  bounded  98.7  84.7  99.1
+random slice 9 layer 1     closed  98.4  96.9  98.9  bounded  98.8  95.9  99.7
+random slice 10 layer 0    closed  98.3  94.6  97.9  bounded  98.3  92.0  99.0
+random slice 11 layer 1    closed  99.2  98.2  99.0  bounded  98.7  98.1  99.5
+random slice 12 layer 0    closed  98.1  90.5  98.1  bounded  98.8  96.9  99.6
+random slice 13 layer 1    closed  98.1  98.2  97.6  bounded  99.1  97.0  99.5
+random slice 14 layer 0    closed  98.5  92.2  98.5  bounded  98.6  88.2  99.3
+random slice 15 layer 1    closed  98.8  98.3  99.1  bounded  98.3  97.4  99.5
+random slice 16 layer 0    closed  97.7  90.4  97.8  bounded  98.7  92.1  99.4
+random slice 17 layer 1    closed  98.7  98.4  98.6  bounded  99.1  98.2  99.8
+random slice 18 layer 0    closed  96.4  81.9  96.2  bounded  97.7  82.7  99.4
+random slice 19 layer 1    closed  97.7  96.6  97.6  bounded  98.4  96.5  99.4
+random slices 0 both layers closed  97.5  79.6  97.5  bounded  94.1  73.5  98.9
+random slices 1 both layers closed  98.0  92.7  98.4  bounded  96.9  93.6  99.4
+random slices 2 both layers closed  98.1  80.2  98.0  bounded  95.2  81.3  99.4
+random slices 3 both layers closed  98.2  89.9  97.8  bounded  97.5  94.9  99.5
+random slices 4 both layers closed  98.0  87.6  97.7  bounded  99.1  74.8  98.7

@@ -1,0 +1,13 @@
+intact                           closed  99.8  99.1  99.1  bounded  99.9  68.4  91.7 
+before layer 2: piece signal     closed  99.9  98.8  98.1  bounded  99.9  67.8  91.7 variance removed 0.04
+before layer 2: random a         closed  96.7  90.2  43.8  bounded  98.6  56.4  80.0 variance removed 0.26
+before layer 2: random b         closed  99.0  73.5  35.6  bounded  99.6  54.0  75.4 variance removed 0.21
+before layer 2: largest variance closed  14.4   4.7  59.9  bounded  32.3  12.2  15.1 variance removed 0.98
+before layer 3: piece signal     closed 100.0  99.1  97.3  bounded  99.9  66.1  90.9 variance removed 0.08
+before layer 3: random a         closed  99.8  97.6  85.5  bounded  99.9  62.0  86.5 variance removed 0.24
+before layer 3: random b         closed  99.7  95.7  36.1  bounded  99.7  58.5  85.7 variance removed 0.26
+before layer 3: largest variance closed  15.9   8.0  29.2  bounded  36.3  17.2  45.4 variance removed 0.96
+before layer 4: piece signal     closed  99.9  99.2  97.4  bounded  99.9  66.5  91.0 variance removed 0.12
+before layer 4: random a         closed  99.8  98.5  61.1  bounded  99.9  64.0  89.7 variance removed 0.25
+before layer 4: random b         closed  99.7  98.7  98.4  bounded  99.7  63.8  90.7 variance removed 0.24
+before layer 4: largest variance closed  29.9  25.7  43.4  bounded  49.7  25.0  53.5 variance removed 0.91

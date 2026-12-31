@@ -1,0 +1,9 @@
+[plain_d128_L6_s0] step 1000 loss 2.3668 val 0.348 matched test 0.288 482s
+[plain_d128_L6_s0] step 2000 loss 1.907 val 0.43 matched test 0.35 972s
+[plain_d128_L6_s0] step 3000 loss 1.6245 val 0.4933 matched test 0.452 1449s
+[plain_d128_L6_s0] step 4000 loss 1.4854 val 0.5257 matched test 0.486 1932s
+[plain_d128_L6_s0] step 5000 loss 1.375 val 0.561 matched test 0.528 2411s
+[plain_d128_L6_s0] step 6000 loss 1.3085 val 0.574 matched test 0.544 2894s
+[plain_d128_L6_s0] step 7000 loss 1.2158 val 0.6007 matched test 0.5547 3372s
+[plain_d128_L6_s0] step 8000 loss 1.1384 val 0.6277 matched test 0.594 3865s
+{"name": "plain_d128_L6_s0", "d": 128, "layers": 6, "g_task": false, "seed": 0, "params": 896718, "steps": 8000, "batch": 128, "lr": 0.0005, "columns": "H0,H1,H2,all", "train": [0.9787, 0.7157, 0.8237, 0.637], "val": [0.9767, 0.707, 0.821, 0.6303], "val_counts_baseline": 0.7203333333333334, "test": [0.9753, 0.6853, 0.7887, 0.5853], "large": [0.278, 0.2167, 0.4607, 0.1087], "g_task_accuracy": null, "seconds": 3877}

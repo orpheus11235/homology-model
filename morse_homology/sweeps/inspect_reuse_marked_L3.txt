@@ -1,0 +1,20 @@
+intact                           closed  99.7  99.7  99.7  bounded  99.7  98.7  99.2 
+layer 3: same-piece readable at start 0.946
+L3 piece signal, 16 dims         closed  99.7  99.7  99.7  bounded  99.7  98.7  99.2 variance removed 0.01  still readable 0.944
+L3 control 0, 16 dims            closed  99.8  99.7  99.7  bounded  99.7  98.8  99.1 variance removed 0.01  still readable 0.946
+L3 control 1, 16 dims            closed  99.7  99.7  99.7  bounded  99.7  98.7  99.1 variance removed 0.01  still readable 0.942
+L3 piece signal, 32 dims         closed  99.7  99.7  99.7  bounded  99.7  98.7  99.0 variance removed 0.02  still readable 0.946
+L3 control 0, 32 dims            closed  99.7  99.7  99.7  bounded  99.6  98.6  99.0 variance removed 0.02  still readable 0.943
+L3 control 1, 32 dims            closed  99.7  99.7  99.7  bounded  99.6  97.9  99.0 variance removed 0.02  still readable 0.942
+L3 piece signal, 48 dims         closed  99.7  99.7  99.7  bounded  99.8  98.6  99.2 variance removed 0.05  still readable 0.943
+L3 control 0, 48 dims            closed  99.3  98.7  99.3  bounded  99.4  96.6  98.2 variance removed 0.04  still readable 0.944
+L3 control 1, 48 dims            closed  99.6  99.7  99.6  bounded  99.5  98.0  98.9 variance removed 0.04  still readable 0.944
+L3 piece signal, 64 dims         closed  99.7  99.5  99.7  bounded  99.7  98.6  99.0 variance removed 0.08  still readable 0.935
+L3 control 0, 64 dims            closed  99.7  98.0  99.3  bounded  99.6  93.7  98.5 variance removed 0.08  still readable 0.934
+L3 control 1, 64 dims            closed  98.3  91.3  98.7  bounded  99.2  93.2  97.3 variance removed 0.08  still readable 0.934
+L3 piece signal, 80 dims         closed  99.6  99.5  99.5  bounded  99.6  97.6  98.5 variance removed 0.13  still readable 0.920
+L3 control 0, 80 dims            closed  99.2  95.6  94.9  bounded  98.7  90.9  94.3 variance removed 0.13  still readable 0.930
+L3 control 1, 80 dims            closed  97.6  89.6  97.3  bounded  97.0  90.5  97.4 variance removed 0.12  still readable 0.910
+L3 piece signal, 96 dims         closed  98.4  96.8  98.0  bounded  98.9  94.9  97.6 variance removed 0.20  still readable 0.909
+L3 control 0, 96 dims            closed  86.5  61.8  91.7  bounded  91.9  53.7  88.7 variance removed 0.20  still readable 0.911
+L3 control 1, 96 dims            closed  97.2  82.9  66.7  bounded  96.3  52.7  85.2 variance removed 0.21  still readable 0.920

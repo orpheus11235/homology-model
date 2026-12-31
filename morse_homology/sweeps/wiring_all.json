@@ -1,0 +1,90 @@
+{
+ "H0": {
+  "n_wirings": 900,
+  "n_correct": 4,
+  "correct": [
+   [
+    1.0,
+    "nodes [lower b0=0] joined by [upper b0>=2] walking down"
+   ],
+   [
+    0.996,
+    "nodes [lower b0=0] joined by [lower b1=0] walking down"
+   ],
+   [
+    0.9927,
+    "nodes [lower b0=0] joined by [all b0=1] walking down"
+   ],
+   [
+    0.9913,
+    "nodes [lower b0=0] joined by [lower b0=1] walking down"
+   ]
+  ],
+  "median_accuracy": 0.05999999865889549
+ },
+ "H2": {
+  "n_wirings": 900,
+  "n_correct": 12,
+  "correct": [
+   [
+    1.0,
+    "nodes [upper b0=0] joined by [upper b1=0] walking up minus rim"
+   ],
+   [
+    1.0,
+    "nodes [upper b0=0] joined by [upper b0>=2] walking up minus rim"
+   ],
+   [
+    1.0,
+    "nodes [upper b0=0] joined by [lower b1=0] walking up minus rim"
+   ],
+   [
+    1.0,
+    "nodes [upper b0=0] joined by [lower b0>=2] walking up minus rim"
+   ],
+   [
+    1.0,
+    "nodes [upper b0=0] joined by [all b1>=1] walking up minus rim"
+   ],
+   [
+    1.0,
+    "nodes [upper b0=0] joined by [all b0=1] walking up minus rim"
+   ],
+   [
+    1.0,
+    "nodes [lower b0=0] joined by [upper b1=0] walking down minus rim"
+   ],
+   [
+    0.996,
+    "nodes [upper b0=0] joined by [upper b0=1] walking up minus rim"
+   ],
+   [
+    0.996,
+    "nodes [lower b0=0] joined by [all b1>=1] walking down minus rim"
+   ],
+   [
+    0.9927,
+    "nodes [lower b0=0] joined by [lower b0>=2] walking down minus rim"
+   ],
+   [
+    0.9907,
+    "nodes [lower b1>=1] joined by [upper b1=0] walking up minus rim"
+   ],
+   [
+    0.9907,
+    "nodes [lower b1>=1] joined by [lower b1=0] walking up minus rim"
+   ]
+  ],
+  "median_accuracy": 0.036666665226221085
+ },
+ "H1": {
+  "n_wirings": 729,
+  "n_correct": 1,
+  "correct": [
+   [
+    1.0,
+    "lower H0,H2,one,b0,b1 = [1, 1, -1, 1, -1]"
+   ]
+  ]
+ }
+}

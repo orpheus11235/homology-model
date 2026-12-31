@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" width="860" height="380" role="img" font-family="Liberation Sans, Arial, Helvetica, sans-serif"><title>One attention head: a vertex collects a weighted average from the others</title><defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.8 L9,5 L0,9.2 z" fill="#5c5c5c"/></marker></defs><rect width="860" height="380" fill="#ffffff"/><text x="215.0" y="28.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">one head, seen from vertex v</text>
+<line x1="310.0" y1="84.4" x2="116.0" y2="187.5" stroke="#f47230" stroke-width="10.3" stroke-linecap="round"/>
+<line x1="335.0" y1="163.0" x2="116.0" y2="196.0" stroke="#f47230" stroke-width="6.3" stroke-linecap="round"/>
+<line x1="335.0" y1="241.6" x2="116.0" y2="204.5" stroke="#f47230" stroke-width="3.1" stroke-linecap="round"/>
+<line x1="310.0" y1="320.2" x2="116.0" y2="213.0" stroke="#f47230" stroke-width="2.3" stroke-linecap="round"/>
+<circle cx="330.0" cy="75.0" r="19" fill="#dcebfb" stroke="#257de0" stroke-width="2"/>
+<text x="330.0" y="81.0" font-size="16" fill="#191919" text-anchor="middle">a</text>
+<rect x="201.4" y="118.0" width="46.0" height="23.0" rx="5" fill="#ffffff" stroke="#c9c9c9" stroke-width="1"/>
+<text x="224.4" y="135.0" font-size="13" fill="#191919" text-anchor="middle">55%</text>
+<circle cx="355.0" cy="160.0" r="19" fill="#dcebfb" stroke="#257de0" stroke-width="2"/>
+<text x="355.0" y="166.0" font-size="16" fill="#191919" text-anchor="middle">b</text>
+<rect x="215.4" y="165.6" width="46.0" height="23.0" rx="5" fill="#ffffff" stroke="#c9c9c9" stroke-width="1"/>
+<text x="238.4" y="182.6" font-size="13" fill="#191919" text-anchor="middle">30%</text>
+<circle cx="355.0" cy="245.0" r="19" fill="#dcebfb" stroke="#257de0" stroke-width="2"/>
+<text x="355.0" y="251.0" font-size="16" fill="#191919" text-anchor="middle">c</text>
+<rect x="215.4" y="213.2" width="46.0" height="23.0" rx="5" fill="#ffffff" stroke="#c9c9c9" stroke-width="1"/>
+<text x="238.4" y="230.2" font-size="13" fill="#191919" text-anchor="middle">10%</text>
+<circle cx="330.0" cy="330.0" r="19" fill="#dcebfb" stroke="#257de0" stroke-width="2"/>
+<text x="330.0" y="336.0" font-size="16" fill="#191919" text-anchor="middle">d</text>
+<rect x="201.4" y="260.8" width="46.0" height="23.0" rx="5" fill="#ffffff" stroke="#c9c9c9" stroke-width="1"/>
+<text x="224.4" y="277.8" font-size="13" fill="#191919" text-anchor="middle">5%</text>
+<circle cx="90.0" cy="200.0" r="23" fill="#d5f4ed" stroke="#00b894" stroke-width="2"/>
+<text x="90.0" y="206.0" font-size="17" fill="#191919" text-anchor="middle">v</text>
+<text x="630.0" y="28.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">a layer has 4 heads side by side</text>
+<rect x="480.0" y="58.0" width="90.0" height="38.0" rx="8" fill="#fde6da" stroke="#f47230" stroke-width="1.5"/>
+<text x="525.0" y="81.9" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">head 1</text>
+<line x1="574.0" y1="77.0" x2="640.0" y2="155.0" stroke="#5c5c5c" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="480.0" y="110.0" width="90.0" height="38.0" rx="8" fill="#fde6da" stroke="#f47230" stroke-width="1.5"/>
+<text x="525.0" y="133.9" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">head 2</text>
+<line x1="574.0" y1="129.0" x2="640.0" y2="155.0" stroke="#5c5c5c" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="480.0" y="162.0" width="90.0" height="38.0" rx="8" fill="#fde6da" stroke="#f47230" stroke-width="1.5"/>
+<text x="525.0" y="185.9" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">head 3</text>
+<line x1="574.0" y1="181.0" x2="640.0" y2="155.0" stroke="#5c5c5c" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="480.0" y="214.0" width="90.0" height="38.0" rx="8" fill="#fde6da" stroke="#f47230" stroke-width="1.5"/>
+<text x="525.0" y="237.9" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">head 4</text>
+<line x1="574.0" y1="233.0" x2="640.0" y2="155.0" stroke="#5c5c5c" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="652.0" cy="155.0" r="13" fill="#ffffff" stroke="#191919" stroke-width="2"/>
+<text x="652.0" y="161.0" font-size="18" fill="#191919" text-anchor="middle">+</text>
+<line x1="667.0" y1="155.0" x2="706.0" y2="155.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
+<rect x="710.0" y="125.0" width="130.0" height="60.0" rx="8" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
+<text x="775.0" y="151.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">new vector</text>
+<text x="775.0" y="169.7" font-size="13" fill="#5c5c5c" text-anchor="middle">for v</text>
+<text x="480.0" y="296.0" font-size="14" fill="#5c5c5c" text-anchor="start">Each head has its own way of choosing the percentages</text>
+<text x="480.0" y="314.9" font-size="14" fill="#5c5c5c" text-anchor="start">and its own part of the message to pass on. So different</text>
+<text x="480.0" y="333.8" font-size="14" fill="#5c5c5c" text-anchor="start">heads can do different jobs, or they may not.</text></svg>

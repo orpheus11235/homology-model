@@ -1,0 +1,20 @@
+matched test [0.986, 0.984, 0.9927, 0.9813] large [0.7107, 0.6353, 0.7707, 0.5993]
+intact             closed  98.9  98.9  99.0  bounded  99.3  99.2  99.8 
+no head 0.0        closed  97.0  91.8  96.4  bounded  96.7  84.3  99.0   <- H_1 head
+no head 0.1        closed  43.6  35.7  51.8  bounded  63.6  60.1  83.0 
+no head 0.2        closed  98.1  89.7  97.5  bounded  97.7  82.7  99.0   <- H_1 head
+no head 0.3        closed  92.7  74.6  94.1  bounded  93.6  66.4  98.0 
+no head 1.0        closed  98.1  65.9  62.8  bounded  97.1  92.0  96.6 
+no head 1.1        closed  98.9  97.5  99.0  bounded  98.4  97.8  98.6 
+no head 1.2        closed  95.6  93.5  93.5  bounded  97.4  95.4  98.4 
+no head 1.3        closed  95.9  67.0  97.3  bounded  97.9  51.8  99.0   <- H_1 head
+random slice 0     closed  98.8  98.1  98.5  bounded  98.8  98.8  99.5 
+random slice 1     closed  98.6  98.4  98.4  bounded  98.8  98.5  99.4 
+random slice 2     closed  98.5  98.6  98.8  bounded  98.7  97.1  99.3 
+random slice 3     closed  98.6  98.7  97.9  bounded  98.3  98.0  99.1 
+random slice 4     closed  98.1  98.3  98.0  bounded  98.8  97.6  99.5 
+random slice 5     closed  98.5  97.3  97.4  bounded  98.3  96.8  99.4 
+random slice 6     closed  98.8  98.1  98.8  bounded  98.9  96.4  99.4 
+random slice 7     closed  98.4  92.7  97.9  bounded  98.8  92.3  99.2 
+random slice 8     closed  98.6  98.3  98.7  bounded  98.7  98.0  99.4 
+random slice 9     closed  98.4  98.5  98.2  bounded  98.7  98.3  99.2 

@@ -1,0 +1,19 @@
+facts agree with labels: 1.0 1.0
+trained   after 0 layers: on boundary 0.611  piece has boundary 0.584  same piece (non-neighbours) 0.827
+trained   after 1 layers: on boundary 0.709  piece has boundary 0.693  same piece (non-neighbours) 0.893
+trained   after 2 layers: on boundary 0.770  piece has boundary 0.741  same piece (non-neighbours) 0.960
+trained   after 3 layers: on boundary 0.802  piece has boundary 0.797  same piece (non-neighbours) 0.969
+trained   after 4 layers: on boundary 0.805  piece has boundary 0.857  same piece (non-neighbours) 0.978
+trained   after 5 layers: on boundary 0.819  piece has boundary 0.893  same piece (non-neighbours) 0.980
+trained   after 6 layers: on boundary 0.830  piece has boundary 0.932  same piece (non-neighbours) 0.979
+untrained after 0 layers: on boundary 0.610  piece has boundary 0.582  same piece (non-neighbours) 0.868
+untrained after 1 layers: on boundary 0.572  piece has boundary 0.560  same piece (non-neighbours) 0.841
+untrained after 2 layers: on boundary 0.569  piece has boundary 0.549  same piece (non-neighbours) 0.822
+untrained after 3 layers: on boundary 0.580  piece has boundary 0.541  same piece (non-neighbours) 0.810
+untrained after 4 layers: on boundary 0.590  piece has boundary 0.537  same piece (non-neighbours) 0.802
+untrained after 5 layers: on boundary 0.588  piece has boundary 0.539  same piece (non-neighbours) 0.804
+untrained after 6 layers: on boundary 0.589  piece has boundary 0.534  same piece (non-neighbours) 0.800
+
+real	0m38.353s
+user	1m8.294s
+sys	0m1.516s

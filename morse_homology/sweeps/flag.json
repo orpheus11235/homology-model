@@ -1,0 +1,44 @@
+{
+ "14-40 vertices": {
+  "counts_baseline": 0.4735,
+  "rejected": 0.01258948407800543,
+  "n": 2000,
+  "exact G soft": 1.0,
+  "exact G rounded": 1.0,
+  "G 23k soft": 1.0,
+  "G 23k rounded": 1.0,
+  "G large soft": 1.0,
+  "G large rounded": 1.0,
+  "mean min/saddle/max, distance": [
+   2.8,
+   5.2,
+   4.5
+  ],
+  "mean min/saddle/max, random labels": [
+   5.0,
+   8.0,
+   4.9
+  ]
+ },
+ "41-60 vertices": {
+  "counts_baseline": 0.3955,
+  "rejected": 0.10898256947151529,
+  "n": 2000,
+  "exact G soft": 1.0,
+  "exact G rounded": 1.0,
+  "G 23k soft": 0.9975,
+  "G 23k rounded": 0.996,
+  "G large soft": 1.0,
+  "G large rounded": 1.0,
+  "mean min/saddle/max, distance": [
+   4.1,
+   9.1,
+   7.0
+  ],
+  "mean min/saddle/max, random labels": [
+   7.9,
+   14.0,
+   7.8
+  ]
+ }
+}

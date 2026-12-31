@@ -1,0 +1,15 @@
+accuracy on these surfaces (H_0, H_1, H_2): [0.998, 0.998, 0.998]
+trained   is a minimum: best 0.987 after layer 0
+trained   is a saddle: best 0.822 after layer 0
+trained   is a maximum: best 0.991 after layer 0
+trained   is on the boundary: best 1.000 after layer 0
+trained   share of H_0 (1/size): best 0.921 after layer 6
+trained   share of H_1: best 0.883 after layer 10
+trained   share of H_2: best 0.954 after layer 8
+untrained is a minimum: best 0.993 after layer 0
+untrained is a saddle: best 0.821 after layer 0
+untrained is a maximum: best 0.964 after layer 0
+untrained is on the boundary: best 0.601 after layer 1
+untrained share of H_0 (1/size): best 0.057 after layer 0
+untrained share of H_1: best -0.009 after layer 0
+untrained share of H_2: best -0.026 after layer 0

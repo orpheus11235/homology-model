@@ -1,0 +1,21 @@
+[separate_rare_fact_s0] 400 loss 16.2232 soft 0.14 hard 0.106 recall {'min': 0.0, 'regular': 0.9962, 'saddle': 0.0, 'max': 0.0} 32s
+[separate_rare_fact_s0] 800 loss 3.5253 soft 0.272 hard 0.014 recall {'min': 0.0, 'regular': 0.7604, 'saddle': 0.0386, 'max': 0.5931} 62s
+[separate_rare_fact_s0] 1200 loss 0.3160 soft 0.458 hard 0.0 recall {'min': 1.0, 'regular': 1.0, 'saddle': 0.001, 'max': 1.0} 93s
+[separate_rare_fact_s0] 1600 loss 0.1097 soft 0.968 hard 0.0 recall {'min': 1.0, 'regular': 0.5252, 'saddle': 0.0395, 'max': 1.0} 130s
+[separate_rare_fact_s0] 2000 loss 0.0779 soft 0.996 hard 0.0 recall {'min': 1.0, 'regular': 0.632, 'saddle': 0.0243, 'max': 1.0} 165s
+[separate_rare_fact_s0] 2400 loss 0.0441 soft 0.97 hard 0.0 recall {'min': 1.0, 'regular': 0.6153, 'saddle': 0.06, 'max': 1.0} 204s
+[separate_rare_fact_s0] 2800 loss 0.0438 soft 0.998 hard 0.0 recall {'min': 1.0, 'regular': 0.628, 'saddle': 0.0829, 'max': 1.0} 263s
+[separate_rare_fact_s0] 3200 loss 0.0131 soft 0.998 hard 0.0 recall {'min': 1.0, 'regular': 0.6232, 'saddle': 0.1571, 'max': 1.0} 322s
+[separate_rare_fact_s0] 3600 loss 0.0117 soft 0.998 hard 0.002 recall {'min': 1.0, 'regular': 0.9939, 'saddle': 0.1548, 'max': 1.0} 348s
+[separate_rare_fact_s0] 4000 loss 0.0061 soft 1.0 hard 0.0 recall {'min': 1.0, 'regular': 0.6316, 'saddle': 0.1767, 'max': 1.0} 387s
+[separate_rare_fact_s0] 4400 loss 0.0032 soft 1.0 hard 0.0 recall {'min': 1.0, 'regular': 0.632, 'saddle': 0.2652, 'max': 1.0} 442s
+[separate_rare_fact_s0] 4800 loss 0.0014 soft 1.0 hard 0.0 recall {'min': 1.0, 'regular': 0.6316, 'saddle': 0.2695, 'max': 1.0} 502s
+[separate_rare_fact_s0] 5200 loss 0.0012 soft 1.0 hard 0.0 recall {'min': 1.0, 'regular': 0.6314, 'saddle': 0.2667, 'max': 1.0} 570s
+[separate_rare_fact_s0] 5600 loss 0.0010 soft 1.0 hard 0.0 recall {'min': 1.0, 'regular': 0.6318, 'saddle': 0.2681, 'max': 1.0} 597s
+[separate_rare_fact_s0] 6000 loss 0.0008 soft 1.0 hard 0.0 recall {'min': 1.0, 'regular': 0.6323, 'saddle': 0.2676, 'max': 1.0} 631s
+[separate_rare_fact_s0] 6400 loss 0.0007 soft 1.0 hard 0.0 recall {'min': 1.0, 'regular': 0.6318, 'saddle': 0.2557, 'max': 1.0} 669s
+[separate_rare_fact_s0] 6800 loss 0.0007 soft 1.0 hard 0.0 recall {'min': 1.0, 'regular': 0.6318, 'saddle': 0.2652, 'max': 1.0} 722s
+[separate_rare_fact_s0] 7200 loss 0.0007 soft 1.0 hard 0.0 recall {'min': 1.0, 'regular': 0.6316, 'saddle': 0.2652, 'max': 1.0} 749s
+[separate_rare_fact_s0] 7600 loss 0.0007 soft 1.0 hard 0.0 recall {'min': 1.0, 'regular': 0.6316, 'saddle': 0.2652, 'max': 1.0} 794s
+[separate_rare_fact_s0] 8000 loss 0.0007 soft 1.0 hard 0.0 recall {'min': 1.0, 'regular': 0.6316, 'saddle': 0.2652, 'max': 1.0} 843s
+final {'weights': 'separate', 'start': 'rare', 'empty': False, 'fact': True, 'yesno': False, 'd': 32, 'seed': 0, 'steps': 8000, 'params': 69168, 'hard': 0.0, 'soft': 0.9993, 'soft_b0_b1_b2': [0.9993, 0.9993, 1.0], 'detector_recall': {'min': 1.0, 'regular': 0.6311, 'saddle': 0.267, 'max': 1.0}, 'copies_on_random_graphs': {'detect': [0.2243, 0.6012, 0.1622], 'min_g': [0.328, 0.5188, 0.1335], 'max_g': [0.4092, 0.4913, 0.138]}, 'swap_hard': {'detect': 0.0, 'min_g': 0.9743, 'max_g': 0.9417}, 'seconds': 879, 'found': False}

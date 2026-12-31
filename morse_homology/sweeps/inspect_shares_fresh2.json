@@ -1,0 +1,92 @@
+{
+ "known": {
+  "H_0 share": 1.0,
+  "H_1 share": 0.05,
+  "H_2 share": 0.417,
+  "curvature": 1.0
+ },
+ "untrained 0": {
+  "H_0 share": 0.052,
+  "H_1 share": 0.005,
+  "H_2 share": -0.013,
+  "curvature": 0.845
+ },
+ "untrained 1": {
+  "H_0 share": 0.065,
+  "H_1 share": -0.012,
+  "H_2 share": -0.022,
+  "curvature": 0.581
+ },
+ "untrained 2": {
+  "H_0 share": 0.08,
+  "H_1 share": -0.011,
+  "H_2 share": -0.031,
+  "curvature": 0.514
+ },
+ "untrained 3": {
+  "H_0 share": 0.07,
+  "H_1 share": -0.014,
+  "H_2 share": -0.034,
+  "curvature": 0.521
+ },
+ "untrained 4": {
+  "H_0 share": 0.068,
+  "H_1 share": -0.016,
+  "H_2 share": -0.032,
+  "curvature": 0.504
+ },
+ "untrained 5": {
+  "H_0 share": 0.074,
+  "H_1 share": -0.013,
+  "H_2 share": -0.028,
+  "curvature": 0.494
+ },
+ "untrained 6": {
+  "H_0 share": 0.069,
+  "H_1 share": -0.019,
+  "H_2 share": -0.03,
+  "curvature": 0.49
+ },
+ "trained 0": {
+  "H_0 share": 0.086,
+  "H_1 share": 0.044,
+  "H_2 share": 0.165,
+  "curvature": 1.0
+ },
+ "trained 1": {
+  "H_0 share": 0.775,
+  "H_1 share": 0.354,
+  "H_2 share": 0.792,
+  "curvature": 0.91
+ },
+ "trained 2": {
+  "H_0 share": 0.852,
+  "H_1 share": 0.705,
+  "H_2 share": 0.857,
+  "curvature": 0.928
+ },
+ "trained 3": {
+  "H_0 share": 0.861,
+  "H_1 share": 0.729,
+  "H_2 share": 0.872,
+  "curvature": 0.927
+ },
+ "trained 4": {
+  "H_0 share": 0.867,
+  "H_1 share": 0.769,
+  "H_2 share": 0.871,
+  "curvature": 0.926
+ },
+ "trained 5": {
+  "H_0 share": 0.868,
+  "H_1 share": 0.768,
+  "H_2 share": 0.865,
+  "curvature": 0.924
+ },
+ "trained 6": {
+  "H_0 share": 0.866,
+  "H_1 share": 0.766,
+  "H_2 share": 0.868,
+  "curvature": 0.923
+ }
+}

@@ -1,0 +1,13 @@
+train pool:
+  1723776 unique complexes from 600000 families (837s)
+test pool (separate families):
+  734472 unique complexes from 250000 families (1186s)
+train 200000, test 30000; positive rates train [0.28, 0.556, 0.443, 0.199, 0.098, 0.033] test [0.409, 0.439, 0.381, 0.357, 0.193, 0.067]
+count-matched set sizes E_0..E_5: [6000, 6000, 6000, 6000, 6000, 3970]
+saved data/hd.pt (238 MB) after 1232s
+count-MLP baseline: full test mean balanced 0.944, exact 0.691, per degree [0.978, 0.866, 0.888, 0.969, 0.977, 0.989]
+  on count-matched sets E_k (should be 0.5): [0.501, 0.496, 0.501, 0.5, 0.5, 0.5]
+constant answer: mean balanced 0.500, exact <= 0.241
+[  78.4 min] width  48 layers 4 seed 1 (  76902 params): matched 0.537 [0.61, 0.6, 0.51, 0.5, 0.5, 0.5]  full-test bal 0.945  exact 0.687  train bal 0.949  (4700s)
+/usr/lib64/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown: {'/mp-i7kk2v1i', '/mp-vh_bfrsl', '/mp-yqcdpdlu', '/mp-6mygixs0', '/mp-_31igbcw'}
+  warnings.warn(

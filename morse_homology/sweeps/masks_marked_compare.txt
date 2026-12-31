@@ -1,0 +1,62 @@
+-- heads: shared / smaller set, and what chance gives with the same number per layer
+   H0 s0 (7) & H0 s1 (7): 1.00  chance 0.89
+   H0 s0 (7) & H1 s0 (9): 1.00  chance 0.89
+   H0 s0 (7) & H1 s1 (9): 1.00  chance 0.89
+   H0 s0 (7) & H2 s0 (10): 0.86  chance 0.79
+   H0 s0 (7) & H2 s1 (8): 0.71  chance 0.68
+   H0 s1 (7) & H1 s0 (9): 1.00  chance 0.89
+   H0 s1 (7) & H1 s1 (9): 1.00  chance 0.89
+   H0 s1 (7) & H2 s0 (10): 0.86  chance 0.79
+   H0 s1 (7) & H2 s1 (8): 0.71  chance 0.68
+   H1 s0 (9) & H1 s1 (9): 1.00  chance 0.75
+   H1 s0 (9) & H2 s0 (10): 0.78  chance 0.67
+   H1 s0 (9) & H2 s1 (8): 0.75  chance 0.66
+   H1 s1 (9) & H2 s0 (10): 0.78  chance 0.67
+   H1 s1 (9) & H2 s1 (8): 0.75  chance 0.66
+   H2 s0 (10) & H2 s1 (8): 0.88  chance 0.66
+   kept per layer {'H0': [4, 3, 0, 0, 0, 0], 'H1': [4, 3, 1, 1, 0, 0], 'H2': [4, 2, 1, 1, 1, 1]}
+-- neurons: shared / smaller set, and what chance gives with the same number per layer
+   H0 s0 (200) & H0 s1 (196): 0.71  chance 0.15
+   H0 s0 (200) & H1 s0 (371): 0.71  chance 0.27
+   H0 s0 (200) & H1 s1 (371): 0.73  chance 0.26
+   H0 s0 (200) & H2 s0 (337): 0.66  chance 0.24
+   H0 s0 (200) & H2 s1 (324): 0.64  chance 0.24
+   H0 s1 (196) & H1 s0 (371): 0.71  chance 0.27
+   H0 s1 (196) & H1 s1 (371): 0.70  chance 0.27
+   H0 s1 (196) & H2 s0 (337): 0.64  chance 0.24
+   H0 s1 (196) & H2 s1 (324): 0.60  chance 0.23
+   H1 s0 (371) & H1 s1 (371): 0.76  chance 0.26
+   H1 s0 (371) & H2 s0 (337): 0.55  chance 0.26
+   H1 s0 (371) & H2 s1 (324): 0.61  chance 0.26
+   H1 s1 (371) & H2 s0 (337): 0.57  chance 0.26
+   H1 s1 (371) & H2 s1 (324): 0.58  chance 0.26
+   H2 s0 (337) & H2 s1 (324): 0.74  chance 0.24
+   kept per layer {'H0': [20, 41, 33, 20, 29, 57], 'H1': [27, 76, 66, 58, 55, 89], 'H2': [30, 57, 54, 46, 63, 87]}
+remove H0 not H2 (s0)         [1, 68]: {'closed': [99.6, 99.1, 99.6], 'bounded': [98.9, 95.8, 97.5]}
+   random, same size:              {'closed': [99.8, 99.6, 99.8], 'bounded': [99.2, 96.1, 97.8]}
+remove H2 not H0 (s0)         [4, 205]: {'closed': [99.3, 92.9, 85.2], 'bounded': [97.6, 63.4, 89.6]}
+   random, same size:              {'closed': [99.3, 99.3, 98.5], 'bounded': [98.8, 94.2, 96.1]}
+remove H0 not H1 (s0)         [0, 57]: {'closed': [99.6, 99.7, 99.6], 'bounded': [99.6, 97.9, 98.3]}
+   random, same size:              {'closed': [99.7, 99.8, 99.7], 'bounded': [99.9, 98.8, 98.4]}
+remove H1 not H0 (s0)         [2, 228]: {'closed': [97.3, 80.5, 94.1], 'bounded': [95.9, 54.6, 84.3]}
+   random, same size:              {'closed': [99.3, 73.2, 94.7], 'bounded': [98.6, 85.5, 95.5]}
+remove H1 not H2 (s0)         [2, 186]: {'closed': [95.7, 85.2, 95.4], 'bounded': [91.7, 68.5, 95.2]}
+   random, same size:              {'closed': [99.0, 86.1, 88.5], 'bounded': [97.1, 71.0, 91.0]}
+remove H2 not H1 (s0)         [3, 152]: {'closed': [99.7, 99.4, 89.8], 'bounded': [99.5, 95.9, 94.4]}
+   random, same size:              {'closed': [99.8, 97.8, 99.1], 'bounded': [99.7, 94.2, 98.6]}
+remove H0 and H2 (s0)         [6, 132]: {'closed': [13.8, 30.5, 66.8], 'bounded': [32.3, 28.1, 39.5]}
+   random, same size:              {'closed': [11.6, 29.1, 41.0], 'bounded': [33.2, 29.3, 19.6]}
+remove H0 not H2 (s1)         [2, 79]: {'closed': [98.1, 92.8, 97.8], 'bounded': [96.2, 84.5, 95.7]}
+   random, same size:              {'closed': [94.9, 83.4, 54.1], 'bounded': [87.8, 68.4, 75.2]}
+remove H2 not H0 (s1)         [3, 207]: {'closed': [99.6, 83.5, 79.5], 'bounded': [98.7, 58.6, 92.9]}
+   random, same size:              {'closed': [99.5, 96.7, 97.1], 'bounded': [98.7, 90.5, 95.2]}
+remove H0 not H1 (s1)         [0, 58]: {'closed': [99.7, 99.7, 99.7], 'bounded': [99.6, 98.5, 98.8]}
+   random, same size:              {'closed': [99.7, 99.7, 99.7], 'bounded': [99.7, 98.4, 98.4]}
+remove H1 not H0 (s1)         [2, 233]: {'closed': [99.0, 73.3, 93.7], 'bounded': [98.1, 40.2, 93.5]}
+   random, same size:              {'closed': [99.6, 99.0, 98.4], 'bounded': [99.1, 93.3, 93.6]}
+remove H1 not H2 (s1)         [3, 182]: {'closed': [94.6, 73.6, 93.0], 'bounded': [85.8, 64.0, 88.9]}
+   random, same size:              {'closed': [98.6, 93.0, 91.1], 'bounded': [97.5, 85.1, 92.8]}
+remove H2 not H1 (s1)         [2, 135]: {'closed': [99.5, 99.6, 91.1], 'bounded': [99.4, 96.2, 93.3]}
+   random, same size:              {'closed': [99.5, 99.5, 99.5], 'bounded': [99.4, 97.2, 98.4]}
+remove H0 and H2 (s1)         [5, 117]: {'closed': [10.2, 18.3, 48.1], 'bounded': [26.7, 28.4, 57.0]}
+   random, same size:              {'closed': [10.0, 19.5, 47.4], 'bounded': [32.1, 22.0, 20.3]}

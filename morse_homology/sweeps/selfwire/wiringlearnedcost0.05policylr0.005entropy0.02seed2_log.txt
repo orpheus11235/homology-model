@@ -1,0 +1,21 @@
+[blank_learned_cost0.05_s2] 400 loss 4.369 H0,H1,H2 [0.25, 0.3, 0.41] all 0.043 modules [1, 1, 1] h0 [0, 0, 0, 0] h2 [1, 2, 0, 0] signs [0, 1, 0] sure 0.27 196s
+[blank_learned_cost0.05_s2] 800 loss 2.440 H0,H1,H2 [0.8, 0.26, 0.83] all 0.220 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [0, 2, 0, 1] signs [1, 0, 0] sure 0.44 309s
+[blank_learned_cost0.05_s2] 1200 loss 1.498 H0,H1,H2 [0.89, 0.27, 0.99] all 0.257 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [0, 2, 0, 1] signs [1, 0, 0] sure 0.72 408s
+[blank_learned_cost0.05_s2] 1600 loss 0.944 H0,H1,H2 [0.84, 0.32, 0.99] all 0.267 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [0, 2, 0, 1] signs [1, 0, 0] sure 0.75 500s
+[blank_learned_cost0.05_s2] 2000 loss 1.306 H0,H1,H2 [0.84, 0.32, 0.99] all 0.277 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [0, 2, 0, 1] signs [1, 0, 0] sure 0.77 589s
+[blank_learned_cost0.05_s2] 2400 loss 1.092 H0,H1,H2 [0.86, 0.3, 0.99] all 0.273 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [0, 2, 0, 1] signs [1, 0, 0] sure 0.79 672s
+[blank_learned_cost0.05_s2] 2800 loss 0.785 H0,H1,H2 [0.85, 0.31, 0.99] all 0.287 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [0, 2, 0, 1] signs [1, 0, 0] sure 0.83 754s
+[blank_learned_cost0.05_s2] 3200 loss 0.661 H0,H1,H2 [0.83, 0.34, 0.99] all 0.277 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [0, 2, 0, 1] signs [1, 0, 0] sure 0.87 843s
+[blank_learned_cost0.05_s2] 3600 loss 0.650 H0,H1,H2 [0.83, 0.32, 0.99] all 0.270 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [0, 2, 0, 1] signs [1, 0, 0] sure 0.87 925s
+[blank_learned_cost0.05_s2] 4000 loss 0.830 H0,H1,H2 [0.81, 0.37, 0.98] all 0.300 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [0, 2, 0, 1] signs [1, 0, 0] sure 0.88 1011s
+[blank_learned_cost0.05_s2] 4400 loss 0.677 H0,H1,H2 [0.83, 0.32, 0.99] all 0.270 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [0, 2, 0, 1] signs [1, 0, 0] sure 0.88 1090s
+[blank_learned_cost0.05_s2] 4800 loss 0.746 H0,H1,H2 [0.83, 0.33, 0.99] all 0.280 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [0, 2, 0, 1] signs [1, 0, 0] sure 0.88 1171s
+[blank_learned_cost0.05_s2] 5200 loss 0.722 H0,H1,H2 [0.82, 0.35, 0.99] all 0.297 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [0, 2, 0, 1] signs [1, 0, 0] sure 0.88 1323s
+[blank_learned_cost0.05_s2] 5600 loss 0.703 H0,H1,H2 [0.83, 0.33, 0.99] all 0.283 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [0, 2, 0, 1] signs [1, 0, 0] sure 0.88 1448s
+[blank_learned_cost0.05_s2] 6000 loss 0.739 H0,H1,H2 [0.83, 0.35, 0.99] all 0.293 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [0, 2, 0, 1] signs [1, 0, 0] sure 0.88 1518s
+[blank_learned_cost0.05_s2] 6400 loss 0.763 H0,H1,H2 [0.83, 0.34, 0.99] all 0.290 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [0, 2, 0, 1] signs [1, 0, 0] sure 0.88 1589s
+[blank_learned_cost0.05_s2] 6800 loss 0.762 H0,H1,H2 [0.83, 0.36, 0.99] all 0.303 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [0, 2, 0, 1] signs [1, 0, 0] sure 0.88 1664s
+[blank_learned_cost0.05_s2] 7200 loss 0.749 H0,H1,H2 [0.82, 0.35, 0.99] all 0.300 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [0, 2, 0, 1] signs [1, 0, 0] sure 0.88 1739s
+[blank_learned_cost0.05_s2] 7600 loss 0.884 H0,H1,H2 [0.82, 0.36, 0.99] all 0.303 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [0, 2, 0, 1] signs [1, 0, 0] sure 0.88 1810s
+[blank_learned_cost0.05_s2] 8000 loss 0.583 H0,H1,H2 [0.83, 0.35, 0.99] all 0.297 modules [1, 1, 1] h0 [0, 1, 0, 0] h2 [0, 2, 0, 1] signs [1, 0, 0] sure 0.88 1877s
+final {'parts': 'blank', 'wiring': 'learned', 'cost': 0.05, 'seed': 2, 'steps': 8000, 'd': 56, 'pieces': 1, 'commit': 0.5, 'policy_lr': 0.005, 'entropy': 0.02, 'matched': 0.372, 'H0_H1_H2': [0.9993, 0.372, 0.9993], 'choice': {'m_detect': 1, 'm_h0': 1, 'm_h2': 1, 'h0_nodes': 0, 'h0_joins': 1, 'h0_side': 0, 'h0_minus1': 0, 'h2_nodes': 0, 'h2_joins': 2, 'h2_side': 0, 'h2_minus1': 1, 'formula': 22}, 'distinct_modules': 1, 'wiring_with_perfect_parts': [1.0, 0.338, 0.865], 'recall': {'min': 1.0, 'regular': 0.5853, 'saddle': 0.0001, 'max': 0.9358}, 'seconds': 1885}

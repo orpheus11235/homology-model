@@ -1,0 +1,11 @@
+intact                           closed  99.8  99.1  99.1  bounded  99.9  68.4  91.7 
+no att from layer 5 on           closed  99.8  99.3  98.5  bounded  99.9  62.8  89.2 
+no att from layer 4 on           closed  99.7  95.4  94.0  bounded  99.6  58.2  78.6 
+no att from layer 3 on           closed  95.4  88.8  75.7  bounded  90.5  54.0  66.5 
+no att from layer 2 on           closed  89.8  81.5  60.4  bounded  77.6  46.2  61.5 
+no att from layer 1 on           closed  23.4   8.2   9.4  bounded  38.9  24.1  40.6 
+no ff from layer 5 on            closed  93.6  75.9  35.9  bounded  96.9  35.6  57.7 
+no ff from layer 4 on            closed  87.6  58.7  30.4  bounded  91.3  32.8  51.9 
+no ff from layer 3 on            closed  86.7  36.7  30.6  bounded  85.2  32.0  48.1 
+no ff from layer 2 on            closed  71.5  30.1  30.4  bounded  75.9  30.8  46.9 
+no ff from layer 1 on            closed  32.0  29.1  24.1  bounded  32.0  28.5  47.3 

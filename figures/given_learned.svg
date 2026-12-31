@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" role="img" font-family="Liberation Sans, Arial, Helvetica, sans-serif"><title>For each experiment: were the parts and the wiring given or learned, and how many runs solved the task</title><defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.8 L9,5 L0,9.2 z" fill="#5c5c5c"/></marker></defs><rect width="860" height="440" fill="#ffffff"/><text x="395.0" y="30.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">the parts (G)</text>
+<text x="555.0" y="30.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">the wiring</text>
+<text x="735.0" y="30.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">result</text>
+<text x="20.0" y="75.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">A</text>
+<text x="48.0" y="75.0" font-size="14" fill="#191919" text-anchor="start">assembled by hand</text>
+<rect x="320.0" y="48.0" width="150.0" height="42.0" rx="6" fill="#f3f3f1" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="395.0" y="74.0" font-size="13" fill="#191919" text-anchor="middle">given</text>
+<rect x="475.0" y="48.0" width="160.0" height="42.0" rx="6" fill="#f3f3f1" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="555.0" y="74.0" font-size="13" fill="#191919" text-anchor="middle">given</text>
+<text x="655.0" y="75.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">99.97% right</text>
+<text x="20.0" y="131.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">B</text>
+<text x="48.0" y="131.0" font-size="14" fill="#191919" text-anchor="start">ordinary transformer</text>
+<rect x="320.0" y="104.0" width="150.0" height="42.0" rx="6" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="395.0" y="130.0" font-size="13" fill="#191919" text-anchor="middle">not built in</text>
+<rect x="475.0" y="104.0" width="160.0" height="42.0" rx="6" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="555.0" y="130.0" font-size="13" fill="#191919" text-anchor="middle">not built in</text>
+<text x="655.0" y="131.0" font-size="14" fill="#191919" text-anchor="start">98% right, 4 of 4 runs</text>
+<text x="20.0" y="187.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">C</text>
+<text x="48.0" y="187.0" font-size="14" fill="#191919" text-anchor="start">parts from the answers alone</text>
+<rect x="320.0" y="160.0" width="150.0" height="42.0" rx="6" fill="#fde6da" stroke="#f47230" stroke-width="1.5"/>
+<text x="395.0" y="186.0" font-size="13" fill="#191919" text-anchor="middle">learned</text>
+<rect x="475.0" y="160.0" width="160.0" height="42.0" rx="6" fill="#f3f3f1" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="555.0" y="186.0" font-size="13" fill="#191919" text-anchor="middle">given</text>
+<text x="655.0" y="187.0" font-size="14" fill="#191919" text-anchor="start">solved by 1 of 5 runs</text>
+<text x="48.0" y="243.0" font-size="14" fill="#191919" text-anchor="start">the same, told one fact</text>
+<rect x="320.0" y="216.0" width="150.0" height="42.0" rx="6" fill="#fde6da" stroke="#f47230" stroke-width="1.5"/>
+<text x="395.0" y="242.0" font-size="13" fill="#191919" text-anchor="middle">learned</text>
+<rect x="475.0" y="216.0" width="160.0" height="42.0" rx="6" fill="#f3f3f1" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="555.0" y="242.0" font-size="13" fill="#191919" text-anchor="middle">given</text>
+<text x="655.0" y="243.0" font-size="14" fill="#191919" text-anchor="start">solved by 10 of 10 runs</text>
+<text x="20.0" y="299.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">D</text>
+<text x="48.0" y="299.0" font-size="14" fill="#191919" text-anchor="start">may choose to reuse one part</text>
+<rect x="320.0" y="272.0" width="150.0" height="42.0" rx="6" fill="#fde6da" stroke="#f47230" stroke-width="1.5"/>
+<text x="395.0" y="298.0" font-size="13" fill="#191919" text-anchor="middle">learned</text>
+<rect x="475.0" y="272.0" width="160.0" height="42.0" rx="6" fill="#fde6da" stroke="#f47230" stroke-width="1.5"/>
+<text x="555.0" y="298.0" font-size="13" fill="#191919" text-anchor="middle">which part goes where</text>
+<text x="655.0" y="299.0" font-size="14" fill="#191919" text-anchor="start">solved by 5 of 5 runs</text>
+<text x="20.0" y="355.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">E</text>
+<text x="48.0" y="355.0" font-size="14" fill="#191919" text-anchor="start">parts and wiring together</text>
+<rect x="320.0" y="328.0" width="150.0" height="42.0" rx="6" fill="#fde6da" stroke="#f47230" stroke-width="1.5"/>
+<text x="395.0" y="354.0" font-size="13" fill="#191919" text-anchor="middle">learned</text>
+<rect x="475.0" y="328.0" width="160.0" height="42.0" rx="6" fill="#fde6da" stroke="#f47230" stroke-width="1.5"/>
+<text x="555.0" y="354.0" font-size="13" fill="#191919" text-anchor="middle">learned</text>
+<text x="655.0" y="355.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">solved by 0 of 5 runs</text>
+<text x="430.0" y="408.0" font-size="13" fill="#5c5c5c" text-anchor="middle">Orange: found by training. Grey: supplied by us. "Solved" means at least 99% on the count-matched test.</text>
+<text x="430.0" y="425.6" font-size="13" fill="#5c5c5c" text-anchor="middle">C, D and E also get a sensible start; D and E get the one fact. B has a different input and test set.</text></svg>

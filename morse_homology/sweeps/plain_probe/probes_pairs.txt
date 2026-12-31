@@ -1,0 +1,23 @@
+accuracy on these surfaces (H_0, H_1, H_2): [0.995, 0.998, 1.0]
+trained   is a minimum: best 0.929 after layer 0
+trained   is a saddle: best 0.739 after layer 1
+trained   is a maximum: best 0.913 after layer 0
+trained   is on the boundary: best 1.000 after layer 1
+trained   share of H_0 (1/size): best 0.928 after layer 10
+trained   share of H_1: best 0.775 after layer 9
+trained   share of H_2: best 0.918 after layer 11
+trained   same piece: best 0.975 after layer 4
+trained   w is a lower neighbour of v: best 0.982 after layer 0
+trained   v's steepest path ends at w (among minima of v's piece): best 0.856 after layer 0
+trained   a saddle joins minima v and w (same piece): best 0.745 after layer 7
+untrained is a minimum: best 0.929 after layer 0
+untrained is a saddle: best 0.753 after layer 1
+untrained is a maximum: best 0.913 after layer 0
+untrained is on the boundary: best 0.697 after layer 1
+untrained share of H_0 (1/size): best -0.002 after layer 0
+untrained share of H_1: best -0.005 after layer 0
+untrained share of H_2: best 0.021 after layer 2
+untrained same piece: best 0.715 after layer 7
+untrained w is a lower neighbour of v: best 0.979 after layer 0
+untrained v's steepest path ends at w (among minima of v's piece): best 0.856 after layer 0
+untrained a saddle joins minima v and w (same piece): best 0.641 after layer 1

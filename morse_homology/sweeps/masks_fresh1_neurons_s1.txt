@@ -1,0 +1,12 @@
+needed for H0, not H2        46 set            strength 0.14  closed  98.8  98.3  99.2  bounded  99.5  98.2  99.6
+needed for H0, not H2        46 random         strength 0.04  closed  98.7± 0.2  97.4± 2.3  99.0± 0.3  bounded  99.2± 0.2  97.9± 0.8  99.7± 0.1
+needed for H0, not H2        46 same strength  strength 0.08  closed  98.7± 0.2  98.4± 0.2  99.0± 0.1  bounded  99.4± 0.1  98.3± 0.3  99.7± 0.0
+needed for H2, not H0        32 set            strength 0.05  closed  99.0  99.0  99.1  bounded  99.2  98.3  99.3
+needed for H2, not H0        32 random         strength 0.03  closed  98.7± 0.2  98.1± 0.6  99.0± 0.2  bounded  99.2± 0.1  98.3± 0.2  99.7± 0.1
+needed for H2, not H0        32 same strength  strength 0.04  closed  98.5± 0.2  97.4± 0.9  98.8± 0.2  bounded  99.1± 0.2  97.8± 0.5  99.7± 0.0
+needed for both H0 and H2    45 set            strength 0.08  closed  93.7  77.6  93.0  bounded  97.3  91.3  98.8
+needed for both H0 and H2    45 random         strength 0.02  closed  98.5± 0.2  97.1± 1.3  98.5± 0.3  bounded  98.9± 0.2  97.9± 0.6  99.7± 0.1
+needed for both H0 and H2    45 same strength  strength 0.07  closed  98.5± 0.2  95.7± 0.3  98.1± 0.2  bounded  98.7± 0.1  95.4± 0.6  99.5± 0.1
+needed for H1 only          115 set            strength 0.11  closed  98.9  98.7  98.9  bounded  99.3  97.4  99.6
+needed for H1 only          115 random         strength 0.05  closed  98.4± 0.2  96.9± 0.9  98.5± 0.3  bounded  99.0± 0.1  97.5± 0.2  99.7± 0.1
+needed for H1 only          115 same strength  strength 0.11  closed  98.4± 0.2  97.4± 0.5  98.4± 0.5  bounded  99.3± 0.2  98.2± 0.1  99.6± 0.1

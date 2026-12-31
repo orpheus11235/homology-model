@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "homology-model"
+version = "0.0.1"
+description = "Train small models to find the top degree of nonzero homology of a simplicial complex"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["homology_model"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

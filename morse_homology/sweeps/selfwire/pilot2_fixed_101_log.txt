@@ -1,0 +1,1 @@
+[blank_fixed_cost0.05_s101_pilot2] 400 loss 2.327 H0,H1,H2 [0.89, 0.29, 0.43] all 0.060 modules [1, 2, 2] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 0.73 76s

@@ -1,0 +1,2 @@
+[blank_fixed_cost0.05_s100_pilot2] 400 loss 3.410 H0,H1,H2 [0.81, 0.41, 0.41] all 0.123 modules [0, 0, 0] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 0.89 44s
+[blank_fixed_cost0.05_s100_pilot2] 800 loss 0.176 H0,H1,H2 [0.99, 0.75, 0.98] all 0.733 modules [0, 0, 0] h0 [0, 1, 0, 0] h2 [2, 1, 1, 1] signs [1, 1, -1] sure 1.00 73s

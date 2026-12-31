@@ -1,0 +1,5 @@
+remove nothing                       0  same piece 0.961  piece has boundary 0.977  on boundary 0.991  many neighbours 1.000  1/size of piece 0.895  number of neighbours 0.967
+remove needed for both H0 and H2   117  same piece 0.952  piece has boundary 0.839  on boundary 0.878  many neighbours 0.991  1/size of piece 0.874  number of neighbours 0.938
+remove   random, same size         117  same piece 0.959  piece has boundary 0.971  on boundary 0.989  many neighbours 1.000  1/size of piece 0.886  number of neighbours 0.964
+remove needed for H2, not H0       207  same piece 0.957  piece has boundary 0.943  on boundary 0.970  many neighbours 1.000  1/size of piece 0.887  number of neighbours 0.966
+remove   random, same size         207  same piece 0.961  piece has boundary 0.967  on boundary 0.988  many neighbours 1.000  1/size of piece 0.898  number of neighbours 0.969

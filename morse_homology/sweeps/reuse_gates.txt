@@ -1,0 +1,100 @@
+separate usual s0 H0,H1,H2 [0.998, 0.822, 0.617] | exact at minima [0.281, 0.242, 0.615] | + exact counters [1.0, 0.0, 0.0]
+    true min      P(min) 0.097 P(saddle) 0.890 P(max) 0.967  mean b0 7.39 mean b1 7.33
+    true regular  P(min) 0.026 P(saddle) 0.970 P(max) 0.978  mean b0 7.84 mean b1 6.88
+    true saddle   P(min) 0.005 P(saddle) 0.993 P(max) 0.926  mean b0 7.97 mean b1 5.96
+    true max      P(min) 0.018 P(saddle) 0.982 P(max) 0.996  mean b0 7.91 mean b1 7.65
+separate usual s1 H0,H1,H2 [0.554, 0.423, 0.618] | exact at minima [0.245, 0.142, 0.615] | + exact counters [1.0, 0.0, 0.0]
+    true min      P(min) 0.047 P(saddle) 0.939 P(max) 0.951  mean b0 7.46 mean b1 7.05
+    true regular  P(min) 0.098 P(saddle) 0.896 P(max) 0.961  mean b0 6.98 mean b1 6.03
+    true saddle   P(min) 0.057 P(saddle) 0.941 P(max) 0.965  mean b0 7.57 mean b1 5.55
+    true max      P(min) 0.130 P(saddle) 0.862 P(max) 0.975  mean b0 6.36 mean b1 6.43
+separate usual s2 H0,H1,H2 [0.999, 0.81, 0.642] | exact at minima [0.303, 0.267, 0.64] | + exact counters [1.0, 0.0, 0.0]
+    true min      P(min) 0.097 P(saddle) 0.887 P(max) 0.963  mean b0 7.39 mean b1 7.34
+    true regular  P(min) 0.023 P(saddle) 0.974 P(max) 0.981  mean b0 7.97 mean b1 7.01
+    true saddle   P(min) 0.016 P(saddle) 0.983 P(max) 0.956  mean b0 8.21 mean b1 6.19
+    true max      P(min) 0.023 P(saddle) 0.976 P(max) 0.996  mean b0 7.81 mean b1 7.56
+separate usual s3 H0,H1,H2 [0.992, 0.806, 0.596] | exact at minima [0.482, 0.271, 0.594] | + exact counters [1.0, 0.0, 0.0]
+    true min      P(min) 0.105 P(saddle) 0.880 P(max) 0.926  mean b0 7.18 mean b1 7.10
+    true regular  P(min) 0.035 P(saddle) 0.961 P(max) 0.973  mean b0 7.80 mean b1 6.85
+    true saddle   P(min) 0.015 P(saddle) 0.984 P(max) 0.978  mean b0 8.10 mean b1 6.12
+    true max      P(min) 0.035 P(saddle) 0.964 P(max) 0.993  mean b0 7.51 mean b1 7.22
+separate usual s4 H0,H1,H2 [0.997, 0.79, 0.568] | exact at minima [0.256, 0.209, 0.564] | + exact counters [1.0, 0.0, 0.0]
+    true min      P(min) 0.126 P(saddle) 0.857 P(max) 0.950  mean b0 7.11 mean b1 7.02
+    true regular  P(min) 0.029 P(saddle) 0.967 P(max) 0.983  mean b0 7.86 mean b1 6.90
+    true saddle   P(min) 0.007 P(saddle) 0.991 P(max) 0.987  mean b0 8.21 mean b1 6.25
+    true max      P(min) 0.006 P(saddle) 0.990 P(max) 0.993  mean b0 7.51 mean b1 7.21
+separate rare s0 H0,H1,H2 [0.599, 0.814, 1.0] | exact at minima [0.567, 0.424, 0.999] | + exact counters [0.987, 0.175, 0.993]
+    true min      P(min) 0.007 P(saddle) 0.064 P(max) 0.059  mean b0 1.29 mean b1 1.04
+    true regular  P(min) 0.102 P(saddle) 0.148 P(max) 0.054  mean b0 1.43 mean b1 0.42
+    true saddle   P(min) 0.073 P(saddle) 0.562 P(max) 0.010  mean b0 2.43 mean b1 0.11
+    true max      P(min) 0.136 P(saddle) 0.175 P(max) 0.959  mean b0 1.29 mean b1 1.87
+separate rare s1 H0,H1,H2 [0.655, 0.8, 0.998] | exact at minima [0.242, 0.112, 0.996] | + exact counters [0.725, 0.365, 0.715]
+    true min      P(min) 0.008 P(saddle) 0.063 P(max) 0.064  mean b0 1.29 mean b1 1.13
+    true regular  P(min) 0.082 P(saddle) 0.105 P(max) 0.038  mean b0 1.39 mean b1 0.38
+    true saddle   P(min) 0.154 P(saddle) 0.293 P(max) 0.011  mean b0 2.45 mean b1 0.16
+    true max      P(min) 0.109 P(saddle) 0.016 P(max) 0.968  mean b0 0.96 mean b1 1.40
+separate rare s2 H0,H1,H2 [0.635, 0.795, 1.0] | exact at minima [0.238, 0.12, 1.0] | + exact counters [0.815, 0.441, 0.934]
+    true min      P(min) 0.007 P(saddle) 0.063 P(max) 0.062  mean b0 1.28 mean b1 1.12
+    true regular  P(min) 0.077 P(saddle) 0.142 P(max) 0.036  mean b0 1.45 mean b1 0.44
+    true saddle   P(min) 0.147 P(saddle) 0.341 P(max) 0.014  mean b0 2.55 mean b1 0.23
+    true max      P(min) 0.111 P(saddle) 0.038 P(max) 0.955  mean b0 0.99 mean b1 1.45
+separate rare s3 H0,H1,H2 [0.596, 0.796, 0.999] | exact at minima [0.489, 0.377, 0.998] | + exact counters [0.657, 0.357, 0.992]
+    true min      P(min) 0.007 P(saddle) 0.057 P(max) 0.057  mean b0 1.26 mean b1 1.00
+    true regular  P(min) 0.136 P(saddle) 0.129 P(max) 0.031  mean b0 1.29 mean b1 0.28
+    true saddle   P(min) 0.084 P(saddle) 0.562 P(max) 0.008  mean b0 2.40 mean b1 0.10
+    true max      P(min) 0.158 P(saddle) 0.040 P(max) 0.972  mean b0 0.91 mean b1 1.46
+separate rare s4 H0,H1,H2 [0.636, 0.712, 1.0] | exact at minima [0.242, 0.091, 0.998] | + exact counters [0.761, 0.398, 0.722]
+    true min      P(min) 0.007 P(saddle) 0.055 P(max) 0.058  mean b0 1.26 mean b1 1.05
+    true regular  P(min) 0.088 P(saddle) 0.128 P(max) 0.035  mean b0 1.40 mean b1 0.39
+    true saddle   P(min) 0.164 P(saddle) 0.303 P(max) 0.013  mean b0 2.43 mean b1 0.22
+    true max      P(min) 0.053 P(saddle) 0.029 P(max) 0.960  mean b0 0.98 mean b1 1.31
+shared usual s0 H0,H1,H2 [0.63, 0.397, 0.493] | exact at minima [0.039, 0.18, 0.375] | + exact counters [0.693, 0.001, 0.0]
+    true min      P(min) 0.047 P(saddle) 0.925 P(max) 0.970  mean b0 7.41 mean b1 7.03
+    true regular  P(min) 0.223 P(saddle) 0.686 P(max) 0.698  mean b0 4.99 mean b1 4.01
+    true saddle   P(min) 0.325 P(saddle) 0.602 P(max) 0.524  mean b0 4.52 mean b1 2.69
+    true max      P(min) 0.283 P(saddle) 0.543 P(max) 0.634  mean b0 3.19 mean b1 3.02
+shared usual s1 H0,H1,H2 [0.613, 0.448, 0.512] | exact at minima [0.189, 0.075, 0.297] | + exact counters [0.069, 0.047, 0.07]
+    true min      P(min) 0.064 P(saddle) 0.869 P(max) 0.905  mean b0 6.19 mean b1 5.79
+    true regular  P(min) 0.298 P(saddle) 0.491 P(max) 0.415  mean b0 2.95 mean b1 1.99
+    true saddle   P(min) 0.312 P(saddle) 0.488 P(max) 0.224  mean b0 2.47 mean b1 0.93
+    true max      P(min) 0.489 P(saddle) 0.230 P(max) 0.183  mean b0 1.06 mean b1 0.44
+shared usual s2 H0,H1,H2 [0.641, 0.482, 0.659] | exact at minima [0.0, 0.259, 0.386] | + exact counters [0.919, 0.0, 0.0]
+    true min      P(min) 0.089 P(saddle) 0.830 P(max) 0.905  mean b0 6.05 mean b1 5.84
+    true regular  P(min) 0.210 P(saddle) 0.692 P(max) 0.807  mean b0 4.61 mean b1 3.62
+    true saddle   P(min) 0.301 P(saddle) 0.630 P(max) 0.622  mean b0 4.39 mean b1 2.40
+    true max      P(min) 0.235 P(saddle) 0.557 P(max) 0.885  mean b0 2.92 mean b1 2.83
+shared usual s3 H0,H1,H2 [0.643, 0.443, 0.615] | exact at minima [0.02, 0.082, 0.608] | + exact counters [0.968, 0.0, 0.0]
+    true min      P(min) 0.063 P(saddle) 0.902 P(max) 0.918  mean b0 7.01 mean b1 6.67
+    true regular  P(min) 0.185 P(saddle) 0.807 P(max) 0.946  mean b0 6.51 mean b1 5.54
+    true saddle   P(min) 0.248 P(saddle) 0.748 P(max) 0.953  mean b0 6.39 mean b1 4.33
+    true max      P(min) 0.238 P(saddle) 0.755 P(max) 0.969  mean b0 5.81 mean b1 5.96
+shared usual s4 H0,H1,H2 [0.64, 0.433, 0.606] | exact at minima [0.0, 0.02, 0.604] | + exact counters [0.996, 0.0, 0.0]
+    true min      P(min) 0.056 P(saddle) 0.912 P(max) 0.929  mean b0 7.25 mean b1 6.90
+    true regular  P(min) 0.171 P(saddle) 0.818 P(max) 0.946  mean b0 6.60 mean b1 5.63
+    true saddle   P(min) 0.226 P(saddle) 0.769 P(max) 0.952  mean b0 6.58 mean b1 4.56
+    true max      P(min) 0.217 P(saddle) 0.767 P(max) 0.956  mean b0 5.99 mean b1 6.03
+shared rare s0 H0,H1,H2 [0.555, 0.699, 1.0] | exact at minima [0.788, 0.27, 1.0] | + exact counters [1.0, 0.104, 1.0]
+    true min      P(min) 0.008 P(saddle) 0.058 P(max) 0.052  mean b0 1.24 mean b1 0.89
+    true regular  P(min) 0.172 P(saddle) 0.341 P(max) 0.101  mean b0 1.39 mean b1 0.41
+    true saddle   P(min) 0.001 P(saddle) 0.985 P(max) 0.039  mean b0 2.22 mean b1 0.14
+    true max      P(min) 0.237 P(saddle) 0.607 P(max) 0.981  mean b0 1.74 mean b1 1.94
+shared rare s1 H0,H1,H2 [0.594, 0.696, 1.0] | exact at minima [0.754, 0.255, 1.0] | + exact counters [0.53, 0.35, 1.0]
+    true min      P(min) 0.007 P(saddle) 0.050 P(max) 0.051  mean b0 1.22 mean b1 0.86
+    true regular  P(min) 0.178 P(saddle) 0.385 P(max) 0.096  mean b0 1.39 mean b1 0.41
+    true saddle   P(min) 0.105 P(saddle) 0.839 P(max) 0.079  mean b0 2.43 mean b1 0.38
+    true max      P(min) 0.254 P(saddle) 0.261 P(max) 0.989  mean b0 1.08 mean b1 1.28
+shared rare s2 H0,H1,H2 [0.569, 0.681, 1.0] | exact at minima [0.616, 0.348, 1.0] | + exact counters [0.209, 0.286, 1.0]
+    true min      P(min) 0.006 P(saddle) 0.047 P(max) 0.048  mean b0 1.19 mean b1 0.84
+    true regular  P(min) 0.218 P(saddle) 0.264 P(max) 0.077  mean b0 1.25 mean b1 0.27
+    true saddle   P(min) 0.067 P(saddle) 0.894 P(max) 0.076  mean b0 2.21 mean b1 0.19
+    true max      P(min) 0.304 P(saddle) 0.110 P(max) 0.992  mean b0 0.92 mean b1 1.01
+shared rare s3 H0,H1,H2 [0.558, 0.699, 1.0] | exact at minima [0.563, 0.4, 1.0] | + exact counters [0.263, 0.296, 1.0]
+    true min      P(min) 0.008 P(saddle) 0.047 P(max) 0.050  mean b0 1.19 mean b1 0.85
+    true regular  P(min) 0.234 P(saddle) 0.306 P(max) 0.061  mean b0 1.16 mean b1 0.18
+    true saddle   P(min) 0.001 P(saddle) 0.991 P(max) 0.029  mean b0 2.18 mean b1 0.11
+    true max      P(min) 0.328 P(saddle) 0.178 P(max) 0.985  mean b0 0.89 mean b1 1.08
+shared rare s4 H0,H1,H2 [0.598, 0.707, 1.0] | exact at minima [0.742, 0.259, 0.999] | + exact counters [1.0, 0.093, 1.0]
+    true min      P(min) 0.006 P(saddle) 0.050 P(max) 0.049  mean b0 1.21 mean b1 0.86
+    true regular  P(min) 0.166 P(saddle) 0.466 P(max) 0.097  mean b0 1.57 mean b1 0.57
+    true saddle   P(min) 0.127 P(saddle) 0.812 P(max) 0.046  mean b0 2.21 mean b1 0.17
+    true max      P(min) 0.207 P(saddle) 0.737 P(max) 0.974  mean b0 1.70 mean b1 1.89

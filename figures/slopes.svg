@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img" font-family="Liberation Sans, Arial, Helvetica, sans-serif"><title>A yes/no answer has no slope to follow; a probability does</title><defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.8 L9,5 L0,9.2 z" fill="#5c5c5c"/></marker></defs><rect width="860" height="330" fill="#ffffff"/><text x="215.0" y="28.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">passing on yes or no</text>
+<line x1="60.0" y1="230.0" x2="370.0" y2="230.0" stroke="#5c5c5c" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="60.0" y1="230.0" x2="60.0" y2="60.0" stroke="#5c5c5c" stroke-width="1.5" stroke-linecap="round"/>
+<text x="50.0" y="85.0" font-size="13" fill="#5c5c5c" text-anchor="end">1</text>
+<text x="50.0" y="234.0" font-size="13" fill="#5c5c5c" text-anchor="end">0</text>
+<text x="215.0" y="252.0" font-size="13" fill="#5c5c5c" text-anchor="middle">a parameter inside the module</text>
+<line x1="60.0" y1="230.0" x2="215.0" y2="230.0" stroke="#f47230" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="215.0" y1="80.0" x2="370.0" y2="80.0" stroke="#f47230" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="215.0" y1="230.0" x2="215.0" y2="80.0" stroke="#f47230" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="150.0" cy="230.0" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="150.0" y="188.0" font-size="13" fill="#5c5c5c" text-anchor="middle">flat here: no hint</text>
+<text x="150.0" y="205.6" font-size="13" fill="#5c5c5c" text-anchor="middle">which way to move</text>
+<text x="645.0" y="28.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">passing on a probability</text>
+<line x1="490.0" y1="230.0" x2="800.0" y2="230.0" stroke="#5c5c5c" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="490.0" y1="230.0" x2="490.0" y2="60.0" stroke="#5c5c5c" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="85.0" font-size="13" fill="#5c5c5c" text-anchor="end">1</text>
+<text x="480.0" y="234.0" font-size="13" fill="#5c5c5c" text-anchor="end">0</text>
+<text x="645.0" y="252.0" font-size="13" fill="#5c5c5c" text-anchor="middle">a parameter inside the module</text>
+<path d="M490.0,229.4 L493.1,229.4 L496.2,229.3 L499.3,229.2 L502.4,229.1 L505.5,229.0 L508.6,228.9 L511.7,228.7 L514.8,228.6 L517.9,228.4 L521.0,228.3 L524.1,228.1 L527.2,227.8 L530.3,227.6 L533.4,227.3 L536.5,227.0 L539.6,226.6 L542.7,226.3 L545.8,225.8 L548.9,225.4 L552.0,224.8 L555.1,224.2 L558.2,223.6 L561.3,222.9 L564.4,222.1 L567.5,221.2 L570.6,220.3 L573.7,219.2 L576.8,218.0 L579.9,216.7 L583.0,215.3 L586.1,213.8 L589.2,212.1 L592.3,210.3 L595.4,208.3 L598.5,206.2 L601.6,203.9 L604.7,201.4 L607.8,198.7 L610.9,195.9 L614.0,192.9 L617.1,189.7 L620.2,186.3 L623.3,182.8 L626.4,179.1 L629.5,175.3 L632.6,171.4 L635.7,167.4 L638.8,163.3 L641.9,159.2 L645.0,155.0 L648.1,150.8 L651.2,146.7 L654.3,142.6 L657.4,138.6 L660.5,134.7 L663.6,130.9 L666.7,127.2 L669.8,123.7 L672.9,120.3 L676.0,117.1 L679.1,114.1 L682.2,111.3 L685.3,108.6 L688.4,106.1 L691.5,103.8 L694.6,101.7 L697.7,99.7 L700.8,97.9 L703.9,96.2 L707.0,94.7 L710.1,93.3 L713.2,92.0 L716.3,90.8 L719.4,89.7 L722.5,88.8 L725.6,87.9 L728.7,87.1 L731.8,86.4 L734.9,85.8 L738.0,85.2 L741.1,84.6 L744.2,84.2 L747.3,83.7 L750.4,83.4 L753.5,83.0 L756.6,82.7 L759.7,82.4 L762.8,82.2 L765.9,81.9 L769.0,81.7 L772.1,81.6 L775.2,81.4 L778.3,81.3 L781.4,81.1 L784.5,81.0 L787.6,80.9 L790.7,80.8 L793.8,80.7 L796.9,80.6 L800.0,80.6" stroke="#257de0" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="601.6" cy="203.9" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<line x1="597.6" y1="189.9" x2="635.6" y2="155.9" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="553.6" y="141.9" font-size="13" fill="#5c5c5c" text-anchor="middle">slope: move right</text>
+<text x="553.6" y="159.4" font-size="13" fill="#5c5c5c" text-anchor="middle">to get more</text>
+<text x="430.0" y="290.0" font-size="14" fill="#5c5c5c" text-anchor="middle">Gradient descent only sees slopes. So while training, modules hand each other probabilities;</text>
+<text x="430.0" y="308.9" font-size="14" fill="#5c5c5c" text-anchor="middle">a clear yes or no is taken only at the end.</text></svg>

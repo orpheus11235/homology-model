@@ -1,0 +1,80 @@
+
+shared s0: H0,H1,H2 with probabilities [0.999, 0.756, 0.752], with yes/no answers [0.306, 0.004, 0.381]
+   1 nodes, b0=1 b1=0     answered (b0,b1): {'1,0': 3298}
+   0 nodes, b0=0 b1=0     answered (b0,b1): {'0,0': 3237}
+   2 nodes, b0=1 b1=0     answered (b0,b1): {'0,0': 1844}
+   2 nodes, b0=2 b1=0     answered (b0,b1): {'3,0': 1324}
+   3 nodes, b0=1 b1=0     answered (b0,b1): {'2,0': 830, '0,0': 402}
+   3 nodes, b0=2 b1=0     answered (b0,b1): {'3,0': 1070}
+   4 nodes, b0=1 b1=0     answered (b0,b1): {'2,0': 1054}
+   5 nodes, b0=1 b1=0     answered (b0,b1): {'3,0': 832}
+   3 nodes, b0=1 b1=1     answered (b0,b1): {'0,0': 733}
+   4 nodes, b0=2 b1=0     answered (b0,b1): {'3,0': 689}
+   5 nodes, b0=1 b1=1     answered (b0,b1): {'2,1': 625}
+   6 nodes, b0=1 b1=1     answered (b0,b1): {'2,1': 576}
+   4 nodes, b0=1 b1=1     answered (b0,b1): {'0,0': 550}
+   6 nodes, b0=1 b1=0     answered (b0,b1): {'3,0': 386}
+
+shared s1: H0,H1,H2 with probabilities [0.999, 0.842, 0.857], with yes/no answers [0.309, 0.019, 0.418]
+   1 nodes, b0=1 b1=0     answered (b0,b1): {'1,0': 3298}
+   0 nodes, b0=0 b1=0     answered (b0,b1): {'0,0': 3237}
+   2 nodes, b0=1 b1=0     answered (b0,b1): {'0,0': 1844}
+   2 nodes, b0=2 b1=0     answered (b0,b1): {'3,0': 1324}
+   3 nodes, b0=1 b1=0     answered (b0,b1): {'0,0': 799, '2,0': 433}
+   3 nodes, b0=2 b1=0     answered (b0,b1): {'3,0': 1070}
+   4 nodes, b0=1 b1=0     answered (b0,b1): {'0,0': 962, '2,0': 92}
+   5 nodes, b0=1 b1=0     answered (b0,b1): {'2,0': 630, '0,0': 202}
+   3 nodes, b0=1 b1=1     answered (b0,b1): {'1,0': 733}
+   4 nodes, b0=2 b1=0     answered (b0,b1): {'3,0': 689}
+   5 nodes, b0=1 b1=1     answered (b0,b1): {'2,1': 625}
+   6 nodes, b0=1 b1=1     answered (b0,b1): {'2,1': 576}
+   4 nodes, b0=1 b1=1     answered (b0,b1): {'2,1': 375, '0,1': 175}
+   6 nodes, b0=1 b1=0     answered (b0,b1): {'2,0': 270, '3,0': 116}
+
+shared s2: H0,H1,H2 with probabilities [0.999, 0.758, 0.759], with yes/no answers [0.32, 0.008, 0.428]
+   1 nodes, b0=1 b1=0     answered (b0,b1): {'1,0': 3298}
+   0 nodes, b0=0 b1=0     answered (b0,b1): {'0,0': 3237}
+   2 nodes, b0=1 b1=0     answered (b0,b1): {'0,0': 1844}
+   2 nodes, b0=2 b1=0     answered (b0,b1): {'3,0': 1324}
+   3 nodes, b0=1 b1=0     answered (b0,b1): {'0,0': 799, '2,0': 433}
+   3 nodes, b0=2 b1=0     answered (b0,b1): {'3,0': 1070}
+   4 nodes, b0=1 b1=0     answered (b0,b1): {'2,0': 954, '0,0': 100}
+   5 nodes, b0=1 b1=0     answered (b0,b1): {'2,0': 487, '0,0': 345}
+   3 nodes, b0=1 b1=1     answered (b0,b1): {'1,0': 733}
+   4 nodes, b0=2 b1=0     answered (b0,b1): {'3,0': 658, '2,0': 31}
+   5 nodes, b0=1 b1=1     answered (b0,b1): {'2,1': 625}
+   6 nodes, b0=1 b1=1     answered (b0,b1): {'2,1': 576}
+   4 nodes, b0=1 b1=1     answered (b0,b1): {'1,0': 550}
+   6 nodes, b0=1 b1=0     answered (b0,b1): {'2,0': 356, '0,0': 28, '3,0': 2}
+
+shared s3: H0,H1,H2 with probabilities [1.0, 0.964, 1.0], with yes/no answers [0.949, 0.433, 0.951]
+   1 nodes, b0=1 b1=0     answered (b0,b1): {'1,0': 3298}
+   0 nodes, b0=0 b1=0     answered (b0,b1): {'0,0': 3237}
+   2 nodes, b0=1 b1=0     answered (b0,b1): {'1,0': 1844}
+   2 nodes, b0=2 b1=0     answered (b0,b1): {'2,0': 1324}
+   3 nodes, b0=1 b1=0     answered (b0,b1): {'1,0': 1232}
+   3 nodes, b0=2 b1=0     answered (b0,b1): {'2,0': 1070}
+   4 nodes, b0=1 b1=0     answered (b0,b1): {'1,0': 1054}
+   5 nodes, b0=1 b1=0     answered (b0,b1): {'1,0': 832}
+   3 nodes, b0=1 b1=1     answered (b0,b1): {'1,1': 733}
+   4 nodes, b0=2 b1=0     answered (b0,b1): {'2,0': 689}
+   5 nodes, b0=1 b1=1     answered (b0,b1): {'1,1': 625}
+   6 nodes, b0=1 b1=1     answered (b0,b1): {'1,1': 576}
+   4 nodes, b0=1 b1=1     answered (b0,b1): {'1,1': 550}
+   6 nodes, b0=1 b1=0     answered (b0,b1): {'1,0': 348, '2,0': 38}
+
+shared s4: H0,H1,H2 with probabilities [0.998, 0.837, 0.857], with yes/no answers [0.315, 0.002, 0.397]
+   1 nodes, b0=1 b1=0     answered (b0,b1): {'1,0': 3298}
+   0 nodes, b0=0 b1=0     answered (b0,b1): {'0,0': 3237}
+   2 nodes, b0=1 b1=0     answered (b0,b1): {'0,0': 1844}
+   2 nodes, b0=2 b1=0     answered (b0,b1): {'3,0': 1324}
+   3 nodes, b0=1 b1=0     answered (b0,b1): {'0,0': 799, '2,0': 433}
+   3 nodes, b0=2 b1=0     answered (b0,b1): {'3,0': 1070}
+   4 nodes, b0=1 b1=0     answered (b0,b1): {'3,0': 1054}
+   5 nodes, b0=1 b1=0     answered (b0,b1): {'3,0': 832}
+   3 nodes, b0=1 b1=1     answered (b0,b1): {'1,0': 733}
+   4 nodes, b0=2 b1=0     answered (b0,b1): {'3,0': 689}
+   5 nodes, b0=1 b1=1     answered (b0,b1): {'2,1': 625}
+   6 nodes, b0=1 b1=1     answered (b0,b1): {'2,1': 576}
+   4 nodes, b0=1 b1=1     answered (b0,b1): {'2,1': 550}
+   6 nodes, b0=1 b1=0     answered (b0,b1): {'3,0': 386}

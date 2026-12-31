@@ -1,0 +1,14 @@
+untrained after 0 layers: 1/size R2 0.068
+untrained after 1 layers: 1/size R2 0.027
+untrained after 2 layers: 1/size R2 0.011
+untrained after 3 layers: 1/size R2 0.001
+untrained after 4 layers: 1/size R2 0.003
+untrained after 5 layers: 1/size R2 0.001
+untrained after 6 layers: 1/size R2 -0.000
+solved after 0 layers: 1/size R2 0.078
+solved after 1 layers: 1/size R2 0.313
+solved after 2 layers: 1/size R2 0.865
+solved after 3 layers: 1/size R2 0.891
+solved after 4 layers: 1/size R2 0.904
+solved after 5 layers: 1/size R2 0.901
+solved after 6 layers: 1/size R2 0.895

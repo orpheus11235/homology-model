@@ -1,0 +1,13 @@
+parameters 420434 | test points 3905
+step 1000 loss 0.6250 | points: graph exact 0.5442, same pieces and loops 0.5472 | surfaces with every point right 0.000 | 98s
+step 2000 loss 0.1240 | points: graph exact 0.9129, same pieces and loops 0.9311 | surfaces with every point right 0.275 | 207s
+step 3000 loss 0.0051 | points: graph exact 0.9821, same pieces and loops 0.9854 | surfaces with every point right 0.750 | 310s
+step 4000 loss 0.0155 | points: graph exact 0.9908, same pieces and loops 0.9923 | surfaces with every point right 0.860 | 405s
+step 5000 loss 0.0031 | points: graph exact 0.9777, same pieces and loops 0.9805 | surfaces with every point right 0.670 | 511s
+step 6000 loss 0.0002 | points: graph exact 0.9967, same pieces and loops 0.9972 | surfaces with every point right 0.955 | 611s
+step 7000 loss 0.0014 | points: graph exact 0.9969, same pieces and loops 0.9969 | surfaces with every point right 0.945 | 710s
+step 8000 loss 0.0061 | points: graph exact 0.9990, same pieces and loops 0.9990 | surfaces with every point right 0.980 | 809s
+step 9000 loss 0.0000 | points: graph exact 0.9974, same pieces and loops 0.9982 | surfaces with every point right 0.970 | 910s
+step 10000 loss 0.0000 | points: graph exact 0.9997, same pieces and loops 0.9997 | surfaces with every point right 0.995 | 1014s
+step 11000 loss 0.0000 | points: graph exact 1.0000, same pieces and loops 1.0000 | surfaces with every point right 1.000 | 1122s
+step 12000 loss 0.0000 | points: graph exact 1.0000, same pieces and loops 1.0000 | surfaces with every point right 1.000 | 1226s

@@ -1,0 +1,8 @@
+check: exact graph 0 gives H_0 right on 1.0000
+check: exact graph 1 gives H_2 right on 1.0000
+parameters 620962
+step 1000 loss 0.7462 | min: graph exact 0.347, H_0 right 0.380 | max: graph exact 0.335, H_2 right 0.475 | 171s
+step 2000 loss 0.4557 | min: graph exact 0.613, H_0 right 0.723 | max: graph exact 0.623, H_2 right 0.763 | 356s
+step 3000 loss 0.2232 | min: graph exact 0.755, H_0 right 0.945 | max: graph exact 0.670, H_2 right 0.863 | 512s
+step 4000 loss 0.1464 | min: graph exact 0.897, H_0 right 0.973 | max: graph exact 0.882, H_2 right 0.963 | 668s
+step 5000 loss 0.1723 | min: graph exact 0.902, H_0 right 0.983 | max: graph exact 0.922, H_2 right 0.988 | 830s

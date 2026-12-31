@@ -1,0 +1,14 @@
+untrained after 0 layers: 1/(size of piece), share of variation explained 0.068
+untrained after 1 layers: 1/(size of piece), share of variation explained 0.027
+untrained after 2 layers: 1/(size of piece), share of variation explained 0.011
+untrained after 3 layers: 1/(size of piece), share of variation explained 0.001
+untrained after 4 layers: 1/(size of piece), share of variation explained 0.003
+untrained after 5 layers: 1/(size of piece), share of variation explained 0.001
+untrained after 6 layers: 1/(size of piece), share of variation explained -0.000
+trained   after 0 layers: 1/(size of piece), share of variation explained 0.078
+trained   after 1 layers: 1/(size of piece), share of variation explained 0.762
+trained   after 2 layers: 1/(size of piece), share of variation explained 0.844
+trained   after 3 layers: 1/(size of piece), share of variation explained 0.852
+trained   after 4 layers: 1/(size of piece), share of variation explained 0.853
+trained   after 5 layers: 1/(size of piece), share of variation explained 0.856
+trained   after 6 layers: 1/(size of piece), share of variation explained 0.856
