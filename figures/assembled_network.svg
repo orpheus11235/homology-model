@@ -32,14 +32,14 @@
 <line x1="780.0" y1="95.0" x2="796.0" y2="95.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <line x1="780.0" y1="325.0" x2="796.0" y2="325.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <rect x="799.0" y="77.0" width="50.0" height="36.0" rx="8" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="824.0" y="101.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_0</text>
+<text x="824.0" y="101.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₀</text>
 <rect x="799.0" y="307.0" width="50.0" height="36.0" rx="8" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="824.0" y="331.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_2</text>
+<text x="824.0" y="331.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₂</text>
 <rect x="799.0" y="192.0" width="50.0" height="36.0" rx="8" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="824.0" y="216.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_1</text>
+<text x="824.0" y="216.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₁</text>
 <line x1="824.0" y1="115.0" x2="824.0" y2="186.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <line x1="824.0" y1="305.0" x2="824.0" y2="234.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
-<text x="785.0" y="215.0" font-size="15" fill="#191919" text-anchor="end">H_1 = H_0 + H_2 − χ</text>
+<text x="785.0" y="215.0" font-size="15" fill="#191919" text-anchor="end">H₁ = H₀ + H₂ − χ</text>
 <line x1="469.0" y1="210.0" x2="626.0" y2="210.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <text x="547.0" y="200.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">χ</text>
 <text x="547.0" y="230.0" font-size="13" fill="#5c5c5c" text-anchor="middle">minima − saddles</text>

@@ -13,11 +13,11 @@
 <line x1="164.0" y1="195.0" x2="210.0" y2="129.0" stroke="#5c5c5c" stroke-width="1.5" stroke-linecap="round"/>
 <line x1="212.0" y1="129.0" x2="242.0" y2="129.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <rect x="248.0" y="68.0" width="150.0" height="34.0" rx="6" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="323.0" y="90.0" font-size="14" fill="#191919" text-anchor="middle">H_0  ✓ right</text>
+<text x="323.0" y="90.0" font-size="14" fill="#191919" text-anchor="middle">H₀  ✓ right</text>
 <rect x="248.0" y="112.0" width="150.0" height="34.0" rx="6" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="323.0" y="134.0" font-size="14" fill="#191919" text-anchor="middle">H_1  ✓ right</text>
+<text x="323.0" y="134.0" font-size="14" fill="#191919" text-anchor="middle">H₁  ✓ right</text>
 <rect x="248.0" y="156.0" width="150.0" height="34.0" rx="6" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="323.0" y="178.0" font-size="14" fill="#191919" text-anchor="middle">H_2  ✓ right</text>
+<text x="323.0" y="178.0" font-size="14" fill="#191919" text-anchor="middle">H₂  ✓ right</text>
 <text x="640.0" y="26.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">one head switched off</text>
 <rect x="450.0" y="46.0" width="130.0" height="34.0" rx="6" fill="#fde6da" stroke="#f47230" stroke-width="1.5"/>
 <text x="515.0" y="68.0" font-size="14" fill="#191919" text-anchor="middle">head 1</text>
@@ -33,10 +33,10 @@
 <line x1="584.0" y1="195.0" x2="630.0" y2="129.0" stroke="#5c5c5c" stroke-width="1.5" stroke-linecap="round"/>
 <line x1="632.0" y1="129.0" x2="662.0" y2="129.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <rect x="668.0" y="68.0" width="150.0" height="34.0" rx="6" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="743.0" y="90.0" font-size="14" fill="#191919" text-anchor="middle">H_0  ✓ still right</text>
+<text x="743.0" y="90.0" font-size="14" fill="#191919" text-anchor="middle">H₀  ✓ still right</text>
 <rect x="668.0" y="112.0" width="150.0" height="34.0" rx="6" fill="#fde6da" stroke="#f47230" stroke-width="1.5"/>
-<text x="743.0" y="134.0" font-size="14" fill="#191919" text-anchor="middle">H_1  ✗ breaks</text>
+<text x="743.0" y="134.0" font-size="14" fill="#191919" text-anchor="middle">H₁  ✗ breaks</text>
 <rect x="668.0" y="156.0" width="150.0" height="34.0" rx="6" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="743.0" y="178.0" font-size="14" fill="#191919" text-anchor="middle">H_2  ✓ still right</text>
-<text x="430.0" y="240.0" font-size="14" fill="#5c5c5c" text-anchor="middle">If only H_1 breaks, that head has a job of its own. If everything breaks, it is shared.</text>
+<text x="743.0" y="178.0" font-size="14" fill="#191919" text-anchor="middle">H₂  ✓ still right</text>
+<text x="430.0" y="240.0" font-size="14" fill="#5c5c5c" text-anchor="middle">If only H₁ breaks, that head has a job of its own. If everything breaks, it is shared.</text>
 <text x="430.0" y="262.0" font-size="14" fill="#5c5c5c" text-anchor="middle">A sketch of the method, not a result. The other heads keep working; each is tested in the same way, on its own.</text></svg>

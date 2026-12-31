@@ -14,10 +14,10 @@ New to machine learning? Start with the [crash course](../docs/CRASH_COURSE.md),
   `0..n-1`), as an unordered set. Each simplex is one token, encoded as the 0/1
   indicator vector of its vertices.
 - **Output:** a class. `acyclic` means all reduced homology vanishes (e.g. a
-  point, a cone or a disk). `top H_k` means H̃_k ≠ 0 and H̃_j = 0 for j > k.
+  point, a cone or a disk). top Hₖ means H̃ₖ ≠ 0 and H̃ⱼ = 0 for j > k.
 - **Choices:** Z/2 coefficients keep the labels as ranks of 0/1 matrices.
-  Reduced homology keeps "contractible" separate from "has only H_0". Note that
-  ℝP² counts as `top H_2` over Z/2, while over ℤ it would be `top H_1`.
+  Reduced homology keeps "contractible" separate from "has only H₀". Note that
+  ℝP² counts as top H₂ over Z/2, while over ℤ it would be top H₁.
 
 ![A complex is written as one 0/1 row per maximal simplex](figures/complex_to_rows.svg)
 
@@ -38,7 +38,7 @@ the answer. This project counters that in two ways:
    - random triangulated spheres (built by stellar subdivisions and edge flips);
    - disks (punctured spheres);
    - the 7-vertex torus and the 6-vertex ℝP²;
-   - Möbius bands and punctured tori, which are 2-dimensional but have `top H_1`;
+   - Möbius bands and punctured tori, which are 2-dimensional but have top H₁;
    - cones and suspensions of graphs;
    - wedges and disjoint unions;
    - Linial–Meshulam complexes and random junk.
@@ -79,8 +79,8 @@ Results from the first runs, on a laptop CPU with default settings
 
 The graph test set is only 340 complexes after removing duplicates of training
 data, since there are few graphs on 6 vertices. In the complex2 run, the class
-`top H_0` (disconnected, with no higher homology) is rare, and the main
-confusion is between `top H_1` and `top H_2`.
+top H₀ (disconnected, with no higher homology) is rare, and the main
+confusion is between top H₁ and top H₂.
 
 Trained models are saved to `runs/` (not kept in git).
 

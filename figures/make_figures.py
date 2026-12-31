@@ -54,11 +54,16 @@ class Fig:
         self.add(f'<ellipse cx="{x:.1f}" cy="{y:.1f}" rx="{rx}" ry="{ry}" fill="{fill}" stroke="{stroke}" stroke-width="{width}"/>')
 
     def save(self, name):
-        (HERE / f"{name}.svg").write_text(
+        (HERE / f"{name}.svg").write_text(subscripts(
             f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {self.w} {self.h}" width="{self.w}" height="{self.h}" role="img" '
             f'font-family="Liberation Sans, Arial, Helvetica, sans-serif"><title>{self.alt}</title><defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" '
             f'markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.8 L9,5 L0,9.2 z" fill="{SOFT}"/></marker></defs>'
-            f'<rect width="{self.w}" height="{self.h}" fill="#ffffff"/>' + "\n".join(self.s) + "</svg>\n")
+            f'<rect width="{self.w}" height="{self.h}" fill="#ffffff"/>' + "\n".join(self.s) + "</svg>\n"))
+
+
+def subscripts(svg):
+    """H_0 -> H₀: the figures are read as pictures, so no raw formula code."""
+    return re.sub(r"(?<![\w.])([A-Za-zχ])_([0-2])(?!\w)", lambda m: m[1] + "₀₁₂"[int(m[2])], svg)
 
 
 def arrow(f, x1, y1, x2, y2):

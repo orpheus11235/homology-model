@@ -14,9 +14,9 @@
 <ellipse cx="425.0" cy="184.0" rx="62" ry="72" fill="none" stroke="#191919" stroke-width="2.5"/>
 <ellipse cx="555.0" cy="126.0" rx="62" ry="72" fill="none" stroke="#191919" stroke-width="2.5"/>
 <text x="200.0" y="296.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">torus</text>
-<text x="200.0" y="317.0" font-size="14" fill="#5c5c5c" text-anchor="middle">H_0: 1, H_1: 2, H_2: 1</text>
+<text x="200.0" y="317.0" font-size="14" fill="#5c5c5c" text-anchor="middle">H₀: 1, H₁: 2, H₂: 1</text>
 <text x="490.0" y="296.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">two spheres</text>
-<text x="490.0" y="317.0" font-size="14" fill="#5c5c5c" text-anchor="middle">H_0: 2, H_1: 0, H_2: 2</text>
+<text x="490.0" y="317.0" font-size="14" fill="#5c5c5c" text-anchor="middle">H₀: 2, H₁: 0, H₂: 2</text>
 <text x="705.0" y="118.0" font-size="14" fill="#5c5c5c" text-anchor="start">Slice each shape at</text>
 <text x="705.0" y="136.9" font-size="14" fill="#5c5c5c" text-anchor="start">three heights. Both</text>
 <text x="705.0" y="155.8" font-size="14" fill="#5c5c5c" text-anchor="start">give 1, 2, 1 circles,</text>

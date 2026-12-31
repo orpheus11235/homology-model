@@ -36,13 +36,13 @@
 <line x1="774.0" y1="350.0" x2="792.0" y2="350.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <line x1="460.0" y1="230.0" x2="590.0" y2="230.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <text x="525.0" y="221.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">χ</text>
-<text x="778.0" y="235.0" font-size="15" fill="#191919" text-anchor="end">H_1 = H_0 + H_2 − χ</text>
+<text x="778.0" y="235.0" font-size="15" fill="#191919" text-anchor="end">H₁ = H₀ + H₂ − χ</text>
 <rect x="796.0" y="92.0" width="52.0" height="36.0" rx="8" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="822.0" y="116.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_0</text>
+<text x="822.0" y="116.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₀</text>
 <rect x="796.0" y="212.0" width="52.0" height="36.0" rx="8" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="822.0" y="236.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_1</text>
+<text x="822.0" y="236.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₁</text>
 <rect x="796.0" y="332.0" width="52.0" height="36.0" rx="8" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="822.0" y="356.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_2</text>
+<text x="822.0" y="356.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₂</text>
 <line x1="822.0" y1="130.0" x2="822.0" y2="206.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <line x1="822.0" y1="330.0" x2="822.0" y2="254.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <line x1="20.0" y1="414.0" x2="840.0" y2="414.0" stroke="#c9c9c9" stroke-width="1.5" stroke-linecap="round"/>
@@ -56,11 +56,11 @@
 <text x="328.0" y="450.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600">Fixed: written by us</text>
 <text x="300.0" y="476.0" font-size="13" fill="#5c5c5c" text-anchor="start">Every grey box and every arrow: which</text>
 <text x="300.0" y="493.6" font-size="13" fill="#5c5c5c" text-anchor="start">graphs are cut out, how an answer is read,</text>
-<text x="300.0" y="511.1" font-size="13" fill="#5c5c5c" text-anchor="start">the walks, the formula for H_1.</text>
+<text x="300.0" y="511.1" font-size="13" fill="#5c5c5c" text-anchor="start">the walks, the formula for H₁.</text>
 <text x="300.0" y="528.6" font-size="13" fill="#5c5c5c" text-anchor="start">Training cannot change any of it.</text>
 <rect x="590.0" y="434.0" width="20.0" height="20.0" rx="4" fill="#d5f4ed" stroke="#00b894" stroke-width="2"/>
 <text x="618.0" y="450.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600">What training is told</text>
-<text x="590.0" y="476.0" font-size="13" fill="#5c5c5c" text-anchor="start">Only the right H_0, H_1 and H_2 of</text>
+<text x="590.0" y="476.0" font-size="13" fill="#5c5c5c" text-anchor="start">Only the right H₀, H₁ and H₂ of</text>
 <text x="590.0" y="493.6" font-size="13" fill="#5c5c5c" text-anchor="start">each surface, and one fact: the empty</text>
 <text x="590.0" y="511.1" font-size="13" fill="#5c5c5c" text-anchor="start">graph has 0 pieces and 0 loops.</text>
 <text x="590.0" y="528.6" font-size="13" fill="#5c5c5c" text-anchor="start">Nobody checks parts 1, 2, 3 directly.</text>

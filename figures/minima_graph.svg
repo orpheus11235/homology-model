@@ -23,4 +23,4 @@
 <circle cx="800.0" cy="150.0" r="11" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
 <text x="800.0" y="182.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">r</text>
 <text x="690.0" y="226.0" font-size="14" fill="#5c5c5c" text-anchor="middle">minima = vertices, saddles = edges</text>
-<text x="690.0" y="244.9" font-size="14" fill="#5c5c5c" text-anchor="middle">2 connected components, so H_0 = 2</text></svg>
+<text x="690.0" y="244.9" font-size="14" fill="#5c5c5c" text-anchor="middle">2 connected components, so H₀ = 2</text></svg>

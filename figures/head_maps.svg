@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" width="860" height="520" role="img" font-family="Liberation Sans, Arial, Helvetica, sans-serif"><title>How much each answer suffers when one attention head is switched off, in four copies</title><defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.8 L9,5 L0,9.2 z" fill="#5c5c5c"/></marker></defs><rect width="860" height="520" fill="#ffffff"/><text x="430.0" y="26.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">points lost when that one head is switched off</text>
-<text x="244.0" y="58.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_0</text>
-<text x="479.0" y="58.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_1</text>
-<text x="714.0" y="58.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_2</text>
+<text x="244.0" y="58.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₀</text>
+<text x="479.0" y="58.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₁</text>
+<text x="714.0" y="58.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₂</text>
 <text x="20.0" y="106.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">copy 1</text>
 <text x="152.0" y="91.0" font-size="13" fill="#5c5c5c" text-anchor="end">layer 1</text>
 <rect x="160.0" y="72.0" width="41.0" height="28.0" rx="3" fill="#235ca3" stroke="#235ca3" stroke-width="0"/>
@@ -232,4 +232,4 @@
 <rect x="759.0" y="390.0" width="41.0" height="28.0" rx="3" fill="#f2f3f2" stroke="#f2f3f2" stroke-width="0"/>
 <text x="779.5" y="409.0" font-size="13" fill="#191919" text-anchor="middle">1</text>
 <rect x="160.0" y="472.0" width="26.0" height="18.0" rx="4" fill="none" stroke="#f47230" stroke-width="3"/>
-<text x="196.0" y="486.0" font-size="14" fill="#5c5c5c" text-anchor="start">a second-layer head mainly for H_1; copy 4 has none</text></svg>
+<text x="196.0" y="486.0" font-size="14" fill="#5c5c5c" text-anchor="start">a second-layer head mainly for H₁; copy 4 has none</text></svg>

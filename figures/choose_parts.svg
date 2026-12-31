@@ -53,14 +53,14 @@
 <text x="705.0" y="431.0" font-size="13" fill="#191919" text-anchor="middle">minus 1 if there is a boundary</text>
 <line x1="395.0" y1="386.0" x2="395.0" y2="466.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <line x1="705.0" y1="444.0" x2="705.0" y2="466.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
-<text x="395.0" y="486.0" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">H_0</text>
-<text x="705.0" y="486.0" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">H_2</text>
+<text x="395.0" y="486.0" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">H₀</text>
+<text x="705.0" y="486.0" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">H₂</text>
 <line x1="395.0" y1="494.0" x2="395.0" y2="522.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <line x1="705.0" y1="494.0" x2="705.0" y2="522.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <line x1="550.0" y1="286.0" x2="550.0" y2="522.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <text x="560.0" y="460.0" font-size="16" fill="#5c5c5c" text-anchor="start" font-weight="600">χ</text>
 <rect x="330.0" y="524.0" width="440.0" height="34.0" rx="6" fill="#f3f3f1" stroke="#c9c9c9" stroke-width="1.5"/>
-<text x="550.0" y="545.0" font-size="13" fill="#191919" text-anchor="middle">H_1 = H_0 + H_2 − χ</text>
+<text x="550.0" y="545.0" font-size="13" fill="#191919" text-anchor="middle">H₁ = H₀ + H₂ − χ</text>
 <line x1="20.0" y1="596.0" x2="840.0" y2="596.0" stroke="#c9c9c9" stroke-width="1.5" stroke-linecap="round"/>
 <text x="20.0" y="626.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">What 60 networks chose</text>
 <text x="20.0" y="648.0" font-size="13" fill="#191919" text-anchor="start">With no price, 17 of 20 let the two counting jobs share a part. Only two patterns ever occurred; which letter gets which job is arbitrary.</text>

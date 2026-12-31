@@ -44,9 +44,9 @@ Weights will differ, so we compare what the parts do, from weakest to strongest 
 Working through the architecture suggests the roles are not equally pinned down:
 
 - **Minima and maxima should be forced.** A false minimum adds an isolated node to the minima
-  graph, so rank H_0 comes out too big. A missed one can lose a component.
+  graph, so rank H₀ comes out too big. A missed one can lose a component.
 - **Saddles are not forced.** Calling a regular point a saddle only joins endpoints that already
-  lie in the same component, so H_0 and H_2 stay right. "Everything is a saddle" is harmless there.
+  lie in the same component, so H₀ and H₂ stay right. "Everything is a saddle" is harmless there.
 - **The Euler characteristic does not need topology.** Each vertex's contribution is
   1 - (lower neighbours) + (edges among them), which is plain counting.
 
@@ -64,7 +64,7 @@ Confidence figures are rough guesses, not calculations.
 | 4 | If scratch is accurate, it over-calls saddles | 65% | recall on regular points >= 95% |
 | 5 | Regrow is at least as accurate as scratch | 80% | scratch (mean of seeds) is higher |
 | 6 | Regrow's detector also over-calls saddles | 60% | recall on regular points >= 95% |
-| 7 | Scratch's assembly modules are worse than G at b_0 on random graphs | 85% | both match G to within 1 point |
+| 7 | Scratch's assembly modules are worse than G at b₀ on random graphs | 85% | both match G to within 1 point |
 | 8 | Fine-tuning leaves all roles intact, since the loss starts near zero | 90% | any detector recall < 95% |
 
 Overall guess for the big question: **partly**. Same minima, maxima and component counting, but a
@@ -98,11 +98,11 @@ no routing, no named slots. Same 30,000 training surfaces, same matched test set
 | # | prediction | confidence |
 |---|---|---|
 | 9 | At 69k parameters it stays below 95% | 85% |
-| 10 | Any plain model that beats 46% relies more on b_0 than on critical points as such | 55% |
+| 10 | Any plain model that beats 46% relies more on b₀ than on critical points as such | 55% |
 
 Prediction 9 rests on this project's earlier results: plain 2-layer models were at chance on
 connectivity by 24 vertices, and matched higher-homology tasks stayed near chance.
-Prediction 10 is close to a coin flip. Its test: b_0 is easier to probe than critical-point type,
+Prediction 10 is close to a coin flip. Its test: b₀ is easier to probe than critical-point type,
 and editing it changes the answer more.
 
 ## Related work
@@ -157,7 +157,7 @@ these setups do, which pushes the other way.
 ### Graph connectivity
 
 - **[Transformers and graph connectivity](https://arxiv.org/abs/2510.19753)** (Ye et al.) [text].
-  An L-layer model can handle diameter up to 3^L. Training on graphs beyond that pushes it towards
+  An L-layer model can handle diameter up to 3ᴸ. Training on graphs beyond that pushes it towards
   a degree-counting shortcut; staying within it yields the real algorithm.
 
 ### What this changes
@@ -209,16 +209,16 @@ Written 2026-12-22, before the long run and before looking inside any plain tran
 
 Train the 900k-parameter plain transformer (`plain_long.py`, final answers only) until it is accurate,
 then look for our three stages. "Solves" means at least 95% on the count-matched test. If it never gets
-there, hypothesis 2 stays open, and we can only inspect the sub-skill it does have (H_0).
+there, hypothesis 2 stays open, and we can only inspect the sub-skill it does have (H₀).
 
 There is no height in the input, so it cannot be expected to use *our* minima and saddles. What to look for:
 
 ![Switching off one head and seeing what breaks](figures/switching_off.svg)
 
 - **Localized jobs.** Switch off one attention head or layer at a time. Modular: some parts hurt only
-  H_0, others only H_1 or H_2. Not modular: every part hurts everything about equally.
+  H₀, others only H₁ or H₂. Not modular: every part hurts everything about equally.
 - **Reuse.** The same head or layer is needed for counting pieces of the surface and for counting
-  boundary pieces (H_2 = pieces - pieces with a boundary).
+  boundary pieces (H₂ = pieces - pieces with a boundary).
 - **Readable intermediate facts.** Can a linear probe read, per vertex, "which piece am I in" and "am I on
   the boundary"? Compare with the same probe on an untrained network, and test use by editing, not just reading.
 - **Transferable parts.** Can a part be moved into another network, as our G can?
@@ -269,7 +269,7 @@ switching off single heads.
 
 Written 2026-12-22 at step 14,000 of the long run (65.3% on validation), before seeing the wider model.
 
-On closed surfaces it gets H_1 98% and H_2 96% right; with a boundary, H_1 is only 50-60% right. An edge is
+On closed surfaces it gets H₁ 98% and H₂ 96% right; with a boundary, H₁ is only 50-60% right. An edge is
 on the boundary when its two ends share exactly one neighbour. Comparing two 60-slot adjacency rows exactly
 takes a head of about 60 dimensions; this model's heads have 32.
 
@@ -286,31 +286,31 @@ to free the processor.
 Written 2026-12-22, before the run has reported anything. Same transformer (width 128, 6 layers, 4 heads, final
 answers only), but one token per triangle. A boundary edge is then one that appears in a single token.
 
-19. At equal steps it is ahead of the neighbour-list model on H_1 for surfaces with boundary (70% confident).
+19. At equal steps it is ahead of the neighbour-list model on H₁ for surfaces with boundary (70% confident).
 20. It reaches 95% on the matched test by morning (40%).
 
 **Outcome of 19 and 20 (2026-12-23, 07:30):** both wrong. After 83,000 steps the triangle model had 11% of validation
-surfaces fully right (H_0 52%, H_1 35%, H_2 53%; always guessing the commonest answer gives 46%, 32%, 49%). The
+surfaces fully right (H₀ 52%, H₁ 35%, H₂ 53%; always guessing the commonest answer gives 46%, 32%, 49%). The
 neighbour-list model had 71.3% after 38,000 steps, though it began from an already trained model. The triangle labels
 satisfy the Euler formula on 1,000 of 1,000 sampled surfaces, so wrong labels are not the cause; the cause is unknown.
 
 **Neighbour-list model at the same time:** 77% on validation at step 238,000 (75.1% on the matched test and 39.1% on
 large surfaces at step 230,000). It is not mainly memorising: 78.7% on training surfaces against 76.8% on validation.
-Closed surfaces are nearly solved (H_1 99.5%). With boundary, H_1 is 67% right and most misses are off by one.
+Closed surfaces are nearly solved (H₁ 99.5%). With boundary, H₁ is 67% right and most misses are off by one.
 
 ## First look inside the plain transformer (2026-12-23)
 
 `plain_inspect.py`, `plain_inspect2.py`; outputs in `sweeps/inspect_*.{txt,json}`. Snapshot at step 230,000, one network,
 1,000 closed surfaces and 1,000 with boundary. The network has NOT solved the task (75.1% on the matched test), so this
-is outside the plan's condition; closed surfaces are solved (99%). Accuracies below are H_0 / H_1 / H_2 on closed surfaces
+is outside the plan's condition; closed surfaces are solved (99%). Accuracies below are H₀ / H₁ / H₂ on closed surfaces
 unless stated.
 
 - **An order, not separate parts.** Attention off from layer 4 on: 99.7 / 95.4 / 94.0. From layer 3 on: 95.4 / 88.8 / 75.7.
-  From layer 1 on: 23.4 / 8.2 / 9.4. H_0 is mostly settled by the first three or four layers; H_1 and H_2 still use later ones.
-- **No part is only for H_0.** Every head or feed-forward layer that hurts H_0 hurts H_1 and H_2 at least about as much.
-  Some hurt H_2 and spare H_0 (layer 3 head 0: 99.8 / 97.0 / 90.9), but random slices of layer 0 do that too
-  (99.5 / 86.8 / 13.8), so this may only mean that H_2 is more fragile.
-- **Heads are not interchangeable.** Layer 3 head 0 costs 8 points of H_2; two random slices of that layer cost nothing.
+  From layer 1 on: 23.4 / 8.2 / 9.4. H₀ is mostly settled by the first three or four layers; H₁ and H₂ still use later ones.
+- **No part is only for H₀.** Every head or feed-forward layer that hurts H₀ hurts H₁ and H₂ at least about as much.
+  Some hurt H₂ and spare H₀ (layer 3 head 0: 99.8 / 97.0 / 90.9), but random slices of layer 0 do that too
+  (99.5 / 86.8 / 13.8), so this may only mean that H₂ is more fragile.
+- **Heads are not interchangeable.** Layer 3 head 0 costs 8 points of H₂; two random slices of that layer cost nothing.
 - **Readable facts.** Linear or low-rank probes (AUC, trained vs untrained, after the last layer): same piece 0.98 vs 0.80,
   my piece has a boundary 0.93 vs 0.53, I am on the boundary 0.83 vs 0.59.
 - **Reuse not shown.** Erasing the 32 directions that best encode "same piece" barely changes any answer (before layer 3:
@@ -331,15 +331,15 @@ do not. It continues from the averaged weights of step 250,000, new weights star
     not the bottleneck.
 22. It reaches 95% on the matched test within 100,000 steps (50%).
 
-**Outcome of 21 and 22 (2026-12-23):** both held after 2,000 steps. Validation 77.4% -> 96.7%; matched test 95.1% (H_0 99.7,
-H_1 96.5, H_2 98.3); surfaces with boundary 94.8%; large surfaces 53.3%. With the marks hidden the same network scores 51.6%
-on the matched test. So not seeing the boundary was the bottleneck on H_1. Two copies are being trained from scratch on marked
+**Outcome of 21 and 22 (2026-12-23):** both held after 2,000 steps. Validation 77.4% -> 96.7%; matched test 95.1% (H₀ 99.7,
+H₁ 96.5, H₂ 98.3); surfaces with boundary 94.8%; large surfaces 53.3%. With the marks hidden the same network scores 51.6%
+on the matched test. So not seeing the boundary was the bottleneck on H₁. Two copies are being trained from scratch on marked
 input (`plain_marked_fresh_s1`, `_s2`).
 
 23. At least one fresh copy reaches 95% on validation within 100,000 steps (65% confident). Written before either reported.
 
 **Later the same morning:** stopped the continued model at step 5,000 with 99.2% on validation, 98.2% on the matched test
-(H_0 99.5, H_1 98.7, H_2 98.7) and 66.6% on large surfaces. Saved as `runs/plain_marked_d128_L6.pt`. Prediction 15 as written
+(H₀ 99.5, H₁ 98.7, H₂ 98.7) and 66.6% on large surfaces. Saved as `runs/plain_marked_d128_L6.pt`. Prediction 15 as written
 was about the neighbour-list input and stays false; the task is solved with marked edges.
 
 **Erasing "same piece" does not work as a test** (`plain_inspect2.py reuse`, model at step 3,000). After erasing 96 of 128
@@ -347,30 +347,30 @@ directions the fact is still readable (0.90, from 0.94), so it is spread over th
 
 ## Learned masks: which parts does each Betti number need?
 
-Written 2026-12-23, before any comparison was seen (one short trial had been run: masks for H_0 and H_2, still shrinking,
+Written 2026-12-23, before any comparison was seen (one short trial had been run: masks for H₀ and H₂, still shrinking,
 keeping 757 and 900 of 1,536 neurons). `plain_masks.py`: for each K, the smallest set of heads and neurons that keeps H_K right.
 
-- **Separable** if removing "needed for H_0 but not H_2" breaks H_0 and spares H_2, *and* the reverse.
-- **Reused** if the sets for H_0 and H_2 overlap more than chance *and* removing the overlap breaks both, much more than
+- **Separable** if removing "needed for H₀ but not H₂" breaks H₀ and spares H₂, *and* the reverse.
+- **Reused** if the sets for H₀ and H₂ overlap more than chance *and* removing the overlap breaks both, much more than
   removing equally many random parts of the same layers.
 - The overlap of two masks learned for the *same* K is the ceiling. If that is near chance, masks say nothing.
 
-24. H_0 and H_2 share more than chance (80% confident).
-25. Not separable: removing the H_2-only parts spares H_0, but removing the H_0-only parts does not spare H_2 (60%).
-26. The parts needed for H_0 sit mostly in layers 0 to 2 (75%).
+24. H₀ and H₂ share more than chance (80% confident).
+25. Not separable: removing the H₂-only parts spares H₀, but removing the H₀-only parts does not spare H₂ (60%).
+26. The parts needed for H₀ sit mostly in layers 0 to 2 (75%).
 
 **Results on the continued model (99.2% validation), 2026-12-23.** Outputs: `sweeps/masks_marked_*`, `sweeps/inspect_size_marked.txt`.
 
 - Heads are uninformative: nearly every mask keeps all four heads of layer 0 and removing random ones is as bad.
-- Neurons: H_0 and H_2 share 60-66% of the smaller set (chance 24%; same K learned twice 71-76%).
+- Neurons: H₀ and H₂ share 60-66% of the smaller set (chance 24%; same K learned twice 71-76%).
 - Removing only neurons (the first removal test mixed in heads; this one was added after seeing that). All answers in %, both mask seeds,
-  surfaces with boundary: shared set (132 / 117 of 1,536) H_0 52 / 54, H_2 60 / 64; random sets of that size about 99 and 98.
-  H_2-only set (205 / 207): H_0 99.7 / 98.9, H_2 84 / 92, H_1 74 / 64. H_0-only set (68 / 79): nothing breaks.
-- So 24 and 25 hold. 26 is false: H_0's neurons are spread over all layers, most in the last.
-- Picture: H_0's parts sit inside H_2's, which adds more of its own. "Reused" by our definition; "separable" only one way.
+  surfaces with boundary: shared set (132 / 117 of 1,536) H₀ 52 / 54, H₂ 60 / 64; random sets of that size about 99 and 98.
+  H₂-only set (205 / 207): H₀ 99.7 / 98.9, H₂ 84 / 92, H₁ 74 / 64. H₀-only set (68 / 79): nothing breaks.
+- So 24 and 25 hold. 26 is false: H₀'s neurons are spread over all layers, most in the last.
+- Picture: H₀'s parts sit inside H₂'s, which adds more of its own. "Reused" by our definition; "separable" only one way.
 - **Caveats.** The shared neurons act more strongly than the best-matched controls (0.31 against 0.13 of total strength), so
-  "strong neurons matter for everything" is not excluded, though the H_2-only set is also strong (0.25) and spares H_0.
-  Masks alone reach only 95% / 83-87% on H_0 / H_2, so they are not complete circuits.
+  "strong neurons matter for everything" is not excluded, though the H₂-only set is also strong (0.25) and spares H₀.
+  Masks alone reach only 95% / 83-87% on H₀ / H₂, so they are not complete circuits.
 - The shared set is *not* a piece finder: without it "same piece" is still readable (0.95 from 0.96); "my piece has a boundary"
   falls from 0.98 to 0.82-0.84.
 - **How it seems to count pieces:** a linear readout of each vertex explains 87-90% of the variation in 1/(size of its piece) from
@@ -383,38 +383,38 @@ The counting idea in the last point:
 
 Predictions for the two fresh copies, written before inspecting either (both at 88-89% on validation):
 
-27. In both, removing the neurons shared by H_0 and H_2 breaks both answers, and removing the H_2-only ones spares H_0 (75%).
+27. In both, removing the neurons shared by H₀ and H₂ breaks both answers, and removing the H₂-only ones spares H₀ (75%).
 28. In both, 1/(size of piece) is linearly readable (over 80% of variation) by the end of layer 3 (80%).
 
 **Fresh copies (2026-12-23, 09:20).** Both reached 98.5% on validation after 10,000 steps from scratch (matched test 98.2 / 97.8,
 large 64.3 / 62.3). Prediction 23 holds. Prediction 28 holds: 1/(size of piece) explained 85 / 84% after three layers.
 
 **Is that signal used?** (`plain_steer.py`, added after seeing the readout result.) Pushing the final vertex states along the
-1/size direction by "one piece" changes H_0 by one in only 11-29% of cases in the fresh copies; by "two pieces" upward, +1 in 75 / 58%,
-against 0-2% for random and number-of-neighbours directions of the same length. H_2 barely follows (+0.11 / +0.07). So the
-signal feeds H_0 in part, weaker than a pure "sum of 1/size" would give, and H_2 seems to be counted along another direction. In
+1/size direction by "one piece" changes H₀ by one in only 11-29% of cases in the fresh copies; by "two pieces" upward, +1 in 75 / 58%,
+against 0-2% for random and number-of-neighbours directions of the same length. H₂ barely follows (+0.11 / +0.07). So the
+signal feeds H₀ in part, weaker than a pure "sum of 1/size" would give, and H₂ seems to be counted along another direction. In
 the continued model larger pushes also move everything else, so nothing specific can be said there. At four times the length
 random directions start to matter too.
 
 **Fresh copies, masks and heads (2026-12-23).** Full account in RESULTS.md, section 10.
 
-- **27 is false.** Removing the shared neurons costs at most about 4 points on H_0 and 2 on H_2 (surfaces with boundary). The large
+- **27 is false.** Removing the shared neurons costs at most about 4 points on H₀ and 2 on H₂ (surfaces with boundary). The large
   effect in the continued model did not replicate. The overlap itself did (55-62%, chance 20-27%), so 24 holds; 25 cannot be
   judged there, since removing neither set breaks anything.
 - After this failure the heads were tested one by one (not planned). Both copies have 4-5 early heads that all three answers
-  need and one second-layer head that matters mainly for H_1 (69.8 / 80.0 against at least 95.9 / 96.7 for random slices).
-- 16 ("some heads matter mostly for one Betti number"): holds, for H_1 only, with marked input. 17: not tested.
+  need and one second-layer head that matters mainly for H₁ (69.8 / 80.0 against at least 95.9 / 96.7 for random slices).
+- 16 ("some heads matter mostly for one Betti number"): holds, for H₁ only, with marked input. 17: not tested.
 
-Prediction for new copies, so that the H_1 head is no longer an after-the-fact finding:
+Prediction for new copies, so that the H₁ head is no longer an after-the-fact finding:
 
-29. In a third and fourth fresh copy, exactly one or two second-layer heads lower H_1 by at least 10 points on surfaces with boundary
-    while H_0 and H_2 lose under 3, and none of 10 random slices of that layer does (75% confident).
+29. In a third and fourth fresh copy, exactly one or two second-layer heads lower H₁ by at least 10 points on surfaces with boundary
+    while H₀ and H₂ lose under 3, and none of 10 random slices of that layer does (75% confident).
 
 **Outcome of 29 (2026-12-23, `plain_replicate.py`): false.** Both new copies solve the task (matched test 98.1 / 98.3).
 
-- Copy 3: one second-layer head takes H_1 from 99.2 to 51.8 while H_0 and H_2 lose 1.4 and 0.8; the lowest of 10 random slices is 92.3.
-- Copy 4: the largest H_1 loss from any second-layer head is 4.8 points. No H_1 head there.
-- So three copies of four have one. In copy 3 two first-layer heads also meet the thresholds (H_1 loses 15 and 16.5), but random
+- Copy 3: one second-layer head takes H₁ from 99.2 to 51.8 while H₀ and H₂ lose 1.4 and 0.8; the lowest of 10 random slices is 92.3.
+- Copy 4: the largest H₁ loss from any second-layer head is 4.8 points. No H₁ head there.
+- So three copies of four have one. In copy 3 two first-layer heads also meet the thresholds (H₁ loses 15 and 16.5), but random
   slices of that layer were not tried, and in copies 1 and 2 they often did the same.
 - The 1/(size of piece) signal, checked at the same time without a prediction, is in both new copies (85 / 87% after three layers).
 
@@ -505,11 +505,11 @@ not change. Written before these runs (shared weights, new start, repaired G, on
 ## Can a network find the wiring as well as the parts? (`selfwire_experiment.py`)
 
 Written 2026-12-23, after pilots on seeds 100 to 103 and before the runs on seeds 0 to 4. Three blank modules (width 56) are available. The network chooses which
-module goes in each of the three places (a cost of 0.05 in reward for every distinct module), what the nodes and connectors of the H_0 and H_2 graphs are, which way
-to walk, whether to subtract one for a boundary, and one of 27 formulas for H_1. For the first half of 8,000 steps it samples; then the best choices are fixed.
+module goes in each of the three places (a cost of 0.05 in reward for every distinct module), what the nodes and connectors of the H₀ and H₂ graphs are, which way
+to walk, whether to subtract one for a boundary, and one of 27 formulas for H₁. For the first half of 8,000 steps it samples; then the best choices are fixed.
 All runs get the new start, the one fact, and surfaces with up to 6 pieces. Still given: the sweep, lower links, steepest paths, and the menu.
 
-- Exactly 1 of 36 wirings is right for H_0, 1 of 36 for H_2, 1 of 27 for H_1.
+- Exactly 1 of 36 wirings is right for H₀, 1 of 36 for H₂, 1 of 27 for H₁.
 - *Control, already run (pilot):* with perfect parts the learner finds all of it in 4 of 4 tries within 600 steps. So a failure with blank parts is a failure to learn both at once.
 - *What the pilots showed:* with blank parts, accuracy stayed near guessing for the first 2,400 steps.
 
@@ -520,7 +520,7 @@ All runs get the new start, the one fact, and surfaces with up to 6 pieces. Stil
 **Correction, before any valid run.** The pilots with blank parts and the first 13 or so runs were invalid: a speed-up that runs G once per distinct yes/no graph was also
 applied to the counting graphs, whose entries are probabilities, so different graphs were merged. They were stopped, discarded and are being rerun. (The control with
 perfect parts and all runs of sections 11 and 12 did not use it there.) The remark above that pilots stayed near guessing is therefore void. New pilots on seeds 100 and 101,
-800 steps: with the wiring learned, one had found the right H_0 wiring and 89% on H_0. Predictions 49 and 50 stand; 51 is replaced by:
+800 steps: with the wiring learned, one had found the right H₀ wiring and 89% on H₀. Predictions 49 and 50 stand; 51 is replaced by:
 
 51b. Wiring and parts learned together: at least 2 of 5 runs find the complete right wiring (50%), and at least 1 of 5 solves the task (55%).
 
@@ -528,24 +528,24 @@ perfect parts and all runs of sections 11 and 12 did not use it there.) The rema
 
 - 49 holds: 3 of 5 runs without a cost use two modules (the other two use one).
 - 50 holds: with the cost, 4 of 5 end with one module, and 5 of 5 solve the task.
-- 51b is false on both counts: 0 of 5 find the complete right wiring and 0 of 5 solve the task. All five find the right wiring for H_0 and the same alternative wiring for H_2,
-  which is valid but needs a detector that spoils the Euler count, and with it H_1.
+- 51b is false on both counts: 0 of 5 find the complete right wiring and 0 of 5 solve the task. All five find the right wiring for H₀ and the same alternative wiring for H₂,
+  which is valid but needs a detector that spoils the Euler count, and with it H₁.
 
 **Last round (2026-12-24).** Eight pilots of four possible fixes, two seeds each. Rule set beforehand: only a version that finds the complete right wiring goes on to five fresh seeds.
-None did, so no further predictions were made. All eight chose the same alternative wiring for H_2.
+None did, so no further predictions were made. All eight chose the same alternative wiring for H₂.
 
-## Are the shares of H_1 and H_2 used? (`plain_shares_use.py`)
+## Are the shares of H₁ and H₂ used? (`plain_shares_use.py`)
 
-Written 2026-12-24, before the run. In the four fresh plain transformers a linear formula reads each vertex's share of H_0, H_1 and H_2 (RESULTS.md, section 10). We push each share, with the other two held fixed,
+Written 2026-12-24, before the run. In the four fresh plain transformers a linear formula reads each vertex's share of H₀, H₁ and H₂ (RESULTS.md, section 10). We push each share, with the other two held fixed,
 by a total of 1 or 2 spread evenly over the vertices, and separately erase each share linearly. Controls: random directions of equal length, the direction for "number of neighbours", and erasing that.
 
-52. In all four networks, pushing the H_2 share by 2 at the end raises H_2 in at least 30% of surfaces, against at most 5% for random directions (75%).
-53. The same for H_1 (65%).
+52. In all four networks, pushing the H₂ share by 2 at the end raises H₂ in at least 30% of surfaces, against at most 5% for random directions (75%).
+53. The same for H₁ (65%).
 54. Pushes are selective: in all four networks each share moves its own answer more than it moves the other two (60%).
-55. Erasing the H_1 share at the end costs H_1 at least 20 points in all four networks, and at least twice what it costs H_0 and H_2 (50%).
+55. Erasing the H₁ share at the end costs H₁ at least 20 points in all four networks, and at least twice what it costs H₀ and H₂ (50%).
 
-**Outcome of 52 to 55 (2026-12-24).** 52 holds: 45 / 53 / 33 / 58%. 53 is false: 32 / 27 / 28 / 44%, so two networks miss 30%, though random directions give 1%. 54 holds. 55 is false: erasing the H_1 share costs 9-18 points.
-Follow-up, not predicted: the direction for "number of neighbours" raises H_1 as often as the H_1 share does, and the two directions nearly coincide.
+**Outcome of 52 to 55 (2026-12-24).** 52 holds: 45 / 53 / 33 / 58%. 53 is false: 32 / 27 / 28 / 44%, so two networks miss 30%, though random directions give 1%. 54 holds. 55 is false: erasing the H₁ share costs 9-18 points.
+Follow-up, not predicted: the direction for "number of neighbours" raises H₁ as often as the H₁ share does, and the two directions nearly coincide.
 
 ## Does a price on parts cause reuse? (`experiments/selfwire_price.sh`)
 
@@ -704,6 +704,6 @@ Written 2026-12-30, before the run.
 
 84. The quantities that exist only because of the design (which minimum a vertex's steepest path ends at; which minima a saddle joins) are not clearly more readable in the trained pair-token transformer than in an untrained one (75%).
 85. "Are these two vertices in the same piece?" is far more readable in the trained pair-token transformer than in an untrained one (85%).
-86. In both transformers no single head matters for H_0 alone or H_2 alone, and at least one head matters mainly for H_1 (60%).
+86. In both transformers no single head matters for H₀ alone or H₂ alone, and at least one head matters mainly for H₁ (60%).
 
-**Outcome of 84 to 86 (2026-12-30).** All hold. 84: steepest-path ends are no more readable after training, and the rise for saddle-joined minima (0.64 to 0.75) is below what distance alone gives (0.78). 85: same piece 0.975 against 0.715. 86: some heads matter mainly for H_1, none mainly for H_0 or H_2. Details in RESULTS.md, section 21.
+**Outcome of 84 to 86 (2026-12-30).** All hold. 84: steepest-path ends are no more readable after training, and the rise for saddle-joined minima (0.64 to 0.75) is below what distance alone gives (0.78). 85: same piece 0.975 against 0.715. 86: some heads matter mainly for H₁, none mainly for H₀ or H₂. Details in RESULTS.md, section 21.

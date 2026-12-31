@@ -37,15 +37,15 @@
 <line x1="880.0" y1="55.0" x2="880.0" y2="116.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <line x1="880.0" y1="245.0" x2="880.0" y2="184.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <rect x="814.0" y="120.0" width="132.0" height="60.0" rx="8" fill="#f3f3f1" stroke="#c9c9c9" stroke-width="1.5"/>
-<text x="880.0" y="146.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">compute H_1</text>
-<text x="880.0" y="164.7" font-size="13" fill="#5c5c5c" text-anchor="middle">H_0 + H_2 − χ</text>
+<text x="880.0" y="146.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">compute H₁</text>
+<text x="880.0" y="164.7" font-size="13" fill="#5c5c5c" text-anchor="middle">H₀ + H₂ − χ</text>
 <line x1="950.0" y1="150.0" x2="974.0" y2="150.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <rect x="978.0" y="37.0" width="52.0" height="36.0" rx="8" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="1004.0" y="61.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_0</text>
+<text x="1004.0" y="61.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₀</text>
 <rect x="978.0" y="132.0" width="52.0" height="36.0" rx="8" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="1004.0" y="156.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_1</text>
+<text x="1004.0" y="156.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₁</text>
 <rect x="978.0" y="227.0" width="52.0" height="36.0" rx="8" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="1004.0" y="251.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_2</text>
+<text x="1004.0" y="251.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₂</text>
 </g>
 <text x="373.0" y="135.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">spot 1: which one?</text>
 <rect x="316.0" y="142.0" width="34.0" height="36.0" rx="5" fill="#dcebfb" stroke="#257de0" stroke-width="1.5"/>

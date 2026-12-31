@@ -11,10 +11,10 @@ points, and each kind can be recognized from the *lower link*: the lower neighbo
 ![Minimum, ordinary vertex, saddle and maximum, recognized by the lower link](figures/critical_points.svg)
 
 So every question becomes one about small graphs: how many components, and is there a loop? That is the job of one small trained network,
-the module **G**: it takes a graph and returns the ranks of its H_0 and H_1. The large network is a composition scheme, much as
+the module **G**: it takes a graph and returns the ranks of its H₀ and H₁. The large network is a composition scheme, much as
 in an operad: G is the one learned operation, plugged in three times, and the plumbing between is fixed.
 
-![Surface to G to critical points to two graphs to G to H_0 and H_2, then H_1 from the Euler characteristic](figures/assembled_network.svg)
+![Surface to G to critical points to two graphs to G to H₀ and H₂, then H₁ from the Euler characteristic](figures/assembled_network.svg)
 
 **The question.** Do networks trained as one block end up with parts like these?
 
@@ -36,7 +36,7 @@ in an operad: G is the one learned operation, plugged in three times, and the pl
 - A plain transformer trained only on the final answers stalls at 78% when given neighbour lists, but reaches 98%
   in 10,000 steps when boundary edges are marked. On surfaces larger than it was trained on it gets only 60-65%.
 - Inside four such networks, all three Betti numbers rely on heads of the first layer. Three of the four also have one
-  second-layer head that matters mainly for H_1; the fourth has none, although we had predicted one in every copy.
+  second-layer head that matters mainly for H₁; the fourth has none, although we had predicted one in every copy.
 - All four carry, at each vertex, roughly one over the size of its piece. Added up, that counts the pieces: a method we did
   not design. So training does produce some structure, but not our modules, and not the same parts every time.
 
@@ -48,7 +48,7 @@ in an operad: G is the one learned operation, plugged in three times, and the pl
   A price on each module pushes this further: one module everywhere in 13 of 20 with a small price, and 20 of 20 with a larger one.
   Reuse has a cost: 12 of 20 solve the task at the larger price, against 20 of 20 without one, and every failure uses a single module.
 - The design we built is a **stable** solution, though training rarely finds it: disturb every weight until almost nothing is right, train gently on the final answers, and all parts return to their jobs (15 of 15 runs). With larger steps even the undisturbed network often falls apart.
-- When the wiring must be learned at the same time, 0 of 5 succeed. All five find the same valid shortcut for H_2, and it ruins the count that H_1 needs.
+- When the wiring must be learned at the same time, 0 of 5 succeed. All five find the same valid shortcut for H₂, and it ruins the count that H₁ needs.
 
 ![Accuracy of every run, by what it was given](figures/one_fact_runs.svg)
 

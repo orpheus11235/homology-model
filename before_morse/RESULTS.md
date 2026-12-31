@@ -20,7 +20,7 @@ Why counting is a shortcut, in the smallest example:
 
 ## 1. Graphs, 3 classes, size sweep (`sweep.py`)
 
-**Task.** Graphs on ≤ n vertices, classified as acyclic (a tree), "top H̃_0" (a disconnected forest) or "top H̃_1" (has a cycle).
+**Task.** Graphs on ≤ n vertices, classified as acyclic (a tree), "top H̃₀" (a disconnected forest) or "top H̃₁" (has a cycle).
 
 **First attempt (n = 6, f-vector balancing).** A model of about 10k parameters reached 0.97 balanced accuracy. But a lookup table on (#vertices, #isolated vertices, #edges) also reached **0.966**, so the score meant nothing. Those results are kept in `sweeps/graph_n6_fvector_L2.jsonl`.
 
@@ -42,13 +42,13 @@ line is what pure counting achieves, so only the part above it can be topology.
 
 ## 2. All degrees of nonzero homology, dim ≤ 5 (`hd_sweep.py`)
 
-**Task.** Complexes on ≤ 12 vertices of dimension ≤ 5. Output 6 bits, one for each k = 0…5, saying whether H̃_k(K; Z/2) ≠ 0.
+**Task.** Complexes on ≤ 12 vertices of dimension ≤ 5. Output 6 bits, one for each k = 0…5, saying whether H̃ₖ(K; Z/2) ≠ 0.
 
 The data comes from `homology_model/hd_generators.py`:
 - **Building blocks:** spheres, stellar subdivisions, skeleta, Linial–Meshulam complexes and clique complexes.
-- **Operations:** joins, joins with S^d (which shift degree), suspensions, cones, wedges, unions, punctures and perturbations.
+- **Operations:** joins, joins with Sᵈ (which shift degree), suspensions, cones, wedges, unions, punctures and perturbations.
 - **Swap moves:** delete one maximal d-simplex and add another, leaving the f-vector and the maximal-simplex counts unchanged.
-- **Carried variants:** these swaps are carried through joins and the other operations, so complexes with identical counts can still differ in H̃_k for high k.
+- **Carried variants:** these swaps are carried through joins and the other operations, so complexes with identical counts can still differ in H̃ₖ for high k.
 
 **The shortcut problem.** An MLP that sees only the counts (f-vector, maximal counts and χ̃) scored:
 - 0.987 mean balanced accuracy on the first dataset;
@@ -57,15 +57,15 @@ The data comes from `homology_model/hd_generators.py`:
 - 0.886 with variants carried through joins;
 - 0.944 on the final dataset.
 
-**Fix: the count-matched test sets E_k.** For each degree k, E_k is built from groups of test complexes that share exact counts and contain both values of bit k. Within each group positives and negatives are balanced, so **any function of the counts scores exactly 0.5** on E_k. The counts-only MLP scored 0.496–0.501 there, as expected. The headline metric is the mean over k of balanced accuracy on E_k.
+**Fix: the count-matched test sets Eₖ.** For each degree k, Eₖ is built from groups of test complexes that share exact counts and contain both values of bit k. Within each group positives and negatives are balanced, so **any function of the counts scores exactly 0.5** on Eₖ. The counts-only MLP scored 0.496–0.501 there, as expected. The headline metric is the mean over k of balanced accuracy on Eₖ.
 
-**Run A: ordinary training data.** This was stopped after one model; the result is in `sweeps/hd_unmatched_partial.jsonl`. The model (width 48, 4 layers, 77k parameters) scored 0.945 on the full test set, the same as the counts-only MLP, and **0.537** on E_k. Per degree that was [0.61, 0.60, 0.51, 0.50, 0.50, 0.50]. It had learned to count.
+**Run A: ordinary training data.** This was stopped after one model; the result is in `sweeps/hd_unmatched_partial.jsonl`. The model (width 48, 4 layers, 77k parameters) scored 0.945 on the full test set, the same as the counts-only MLP, and **0.537** on Eₖ. Per degree that was [0.61, 0.60, 0.51, 0.50, 0.50, 0.50]. It had learned to count.
 
 **Run B: matched training** (`data/hd_m.pt`, `sweeps/hd_matched.{jsonl,png}`, `hd_matched_per_degree.png`):
-- **Training data:** count-matched sets M_k drawn from 900k fresh families, about 189k complexes in all. The loss on bit k is applied only to complexes in M_k.
+- **Training data:** count-matched sets Mₖ drawn from 900k fresh families, about 189k complexes in all. The loss on bit k is applied only to complexes in Mₖ.
 - **Models:** widths 8, 16, 32 and 64, with 1–4 layers, 40 epochs, 3 seeds.
 
-Mean of 3 seeds, E_k mean balanced accuracy:
+Mean of 3 seeds, Eₖ mean balanced accuracy:
 
 | width (≈params) | 1 layer | 2 layers | 3 layers | 4 layers |
 |---|---|---|---|---|
@@ -81,8 +81,8 @@ On the right, the dotted line at the top is a method that only counts, on ordina
 
 - The curve is **flat, only a few points above chance**.
 - 2–4 layers beat 1 layer by about 0.01 at every width.
-- H̃_0 is the easiest degree (0.55–0.59) and H̃_2 the hardest (0.50–0.52).
-- Training accuracy on M_k is also only about 0.54, so the models are **underfitting**, not overfitting. The 64-wide models were still improving at epoch 40.
+- H̃₀ is the easiest degree (0.55–0.59) and H̃₂ the hardest (0.50–0.52).
+- Training accuracy on Mₖ is also only about 0.54, so the models are **underfitting**, not overfitting. The 64-wide models were still improving at epoch 40.
 
 **Conclusion.** Once counts give nothing away, this architecture and training budget cannot learn the task. The difference between two matched complexes is a single swap, and whether that swap changes homology depends on the whole complex.
 
@@ -124,7 +124,7 @@ Best of 2 seeds, balanced accuracy (%) on count-matched held-out pairs:
 
 - **There is a clear frontier.** Both tasks are solved at n = 8 from width 32 up. Accuracy falls quickly with n and is at chance by n = 24, below the degree baseline.
 - **Underfitting again.** Training accuracy is within about 1–4 points of test accuracy everywhere.
-- **Explanation via depth.** Each attention layer can at best *double* how far information has travelled along the graph. An edge that holds the vertex set it can reach can merge sets with overlapping edges. So reach is about 2^L hops after L layers, and about log₂ n layers are needed. The Sanford–Hsu–Telgarsky (2024) result is that log depth is necessary and sufficient for connectivity. Two layers reach about 4 hops, enough for n = 8 but not for n ≥ 16 (random trees at n = 24 have diameter around 8–10). Width also matters, because a token has to hold a vertex set.
+- **Explanation via depth.** Each attention layer can at best *double* how far information has travelled along the graph. An edge that holds the vertex set it can reach can merge sets with overlapping edges. So reach is about 2ᴸ hops after L layers, and about log₂ n layers are needed. The Sanford–Hsu–Telgarsky (2024) result is that log depth is necessary and sufficient for connectivity. Two layers reach about 4 hops, enough for n = 8 but not for n ≥ 16 (random trees at n = 24 have diameter around 8–10). Width also matters, because a token has to hold a vertex set.
 
 ![Each layer can at best double how far a vertex sees](figures/layers_double_reach.svg)
 

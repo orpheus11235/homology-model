@@ -19,7 +19,7 @@ step before the sum is equivariant under permuting the tokens, and the sum makes
 p(v,u), and *v* receives the weighted average of what they send. The percentages are computed from the vectors themselves, so the
 network learns *whom to listen to*. As a formula, head *h* adds to the vector of *v*:
 
-> W·Σ_u p(v,u)·V x_u, where p(v,u) is proportional to exp⟨Q x_v, K x_u⟩ and W, V, Q, K are matrices of parameters.
+> W·Σᵤ p(v,u)·V xᵤ, where p(v,u) is proportional to exp⟨Q xᵥ, K xᵤ⟩ and W, V, Q, K are matrices of parameters.
 
 Each layer has several heads side by side with separate matrices. That is why one can ask whether different heads do different jobs.
 

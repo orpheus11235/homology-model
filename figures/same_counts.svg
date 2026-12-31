@@ -7,7 +7,7 @@
 <circle cx="184.0" cy="51.1" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
 <text x="150.0" y="28.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">hexagon</text>
 <text x="150.0" y="208.0" font-size="14" fill="#5c5c5c" text-anchor="middle">6 vertices, 6 edges</text>
-<text x="150.0" y="234.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_0: 1, H_1: 1</text>
+<text x="150.0" y="234.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₀: 1, H₁: 1</text>
 <path d="M355.0,67.0 L396.6,139.0 L313.4,139.0 Z" stroke="#257de0" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="355.0" cy="67.0" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
 <circle cx="396.6" cy="139.0" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
@@ -18,7 +18,7 @@
 <circle cx="428.4" cy="139.0" r="7" fill="#191919" stroke="#ffffff" stroke-width="2"/>
 <text x="412.0" y="28.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">two triangles</text>
 <text x="412.0" y="208.0" font-size="14" fill="#5c5c5c" text-anchor="middle">6 vertices, 6 edges</text>
-<text x="412.0" y="234.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_0: 2, H_1: 2</text>
+<text x="412.0" y="234.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₀: 2, H₁: 2</text>
 <text x="585.0" y="82.0" font-size="14" fill="#5c5c5c" text-anchor="start">The counts are the same, so a network</text>
 <text x="585.0" y="100.9" font-size="14" fill="#5c5c5c" text-anchor="start">that only counts must give both the</text>
 <text x="585.0" y="119.8" font-size="14" fill="#5c5c5c" text-anchor="start">same answer, and gets one wrong.</text>

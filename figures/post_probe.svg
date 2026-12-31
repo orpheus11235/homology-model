@@ -13,7 +13,7 @@
 <text x="580.0" y="142.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">TRAINED</text>
 <line x1="664.0" y1="125.0" x2="706.0" y2="125.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <rect x="710.0" y="90.0" width="130.0" height="70.0" rx="8" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="775.0" y="121.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_0, H_1</text>
+<text x="775.0" y="121.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₀, H₁</text>
 <text x="775.0" y="139.7" font-size="13" fill="#5c5c5c" text-anchor="middle">of the graph</text>
 <line x1="580.0" y1="250.0" x2="580.0" y2="172.0" stroke="#f47230" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 4" marker-end="url(#a)"/>
 <text x="590.0" y="232.0" font-size="14" fill="#191919" text-anchor="start">training signal stops here: D never changes</text></svg>

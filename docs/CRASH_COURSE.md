@@ -20,7 +20,7 @@ Every lesson ends with a question or two. Try them before opening the answer; th
 | [11. The whole story in the new words](#11-the-whole-story-in-the-new-words) | everything |
 
 **The running example.** Take a hexagon, and two separate triangles. Both have 6 vertices and 6 edges, and every vertex has degree 2. But the hexagon has
-(rank H_0, rank H_1) = (1, 1) and the triangles have (2, 2). How could a pile of multiplications and additions tell them apart?
+(rank H₀, rank H₁) = (1, 1) and the triangles have (2, 2). How could a pile of multiplications and additions tell them apart?
 
 ![A hexagon and two triangles have equal counts and different homology](../figures/same_counts.svg)
 
@@ -72,7 +72,7 @@ $$ \text{loss} = -\log(\text{probability given to the true answer}). $$
 | 1/11, a blind guess among 11 answers | 2.4 |
 | 0.01 | 4.6 |
 
-Being confidently wrong is punished hardest. Several questions at once (H_0, H_1, H_2) means adding their losses. (In the networks built from modules, H_1 comes out of a formula as a real number, such as 1.97. There the loss is simply how far it is from the truth.)
+Being confidently wrong is punished hardest. Several questions at once (H₀, H₁, H₂) means adding their losses. (In the networks built from modules, H₁ comes out of a formula as a real number, such as 1.97. There the loss is simply how far it is from the truth.)
 
 **Accuracy** is different: the share of examples where the largest probability is on the truth. Accuracy jumps, the loss moves smoothly. We train on the loss and report the accuracy.
 
@@ -99,7 +99,7 @@ The words you will meet:
 - **Seed.** The number that fixes all random choices: starting parameters and order of examples. Two seeds are two independent attempts, which may end in different valleys. "4 of 5 seeds" means 4 of 5 attempts.
 - **Backpropagation.** The chain rule, organized so that one backward pass gives all $N$ derivatives. It needs every step from input to loss to have a useful derivative. Remember this for lesson 8.
 
-**Where you start matters.** Our clearest example: G has 37 possible answers for the rank of H_1. With random parameters it gives each about 1/37, so "there is no loop" gets almost nothing, and *every* vertex of a surface looks like a maximum.
+**Where you start matters.** Our clearest example: G has 37 possible answers for the rank of H₁. With random parameters it gives each about 1/37, so "there is no loop" gets almost nothing, and *every* vertex of a surface looks like a maximum.
 Training from there usually got stuck. Setting two numbers so that G starts out saying "one component, no loops" made a large difference. That is what the results call the **new start**.
 
 <details><summary><b>Check:</b> one run fails and another, identical except for the seed, succeeds. What have you learned about the architecture?</summary>
@@ -280,7 +280,7 @@ Attention, and the sum at the very end. The other two act on each token alone.
 
 ## 7. The module G, number by number
 
-G is a complete transformer, small enough to write down. **Input:** a graph with at most 10 vertices. **Output:** scores for the rank of H_0 (0 to 10) and of H_1 (0 to 36).
+G is a complete transformer, small enough to write down. **Input:** a graph with at most 10 vertices. **Output:** scores for the rank of H₀ (0 to 10) and of H₁ (0 to 36).
 
 ![What G does, and the steps inside it for one graph](../figures/inside_g.svg)
 
@@ -337,7 +337,7 @@ It cannot be entered at all. This is a real limit of the design: some large surf
 
 Now put copies of G together. The surface is cut into small graphs, G answers questions about them, the answers form two new graphs, and G is asked about those.
 
-![Surface to G to critical points to two graphs to G to H_0 and H_2, then H_1 from the Euler characteristic](../figures/assembled_network.svg)
+![Surface to G to critical points to two graphs to G to H₀ and H₂, then H₁ from the Euler characteristic](../figures/assembled_network.svg)
 
 **How does a surface get into G?** It never does as a whole: G takes only small graphs. It is asked one question *per vertex*. For a vertex $v$, take the neighbours that lie below $v$, and join two of them if they form a triangle with $v$. This small graph is the **lower link**, what $v$ sees when it looks down.
 So the first "G" in the picture is G run once for every vertex. Its two numbers say what kind of point $v$ is.
@@ -348,11 +348,11 @@ So the first "G" in the picture is G run once for every vertex. Its two numbers 
 
 Follow one saddle: from 17, the two pieces of the lower link start two walks down, 17 → 7 → 5 → 3 → 1 (leaving at the top and coming back at the bottom) and 17 → 6 → 0. So 17 joins the minima 0 and 1.
 
-G does the same thing all 38 times: it takes a graph and returns the number of pieces and of loops. It does not know what a saddle is. *We* read "2 pieces" as "saddle" in step 1 and "1 piece" as "H_0 = 1" in step 2.
-Beware of the double meaning of H_0: G computes the H_0 of a *small graph*, and from several of those we get the H_0 of the *surface*.
+G does the same thing all 38 times: it takes a graph and returns the number of pieces and of loops. It does not know what a saddle is. *We* read "2 pieces" as "saddle" in step 1 and "1 piece" as "H₀ = 1" in step 2.
+Beware of the double meaning of H₀: G computes the H₀ of a *small graph*, and from several of those we get the H₀ of the *surface*.
 
 - **Why χ adds up like that:** adding vertex $v$ glues a cone onto its lower link, which changes the Euler characteristic by 1 − pieces + loops.
-- **Why H_2 is a question about pieces:** every closed component of the surface contributes exactly 1 to H_2 (mod 2), and components can be counted from the maxima as well as from the minima. With a boundary, we close it with a cone first and subtract 1 at the end.
+- **Why H₂ is a question about pieces:** every closed component of the surface contributes exactly 1 to H₂ (mod 2), and components can be counted from the maxima as well as from the minima. With a boundary, we close it with a cone first and subtract 1 at the end.
 - Cutting out the links, walking, and the arithmetic are fixed code. Only G is learned.
 
 The whole is again a map $f_\theta$, so everything from lessons 1 to 4 applies. Three new questions come up.
@@ -368,7 +368,7 @@ The whole is again a map $f_\theta$, so everything from lessons 1 to 4 applies. 
 | how much $v$ is a maximum | G's probability of at least one loop |
 | the graph of minima | each vertex is present as much as it is a minimum; an edge is as strong as the probability that at least one saddle joins its two ends |
 | χ | adds up G's *average* ranks: 90% "1 piece" and 10% "2 pieces" counts as 1.1 pieces |
-| the final answers | H_0 and H_2: the most likely number. H_1: rounded to the nearest whole number |
+| the final answers | H₀ and H₂: the most likely number. H₁: rounded to the nearest whole number |
 
 So in the second step G receives graphs with fractional vertices and edges. The three numbers for one vertex need not add up to 1: a badly trained G can call it both a saddle and a maximum. The walks up and down are true yes/no steps, but they depend only on the heights, not on G.
 
@@ -399,7 +399,7 @@ One operation at every vertex of the tree has to suit all of its uses at once. W
 
 <details><summary><b>Check:</b> a network is 100% right with probabilities and 5% right with yes/no answers. What does that tell you?</summary>
 
-It solves the task, but not with the roles we designed. The numbers passed between its parts carry a private code that rounding destroys. (It can also be harmless: one of our runs had every role right and only wrote "maximum" in an odd way, which upset the exact count for H_1.)
+It solves the task, but not with the roles we designed. The numbers passed between its parts carry a private code that rounding destroys. (It can also be harmless: one of our runs had every role right and only wrote "maximum" in an odd way, which upset the exact count for H₁.)
 </details>
 
 ---
@@ -423,7 +423,7 @@ $$ (\text{score} - \text{average score}) \cdot \nabla \log \pi(c), $$
 
 which on average is the gradient of the expected score. (We usually also add a small reward for staying undecided, so that it does not settle too early.)
 
-It is much noisier than ordinary gradient descent. A good choice inside a bad wiring gets punished along with it, and early luck can lock in a mistake. That is why learning H_0 and H_2 first, and H_1 afterwards, worked better than learning all three at once (85% against 54%).
+It is much noisier than ordinary gradient descent. A good choice inside a bad wiring gets punished along with it, and early luck can lock in a mistake. That is why learning H₀ and H₂ first, and H₁ afterwards, worked better than learning all three at once (85% against 54%).
 
 <details><summary><b>Check:</b> why subtract the average score?</summary>
 
@@ -451,7 +451,7 @@ It is like jamming a thermometer at the yearly average, and seeing whether any d
 
 Two real heads from our first transformer (surfaces with boundary):
 
-| | H_0 | H_1 | H_2 |
+| | H₀ | H₁ | H₂ |
 |---|---|---|---|
 | nothing removed | 99.5% | 98.8% | 99.9% |
 | a third-layer head replaced by its average | 99.7% | 98.8% | 99.8% |
@@ -464,16 +464,16 @@ Two real heads from our first transformer (surfaces with boundary):
 
 **Every claim needs a control.** Break any part and something gets worse. So we also break random parts of the same size, probe an *untrained* network, and push in random directions. Only the difference counts.
 
-**And it needs repeats.** In two networks we found one attention head that mattered almost only for H_1. We predicted, in writing, that two new networks would have one too. One did, and one did not. Without the second pair we would have reported something false.
+**And it needs repeats.** In two networks we found one attention head that mattered almost only for H₁. We predicted, in writing, that two new networks would have one too. One did, and one did not. Without the second pair we would have reported something false.
 
 What did turn up in all four networks: every vertex carries roughly 1/(size of its piece). Added up over the vertices, that is the number of pieces.
 
 **What "carries" means.** There is one direction $w$ and one constant $b$, the same for all vertices and all surfaces, with $\langle w, x_v \rangle + b \approx 1/(\text{size of the piece of } v)$. No single entry of the vector is this number; it is spread over many entries. We found $w$ by fitting it (a probe): by the third layer it explains 84-87% of the variation, against about 0% in an untrained network.
 Because the formula is linear, it survives the final sum of the vectors, and that is where the count of pieces appears.
 
-**Is it used?** Partly. Pushing the vectors along this direction by "two more pieces" raises H_0 by exactly one in 58-75% of cases, against 0-2% for control directions. But a push of "one more piece" does so in only 11-46%. So it is part of how these networks count, not all of it.
+**Is it used?** Partly. Pushing the vectors along this direction by "two more pieces" raises H₀ by exactly one in 58-75% of cases, against 0-2% for control directions. But a push of "one more piece" does so in only 11-46%. So it is part of how these networks count, not all of it.
 
-**H_1 and H_2 too.** Each vertex also carries a share of the other two: (Betti number of its piece)/(size of its piece). By the third layer a linear formula explains 85-90% of the variation for H_2 and 73-80% for H_1, and nothing in an untrained network. Pushing the H_2 share raises H_2, and only H_2, in 33-58% of cases, against at most 1% for random directions, so it is used. Pushing the H_1 share raises H_1 in 27-44%, but so does pushing "number of neighbours", which points in nearly the same direction. So for H_1 we cannot tell which of the two the network reads.
+**H₁ and H₂ too.** Each vertex also carries a share of the other two: (Betti number of its piece)/(size of its piece). By the third layer a linear formula explains 85-90% of the variation for H₂ and 73-80% for H₁, and nothing in an untrained network. Pushing the H₂ share raises H₂, and only H₂, in 33-58% of cases, against at most 1% for random directions, so it is used. Pushing the H₁ share raises H₁ in 27-44%, but so does pushing "number of neighbours", which points in nearly the same direction. So for H₁ we cannot tell which of the two the network reads.
 
 ![Each vertex carries one over the size of its piece; the sum is the number of pieces](../figures/one_over_size.svg)
 
@@ -491,14 +491,14 @@ You can now read this without a translator.
 1. **Modules work.** Pre-train G on small random graphs, freeze it, use it three times with fixed wiring: 99.97% on the count-matched test, never having seen a surface.
 2. **The wiring can partly be learned**, by trial and error from a menu, with G frozen: 85% on average when learned in stages.
 3. **A plain transformer can do it too**, from scratch, with nothing built in: 98% once boundary edges are marked in the input. But it drops to 60-65% on larger surfaces.
-4. **Inside it are no modules like ours.** Ablations find heads that all three answers need, in most copies one head mainly for H_1, and in all copies the 1/(size of piece) signal.
+4. **Inside it are no modules like ours.** Ablations find heads that all three answers need, in most copies one head mainly for H₁, and in all copies the 1/(size of piece) signal.
 5. **Fixed wiring, blank parts, without the one fact of point 6: failure.** 1 run in 40 solves the task. (Half of the 40 already had the sensible start. In the fair comparison with point 6, it is 1 run in 5.)
 6. **Fixed wiring, blank parts, a sensible start and one fact about the empty graph: success.** 10 of 10 runs with separate modules. In half of them the parts take up the roles we designed.
 7. **One shared module works too**, if its different uses need the same range of answers.
 8. **Blank parts that may choose which module goes where: success.** Even without any pressure, 17 of 20 runs gave the two counting jobs the same module and finding critical points its own. A price on extra modules pushes this further: one module was used everywhere in 3 of 20 runs without a price, 13 of 20 with a small one and 20 of 20 with a larger one. It also makes training less reliable: 20, 17 and 12 of 20 solve the task.
-9. **Blank parts and blank wiring together: failure, in an interesting way.** 0 of 5. All five find the same correct shortcut for H_2, but it spoils the detector for H_1.
+9. **Blank parts and blank wiring together: failure, in an interesting way.** 0 of 5. All five find the same correct shortcut for H₂, but it spoils the detector for H₁.
 
-![Two correct ways to H_2, and what each leaves for H_1](../figures/shortcut.svg)
+![Two correct ways to H₂, and what each leaves for H₁](../figures/shortcut.svg)
 
 ![Accuracy of every run, by what it was given](../figures/one_fact_runs.svg)
 

@@ -8,12 +8,12 @@
 <text x="380.0" y="147.2" font-size="13" fill="#5c5c5c" text-anchor="middle">numbers (parameters)</text>
 <rect x="590.0" y="70.0" width="250.0" height="90.0" rx="8" fill="#dcebfb" stroke="#257de0" stroke-width="1.5"/>
 <text x="715.0" y="111.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">guess</text>
-<text x="715.0" y="129.7" font-size="13" fill="#5c5c5c" text-anchor="middle">H_0: 2, H_1: 3, H_2: 1</text>
+<text x="715.0" y="129.7" font-size="13" fill="#5c5c5c" text-anchor="middle">H₀: 2, H₁: 3, H₂: 1</text>
 <line x1="174.0" y1="115.0" x2="264.0" y2="115.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <line x1="494.0" y1="115.0" x2="584.0" y2="115.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <rect x="590.0" y="215.0" width="250.0" height="60.0" rx="8" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
 <text x="715.0" y="241.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">true answer</text>
-<text x="715.0" y="259.7" font-size="13" fill="#5c5c5c" text-anchor="middle">H_0: 2, H_1: 2, H_2: 1</text>
+<text x="715.0" y="259.7" font-size="13" fill="#5c5c5c" text-anchor="middle">H₀: 2, H₁: 2, H₂: 1</text>
 <line x1="715.0" y1="164.0" x2="715.0" y2="211.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round"/>
 <text x="727.0" y="193.0" font-size="14" fill="#5c5c5c" text-anchor="start">compare</text>
 <path d="M590,245 L380,245 L380,187" stroke="#5c5c5c" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>

@@ -194,7 +194,7 @@ To install and run the tests, see [Running the code](EXPERIMENTS.md#running-the-
 [^diderot]: (translated from Diderot, as quoted by David Corfield in *Towards a Philosophy of Real Mathematics*).
 [^betti]: It's not important that you know what this means to read the rest of this post.
 [^1]: At this point I've gotten so accustomed to "AI is good at math" that I had forgotten how strong of a possibility this was, which made me feel a little silly.
-[^2]: Here "carries" means that there exists an affine transformation $W:\mathbb{R}^N\to\mathbb{R}$ such that for each v, $Wt^v \approx 1/|K_v|$. In other words, up to a change of basis, one of the components of $t^v$ is $1/|K_v|$.
+[^2]: Here "carries" means that there exists an affine transformation W: ℝ<sup>N</sup> → ℝ such that for each v, Wt<sup>v</sup> ≈ 1/|K<sub>v</sub>|. In other words, up to a change of basis, one of the components of t<sup>v</sup> is 1/|K<sub>v</sub>|.
 [^3]: This is anachronistic, by the way: the small-network test at the end of Experiment 2 was run after Experiment 3.
 [^4]: Of course, "as best as I can understand" may be totally wrong.
 [^5]: To be clear, most of the hypotheses and setup choices were by Claude (Opus 5.6). Mostly I said "let's try this, what do you think will happen?"

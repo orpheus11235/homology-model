@@ -7,25 +7,25 @@ New to machine learning? Start with the [crash course](../docs/CRASH_COURSE.md),
 
 ## 4. A homology network built from copies of a graph module (`morse_experiment.py`)
 
-**Idea.** Sweep a surface by height. Run a graph module G on each vertex's lower link to find minima, saddles and maxima; follow steepest paths (fixed, not learned); run G on the minima-saddle graph for b_0 and the maxima-saddle graph for b_2; get b_1 from the Euler characteristic. Predictions and related work: [HYPOTHESES.md](HYPOTHESES.md).
+**Idea.** Sweep a surface by height. Run a graph module G on each vertex's lower link to find minima, saddles and maxima; follow steepest paths (fixed, not learned); run G on the minima-saddle graph for b₀ and the maxima-saddle graph for b₂; get b₁ from the Euler characteristic. Predictions and related work: [HYPOTHESES.md](HYPOTHESES.md).
 
 ![The four kinds of vertex](figures/critical_points.svg)
 
 ![The assembled network](figures/assembled_network.svg)
 
-*How H_0 comes out of a graph.* Every piece of the surface has a lowest point, so H_0 is at most the number of minima. Two minima belong to the
-same piece when a saddle joins them. H_2 is the same picture upside down, with maxima, except that a piece with boundary has no H_2; the
+*How H₀ comes out of a graph.* Every piece of the surface has a lowest point, so H₀ is at most the number of minima. Two minima belong to the
+same piece when a saddle joins them. H₂ is the same picture upside down, with maxima, except that a piece with boundary has no H₂; the
 network handles this by coning all boundary off at the top and subtracting one.
 
 ![Minima as vertices and saddles as edges give a graph with the same number of components](figures/minima_graph.svg)
 
-**Why not level sets?** The original plan used the rank of H_1 of each level set (its number of circles). With exact algebra, 260 of 614 circle-count patterns matched more than one set of Betti numbers; adding the number of critical points of each index left 132 of 2,265 ambiguous. A torus and two spheres can both give 1, 2, 1. The critical-point version was right on all 4,000 random surfaces (`experiments/level_set_check.py`).
+**Why not level sets?** The original plan used the rank of H₁ of each level set (its number of circles). With exact algebra, 260 of 614 circle-count patterns matched more than one set of Betti numbers; adding the number of critical points of each index left 132 of 2,265 ambiguous. A torus and two spheres can both give 1, 2, 1. The critical-point version was right on all 4,000 random surfaces (`experiments/level_set_check.py`).
 
 ![A torus and two spheres both give 1, 2, 1 circles](figures/level_sets.svg)
 
 **G** (2 layers, width 32, 23k parameters) was trained on random graphs with at most 10 nodes, never on surfaces. Both ranks right: 99.6% on held-out graphs, 99.5% on count-matched pairs.
 
-**Surfaces.** 1-3 pieces (sphere, torus, RP^2), each punctured with probability 0.4, 14-24 vertices. 30,000 for training, 3,000 count-matched for testing. A counts lookup scores 46.1%. (A first version of the data had narrower piece sizes, and the lookup scored 98.2%; it was discarded.)
+**Surfaces.** 1-3 pieces (sphere, torus, RP²), each punctured with probability 0.4, 14-24 vertices. 30,000 for training, 3,000 count-matched for testing. A counts lookup scores 46.1%. (A first version of the data had narrower piece sizes, and the lookup scored 98.2%; it was discarded.)
 
 **Results** (all three Betti numbers right, count-matched test set):
 
@@ -44,13 +44,13 @@ numbers. Longer runs of both are further down and in this chart:
 
 - **Interface bug worth remembering.** The first assembly scored 37% although every copy was accurate alone. The maxima were packed into G's last input slots, and G had only seen graphs filling the first ones.
 - **Scratch and regrow did not find the designed roles.** Their detectors call every vertex a maximum, and the "saddle" signal is also about 0.9-1.0 everywhere. Put into an otherwise exact network, these detectors score 0%.
-- **A trace of the right signal.** In scratch seed 0 and regrow, the "minimum" signal averages 0.08-0.10 on true minima against 0.01-0.02 elsewhere. The parts after it can read this: b_0 is over 99% right in both. b_2 is only about 60% right. (Section 11 shows where the 0.1 comes from: it is about 1/11, G's untrained answer for an empty graph. Training lowered the signal elsewhere rather than raising it at minima.)
+- **A trace of the right signal.** In scratch seed 0 and regrow, the "minimum" signal averages 0.08-0.10 on true minima against 0.01-0.02 elsewhere. The parts after it can read this: b₀ is over 99% right in both. b₂ is only about 60% right. (Section 11 shows where the 0.1 comes from: it is about 1/11, G's untrained answer for an empty graph. Training lowered the signal elsewhere rather than raising it at minima.)
 - **These runs had a handicap we found later.** G could hardly change its answer for an empty graph, which is what a minimum looks like. See section 11.
 - **Fine-tuning kept the roles but not the general skill.** Detector recall stays 100% and part-swapping at least 99.9%, but the copies fall from 99.6% to 43-64% on random graphs. They specialized to the graphs surfaces produce.
 
 **Four times longer (8000 steps, `_long`).** The learning rate had decayed to zero by step 2000, so a flat loss there proved nothing. With 8000 steps:
 
-| network | all three right | b_0 | b_1 | b_2 |
+| network | all three right | b₀ | b₁ | b₂ |
 |---|---|---|---|---|
 | regrow | 62.7% | 99.9% | 81.2% | 70.5% |
 | scratch seed 0 | 52.5% | 100% | 78.7% | 57.7% |
@@ -58,14 +58,14 @@ numbers. Longer runs of both are further down and in this chart:
 
 - More training helps, and all three now beat the counts lookup, but none is close to the assembled network. The learning rate again decays to zero at the end, so still longer runs might gain more.
 - The detectors look the same as before: almost every vertex is called a maximum, and every detector scores 0% in an otherwise exact network.
-- The minimum signal is sharper: 0.10-0.17 on true minima, at most 0.03 elsewhere. b_0 is solved this way in all three runs, with a private code rather than the designed one.
+- The minimum signal is sharper: 0.10-0.17 on true minima, at most 0.03 elsewhere. b₀ is solved this way in all three runs, with a private code rather than the designed one.
 - Regrow now leads scratch by about 10 points, and its minima module still works in an exact network 84% of the time (scratch: 25-27%).
 
 **Predictions scored** (2000-step runs; with 8000 steps prediction 1 holds, narrowly, and the others are unchanged): 1 wrong, 2 wrong, 3 and 4 not testable (scratch was not accurate), 5 held (but regrow only ties the better scratch seed), 6 held (though everything was also called a maximum), 7 held, 8 held.
 
 **Limits.**
 - Few seeds: two for scratch, one each for regrow and fine-tune.
-- In this data b_2 = b_0 - (number of punctures) exactly, since no piece is punctured twice.
+- In this data b₂ = b₀ - (number of punctures) exactly, since no piece is punctured twice.
 - Not tested on larger or subdivided surfaces.
 
 **Environment.** `.venv` broke when the system moved to Python 3.15; this section used `.venv315`.
@@ -74,9 +74,9 @@ Reproduce: `morse_experiment.py g --d 32 --layers 2`, then `data`, then `run --m
 
 ## 5. Surfaces as plain graphs, distance as the Morse function (`flag_experiment.py`)
 
-**Input.** An adjacency matrix; every K3 is filled in. The graphs are "locally cyclic" (each vertex's neighbours form one ring), so the result is always a closed surface. 1-3 pieces, each a sphere, torus or RP^2. Shrinking subdivisions gave starting graphs with 6 (sphere), 11-12 (RP^2) and 15-17 (torus) vertices; larger ones are grown by edge subdivisions and checked flips.
+**Input.** An adjacency matrix; every K3 is filled in. The graphs are "locally cyclic" (each vertex's neighbours form one ring), so the result is always a closed surface. 1-3 pieces, each a sphere, torus or RP². Shrinking subdivisions gave starting graphs with 6 (sphere), 11-12 (RP²) and 15-17 (torus) vertices; larger ones are grown by edge subdivisions and checked flips.
 
-**Morse function.** Steps from vertex 0, ties broken by label. Vertices that vertex 0 cannot reach come last in label order: giving each piece its own root would hand over H_0.
+**Morse function.** Steps from vertex 0, ties broken by label. Vertices that vertex 0 cannot reach come last in label order: giving each piece its own root would hand over H₀.
 
 **Results.** Same three copies of G, no training on surfaces, 2,000 count-matched graphs per row:
 
@@ -88,13 +88,13 @@ Reproduce: `morse_experiment.py g --d 32 --layers 2`, then `data`, then `run --m
 - **It works beyond the sizes of section 4** (14-24 vertices), because the graphs G sees stay small.
 - **G's 10-node limit is starting to matter.** Graphs that exceed it were left out: 1.3% at 14-40 vertices, 10.9% at 41-60.
 - **Distance is a better Morse function than random labels.** At 41-60 vertices it creates about 4 minima, 9 saddles and 7 maxima on average, against 8, 14 and 8.
-- **Shortcut in this data:** the surfaces are closed, so b_2 = b_0 always, and b_1 follows from b_0 and the counts. The assembled network cannot exploit this, but a network trained on this data could. Surfaces with boundary are needed before training on it.
+- **Shortcut in this data:** the surfaces are closed, so b₂ = b₀ always, and b₁ follows from b₀ and the counts. The assembled network cannot exploit this, but a network trained on this data could. Surfaces with boundary are needed before training on it.
 
 Reproduce: `flag_experiment.py data`, then `flag_experiment.py eval`.
 
 ## 6. Can the wiring be learned? (`morse_model/wiring.py`, `wiring_experiment.py`)
 
-**Setup.** G (width 64, 3 layers) is pretrained on random graphs and frozen. The network chooses every connection from a menu: which graph around a vertex each of three channels shows to G (lower, upper or all neighbours), which yes/no question it asks of the answer, which channels supply the nodes and connectors of the H_0 and H_2 graphs, which way to walk, whether to subtract one for a boundary, and the formula for b_1.
+**Setup.** G (width 64, 3 layers) is pretrained on random graphs and frozen. The network chooses every connection from a menu: which graph around a vertex each of three channels shows to G (lower, upper or all neighbours), which yes/no question it asks of the answer, which channels supply the nodes and connectors of the H₀ and H₂ graphs, which way to walk, whether to subtract one for a boundary, and the formula for b₁.
 
 *In plain words.* G is finished and locked. What is left open is how the copies are plugged together, and the computer picks each connection from a short list.
 It cannot use small nudges, because "lower or upper neighbours" has no in-between. So it guesses whole wirings, sees how well each one does, and makes
@@ -102,25 +102,25 @@ the choices of the good ones more likely. This is called REINFORCE.
 
 ![Choose from the menu, build, test, score, and make good choices more likely](figures/learned_wiring.svg)
 
-**Data.** Plain graphs as in section 5, but half of the pieces are punctured once or twice. This removes the b_2 = b_0 shortcut (they agree in 31% of the test set). 6,000 training graphs, 1,500 count-matched test graphs each at 14-40 and 41-60 vertices.
+**Data.** Plain graphs as in section 5, but half of the pieces are punctured once or twice. This removes the b₂ = b₀ shortcut (they agree in 31% of the test set). 6,000 training graphs, 1,500 count-matched test graphs each at 14-40 and 41-60 vertices.
 
-**Every wiring was checked** (at least 99% right counts as correct): 4 of 900 work for H_0, 12 of 900 for H_2, 1 of 729 for H_1. The textbook H_0 wiring, saddles found from lower links, is not among them: here the vertex capping the boundary counts as a saddle and glues separate pieces together.
+**Every wiring was checked** (at least 99% right counts as correct): 4 of 900 work for H₀, 12 of 900 for H₂, 1 of 729 for H₁. The textbook H₀ wiring, saddles found from lower links, is not among them: here the vertex capping the boundary counts as a saddle and glues separate pieces together.
 
-**Learning by trial and error** (REINFORCE; 48 sampled wirings per step, each judged on 8 graphs; 300 steps per stage; 10 seeds; settings tuned on seeds 100 and 101 only). "Staged" learns H_0 and H_2, fixes them, then learns H_1. All three Betti numbers right:
+**Learning by trial and error** (REINFORCE; 48 sampled wirings per step, each judged on 8 graphs; 300 steps per stage; 10 seeds; settings tuned on seeds 100 and 101 only). "Staged" learns H₀ and H₂, fixes them, then learns H₁. All three Betti numbers right:
 
-| | 14-40 vertices, mean (range) | 41-60 vertices, mean | seeds at 98% or more (14-40) | right H_1 formula |
+| | 14-40 vertices, mean (range) | 41-60 vertices, mean | seeds at 98% or more (14-40) | right H₁ formula |
 |---|---|---|---|---|
 | counts lookup | 43.5% | 34.0% | | |
 | learned together | 53.9% (35-82%) | 35.7% | 0 of 10 | 4 of 10 |
 | **learned in stages** | **85.1% (80-99%)** | **78.6%** | **2 of 10** | **10 of 10** |
 | best wiring on the menu | 100% | 99.7% | | |
 
-- **Order matters.** H_1 depends on H_0 and H_2, and learning it before they are right locks in a wrong formula.
-- **The other failures are near misses.** Eight of ten staged seeds stop at 80-82%, always with either H_0 or H_2 wrong and the other nearly right. In all eight, H_0 and H_2 use the same graph, differing only by "minus one". No single graph can serve both unless at most one piece has a boundary. The two successful seeds are the two that use different graphs.
+- **Order matters.** H₁ depends on H₀ and H₂, and learning it before they are right locks in a wrong formula.
+- **The other failures are near misses.** Eight of ten staged seeds stop at 80-82%, always with either H₀ or H₂ wrong and the other nearly right. In all eight, H₀ and H₂ use the same graph, differing only by "minus one". No single graph can serve both unless at most one piece has a boundary. The two successful seeds are the two that use different graphs.
 - **Backpropagating through the wiring did worse** in a pilot of one seed each: a straight-through Gumbel version and a soft blend both got 0% (`sweeps/wiring_pilot.jsonl`). They were not tuned.
 
 **Limits.**
-- **Learning does not beat plain search here.** Random guessing needs about 225, 75 and 729 tries to hit a correct wiring for H_0, H_2 and H_1; learning samples over 14,000 per stage. A menu too large to enumerate is needed to show an advantage.
+- **Learning does not beat plain search here.** Random guessing needs about 225, 75 and 729 tries to hit a correct wiring for H₀, H₂ and H₁; learning samples over 14,000 per stage. A menu too large to enumerate is needed to show an advantage.
 - **The menu is a strong hint,** and G was pretrained on its own task. The from-scratch runs in section 4 had neither, and used different data, so the two are not a controlled comparison. A plain transformer on this data is the missing baseline.
 - The two stages together get twice the steps of the "together" runs, which may explain part of the gap.
 
@@ -135,15 +135,15 @@ beats guessing.
 
 **Comparison.** Trial and error in stages against random search with the same number of sampled wirings, keeping the best one found. 10 fresh seeds each; exploration tuned on seeds 100 and 101. Matched test, 14-40 vertices:
 
-| | H_0 | H_1 | H_2 | all three, mean (range) | H_0 and H_2 both at least 94% | 41-60 vertices, all three |
+| | H₀ | H₁ | H₂ | all three, mean (range) | H₀ and H₂ both at least 94% | 41-60 vertices, all three |
 |---|---|---|---|---|---|---|
 | counts lookup | | | | 43.5% | | 34.0% |
 | random search | 63.0% | 48.4% | 77.5% | 41.0% (13-82%) | 0 of 10 | 25.3% |
 | **learning** | **97.1%** | **67.7%** | **98.5%** | **67.2% (36-88%)** | **10 of 10** | **51.8%** |
 
 - **Learning beats random search** once the menu is too large to enumerate. Section 6 could not show this.
-- **H_1 is all or nothing.** Six seeds find the exact formula and reach 86-88%; the other four stay near 37%. The formula must use a neighbourhood already chosen by a channel. In three of the four failures no channel follows a single height, so the exact formula was out of reach before the H_1 stage began.
-- **No seed reaches 95%.** The learned H_0 wirings settle on near misses at 95-98%, and these errors carry into H_1.
+- **H₁ is all or nothing.** Six seeds find the exact formula and reach 86-88%; the other four stay near 37%. The formula must use a neighbourhood already chosen by a channel. In three of the four failures no channel follows a single height, so the exact formula was out of reach before the H₁ stage began.
+- **No seed reaches 95%.** The learned H₀ wirings settle on near misses at 95-98%, and these errors carry into H₁.
 - Predictions 12, 13 and 14 in HYPOTHESES.md all held.
 
 ## 8. Plain transformers (`plain_transformer.py`; longer runs in `plain_long.py`)
@@ -165,7 +165,7 @@ numbers are right.
 - **On 41-60 vertices** all score 9-11%, except the taught 900k model at 20%. The lookup gets 34%.
 - **They are undertrained:** training and validation accuracy are about equal and still rising at the end.
 - **Known flaw:** attention to empty slots was discouraged, not blocked, and the 900k model learned to depend on them. This may have hurt the 41-60 vertex scores, where there are fewer empty slots. The longer runs block them completely.
-- **Longer runs:** the 900k model continued on 300,000 new surfaces reached only 77.6% (validation) after 250,000 steps, gaining about 2 points per 100,000 steps at the end. Closed surfaces were solved (99%); with a boundary H_1 was about 67% right. It was not memorizing (78.7% on training surfaces, 76.8% on validation).
+- **Longer runs:** the 900k model continued on 300,000 new surfaces reached only 77.6% (validation) after 250,000 steps, gaining about 2 points per 100,000 steps at the end. Closed surfaces were solved (99%); with a boundary H₁ was about 67% right. It was not memorizing (78.7% on training surfaces, 76.8% on validation).
 - **Two changes that did not help:** wider heads (stopped after 6,000 steps), and one token per triangle (11% after 83,000 steps, close to guessing; cause unknown).
 
 ## 9. The plain transformer solves it once boundary edges are visible (`plain_long.py --input marked`)
@@ -191,73 +191,73 @@ Seeing the boundary was the bottleneck. None of these networks does well on larg
 
 ## 10. Is there modular structure inside? (`plain_inspect.py`, `plain_masks.py`, `plain_heads.py`, `plain_h1_heads.py`, `plain_replicate.py`, `plain_steer.py`, `plain_shares.py`, `plain_shares_use.py`)
 
-Accuracies are H_0 / H_1 / H_2 on 1,000 validation surfaces **with boundary**. A part that is "off" gives its average output. The fresh copies are the fair test (copies 1 and 2 were explored, 3 and 4 were kept to check a prediction): the continued model learned most of its structure on the other input.
+Accuracies are H₀ / H₁ / H₂ on 1,000 validation surfaces **with boundary**. A part that is "off" gives its average output. The fresh copies are the fair test (copies 1 and 2 were explored, 3 and 4 were kept to check a prediction): the continued model learned most of its structure on the other input.
 
 *In plain words.* We switch off one attention head at a time and see which of the three answers suffers.
 
 ![Switching off one head and seeing what breaks](figures/switching_off.svg)
 
-**A shared core in every copy, and one head for H_1 in three of four.**
+**A shared core in every copy, and one head for H₁ in three of four.**
 
 | switched off | copy 1 | copy 2 | copy 3 | copy 4 |
 |---|---|---|---|---|
 | nothing | 99.5 / 98.8 / 99.9 | 99.5 / 99.4 / 100.0 | 99.3 / 99.2 / 99.8 | 99.4 / 99.2 / 99.9 |
-| the second-layer head that costs H_1 most | 98.1 / **69.8** / 98.2 | 98.1 / **80.0** / 98.9 | 97.9 / **51.8** / 99.0 | 97.2 / 94.4 / 99.7 |
-| random slices of the second layer (10), lowest H_1 | 95.9 | 96.7 | 92.3 | 97.0 |
-| the first-layer head that costs H_0 most | 62.5 / 40.5 / 75.4 | 52.0 / 38.3 / 33.5 | 63.6 / 60.1 / 83.0 | 70.3 / 51.7 / 82.8 |
+| the second-layer head that costs H₁ most | 98.1 / **69.8** / 98.2 | 98.1 / **80.0** / 98.9 | 97.9 / **51.8** / 99.0 | 97.2 / 94.4 / 99.7 |
+| random slices of the second layer (10), lowest H₁ | 95.9 | 96.7 | 92.3 | 97.0 |
+| the first-layer head that costs H₀ most | 62.5 / 40.5 / 75.4 | 52.0 / 38.3 / 33.5 | 63.6 / 60.1 / 83.0 | 70.3 / 51.7 / 82.8 |
 
 The heads of the first two layers, in all four copies (in copies 1 and 2 no later head cost more than about 1 point; later heads were not tested in 3 and 4). A dark square means that answer got much worse without that head. Layers count from 1 here; in the text and code, "0.3" means first
 layer, fourth head.
 
 ![Points lost for each Betti number when each head is switched off](figures/head_maps.svg)
 
-- **The prediction failed.** After copies 1 and 2 we predicted, before training copies 3 and 4, that both would have such an H_1 head (75% confident). Copy 3 has the clearest one of all; copy 4 has none in that layer, and still solves the task equally well. So it is common, and not necessary.
-- In copies 1 and 2 the first two layers do most of the work: no single head after them matters, and the first three layers alone give H_0 94%, H_2 98%.
-- **Shared:** in every copy at least one first-layer head is needed for all three answers. In copies 1 and 2, masks learned separately for H_0, H_1 and H_2 all keep the same 5 (copy 1) or 4 (copy 2) heads of the first two layers. Switching most of these off lowers all three answers.
-- **Specialized:** in copies 1 to 3 one second-layer head matters for H_1 and hardly for the others, far beyond random slices. A first-layer head looked H_1-only too, but random slices of that layer often do the same, so it does not count.
-- **No head is only for H_0 or only for H_2**, in any copy.
+- **The prediction failed.** After copies 1 and 2 we predicted, before training copies 3 and 4, that both would have such an H₁ head (75% confident). Copy 3 has the clearest one of all; copy 4 has none in that layer, and still solves the task equally well. So it is common, and not necessary.
+- In copies 1 and 2 the first two layers do most of the work: no single head after them matters, and the first three layers alone give H₀ 94%, H₂ 98%.
+- **Shared:** in every copy at least one first-layer head is needed for all three answers. In copies 1 and 2, masks learned separately for H₀, H₁ and H₂ all keep the same 5 (copy 1) or 4 (copy 2) heads of the first two layers. Switching most of these off lowers all three answers.
+- **Specialized:** in copies 1 to 3 one second-layer head matters for H₁ and hardly for the others, far beyond random slices. A first-layer head looked H₁-only too, but random slices of that layer often do the same, so it does not count.
+- **No head is only for H₀ or only for H₂**, in any copy.
 
 The resulting picture, next to our design:
 
 ![Our design, no structure, and what we found](figures/three_structures.svg)
 
-**A way of counting pieces that we did not design.** By the third layer a linear readout of a vertex explains 84-87% of the variation in 1/(size of its piece) in all four copies; untrained, about 0%. Summed over vertices this is H_0. Pushing the final states along that direction by "two pieces" raises H_0 by exactly one in 75 / 58 / 66 / 67% of cases in copies 1 to 4 (0-2% for control directions) and barely moves H_2. "One piece" does so in only 17 / 11 / 14 / 46%, so it is part of the count and not all of it.
+**A way of counting pieces that we did not design.** By the third layer a linear readout of a vertex explains 84-87% of the variation in 1/(size of its piece) in all four copies; untrained, about 0%. Summed over vertices this is H₀. Pushing the final states along that direction by "two pieces" raises H₀ by exactly one in 75 / 58 / 66 / 67% of cases in copies 1 to 4 (0-2% for control directions) and barely moves H₂. "One piece" does so in only 17 / 11 / 14 / 46%, so it is part of the count and not all of it.
 
 ![Each vertex carries one over the size of its piece; the sum is the number of pieces](figures/one_over_size.svg)
 
 (A sketch: real pieces have more vertices, and the network's numbers are only approximately these.)
 
-**The same for H_1 and H_2** (`plain_shares.py`, added 2026-12-24; closed surfaces and surfaces with boundary together, scored on surfaces not used for the fit). Each vertex can carry a *share* of each Betti number:
-(Betti number of its piece)/(size of its piece). For H_2 that is 1/size if the piece is closed and 0 otherwise. Share of variation a linear readout explains, in copies 1 / 2 / 3 / 4:
+**The same for H₁ and H₂** (`plain_shares.py`, added 2026-12-24; closed surfaces and surfaces with boundary together, scored on surfaces not used for the fit). Each vertex can carry a *share* of each Betti number:
+(Betti number of its piece)/(size of its piece). For H₂ that is 1/size if the piece is closed and 0 otherwise. Share of variation a linear readout explains, in copies 1 / 2 / 3 / 4:
 
 | share | after layer 1 (copy 1) | after layer 3 | untrained, after layer 3 |
 |---|---|---|---|
-| H_0 | 77% | 87 / 86 / 87 / 88% | 7% |
-| H_1 | 38% | 75 / 73 / 80 / 75% | none |
-| H_2 | 81% | 88 / 87 / 85 / 90% | none |
+| H₀ | 77% | 87 / 86 / 87 / 88% | 7% |
+| H₁ | 38% | 75 / 73 / 80 / 75% | none |
+| H₂ | 81% | 88 / 87 / 85 / 90% | none |
 
-So all three are there, H_1 somewhat less exactly and one layer later. A readout given only 1/size, the number of neighbours and whether the vertex is on the boundary explains 5% of the H_1 share and 42% of the H_2 share.
+So all three are there, H₁ somewhat less exactly and one layer later. A readout given only 1/size, the number of neighbours and whether the vertex is on the boundary explains 5% of the H₁ share and 42% of the H₂ share.
 
 **Are they used?** (`plain_shares_use.py`, `plain_shares_degree.py`; 1,000 validation surfaces.) Each share is pushed at the end by a total of 2, the other two held fixed. How often does each answer go up, in copies 1 / 2 / 3 / 4?
 
-| pushed | H_0 goes up | H_1 goes up | H_2 goes up |
+| pushed | H₀ goes up | H₁ goes up | H₂ goes up |
 |---|---|---|---|
-| H_0 share | **78 / 62 / 65 / 85%** | 12 / 11 / 6 / 23% | 2 / 1 / 3 / 6% |
-| H_1 share | 1 / 2 / 2 / 1% | **32 / 27 / 28 / 44%** | 1 / 1 / 1 / 0% |
-| H_2 share | 1 / 1 / 1 / 1% | 0 / 2 / 1 / 2% | **45 / 53 / 33 / 58%** |
+| H₀ share | **78 / 62 / 65 / 85%** | 12 / 11 / 6 / 23% | 2 / 1 / 3 / 6% |
+| H₁ share | 1 / 2 / 2 / 1% | **32 / 27 / 28 / 44%** | 1 / 1 / 1 / 0% |
+| H₂ share | 1 / 1 / 1 / 1% | 0 / 2 / 1 / 2% | **45 / 53 / 33 / 58%** |
 | best of 4 random directions of the same length, on the answer in question | 7 / 8 / 1 / 1% | 1 / 1 / 1 / 1% | 0 / 1 / 1 / 0% |
 
-- **H_2: used, like H_0.** The push moves H_2 and nothing else. Erasing the share costs H_2 6-12 points and H_0 and H_1 at most 3.
-- **H_1: the push works, but it is not a signal of its own.** The direction for "number of neighbours" raises H_1 just as often (28-56% at the same length). The two directions nearly coincide (cosine 0.75-0.83, and still 0.66-0.72 when each is fitted with the other held fixed).
-  With the number of neighbours held fixed, a push of 2 raises H_1 in only 13-27%, a push of 3 in 39-53%. More neighbours means less curvature, so a smaller Euler characteristic and a larger H_1. It is natural that they share a direction, but we cannot say which of the two the network reads.
-- **Erasing the H_1 share proves little.** It costs H_1 9-18 points and the others at most 1, but erasing random readable signals often costs H_1 as much or more. H_1 is the easiest answer to break.
+- **H₂: used, like H₀.** The push moves H₂ and nothing else. Erasing the share costs H₂ 6-12 points and H₀ and H₁ at most 3.
+- **H₁: the push works, but it is not a signal of its own.** The direction for "number of neighbours" raises H₁ just as often (28-56% at the same length). The two directions nearly coincide (cosine 0.75-0.83, and still 0.66-0.72 when each is fitted with the other held fixed).
+  With the number of neighbours held fixed, a push of 2 raises H₁ in only 13-27%, a push of 3 in 39-53%. More neighbours means less curvature, so a smaller Euler characteristic and a larger H₁. It is natural that they share a direction, but we cannot say which of the two the network reads.
+- **Erasing the H₁ share proves little.** It costs H₁ 9-18 points and the others at most 1, but erasing random readable signals often costs H₁ as much or more. H₁ is the easiest answer to break.
 - **The dose does not match.** For all three, a push of 1 works far less often than a push of 2, and a push of 2 rarely adds 2. So the network does not simply read off the sums.
 
-**What did not replicate.** In the continued model, removing about 125 neurons shared by H_0 and H_2 broke both (about 53% and 62%, controls about 99% and 98%). In copies 1 and 2 the shared neurons overlap as much (55-62%, chance 20-27%), but removing them costs at most about 4 points on H_0 and 2 on H_2. The strong effect belongs to that one network.
+**What did not replicate.** In the continued model, removing about 125 neurons shared by H₀ and H₂ broke both (about 53% and 62%, controls about 99% and 98%). In copies 1 and 2 the shared neurons overlap as much (55-62%, chance 20-27%), but removing them costs at most about 4 points on H₀ and 2 on H₂. The strong effect belongs to that one network.
 
-**What this says about hypothesis 2.** Reuse: yes in the weak sense, since the three answers depend on the same early heads. Separable parts: only for H_1, one head, and only in three copies of four. The most reliable finding is the counting signal, present in all four. It is not the designed structure: no minima, saddles or copies of one module.
+**What this says about hypothesis 2.** Reuse: yes in the weak sense, since the three answers depend on the same early heads. Separable parts: only for H₁, one head, and only in three copies of four. The most reliable finding is the counting signal, present in all four. It is not the designed structure: no minima, saddles or copies of one module.
 
-**Limits.** Four fresh networks of one size. The tests were chosen as we went; only the H_1 head was predicted in advance, and that prediction failed in one copy. Copy 4 may do the same job with several heads; this was not tested. H_1 is the easiest answer to break. What the H_1 head computes is not known. Heads that every answer needs may simply be reading the input, which is a weak kind of reuse.
+**Limits.** Four fresh networks of one size. The tests were chosen as we went; only the H₁ head was predicted in advance, and that prediction failed in one copy. Copy 4 may do the same job with several heads; this was not tested. H₁ is the easiest answer to break. What the H₁ head computes is not known. Heads that every answer needs may simply be reading the input, which is a weak kind of reuse.
 
 ## 11. Fixed wiring, nothing pre-trained: does forced reuse create the module? (`reuse_experiment.py`)
 
@@ -281,7 +281,7 @@ it does not say what the answer should be. All 20 runs were then repeated.
 
 **Results** (averages over 5 seeds, matched test, %):
 
-| G | weights | start | module found | all three right | H_0 / H_1 / H_2 |
+| G | weights | start | module found | all three right | H₀ / H₁ / H₂ |
 |---|---|---|---|---|---|
 | original | separate | usual | 0 of 5 | 46.9 | 90.8 / 71.9 / 60.1 |
 | original | separate | new | 0 of 5 | 55.1 | 62.7 / 77.3 / 100 |
@@ -297,10 +297,10 @@ For comparison, counts lookup: 46.1. Pre-trained G, same wiring: 99.97.
 ![Share of each kind of vertex labelled correctly, for the eight ways of training](figures/reuse_grid.svg)
 
 - **No run of 40 found the module, and none ever labelled a minimum correctly.** The repair was not enough: the answer for an empty graph now moves, but in the shared runs with the new start it moves the wrong way (minima are called saddles about 93% of the time).
-- **Those same runs get nearly everything else.** On average they label 99.9% of ordinary vertices, 93% of saddles and 80% of maxima correctly (100% in four seeds, 0% in one). Correct *only the minima* by hand, with no further training, and H_0 rises from 53-55% to 76-97% (`reuse_inspect.py --empty`, first 1,000 test surfaces). The hand correction has a cost: H_2 drops to 89-91% (30% in the seed that misses the maxima), because the rest of the network had adapted to the wrong labels. With separate weights the same correction does not help.
-- **Sharing helps the part that counts pieces for H_0.** In an otherwise exact network it is right on 72% of surfaces with shared weights, and 25% with separate ones (new start, repaired G). With separate weights it never gets good examples to learn from; a shared module can learn them in its other two jobs.
+- **Those same runs get nearly everything else.** On average they label 99.9% of ordinary vertices, 93% of saddles and 80% of maxima correctly (100% in four seeds, 0% in one). Correct *only the minima* by hand, with no further training, and H₀ rises from 53-55% to 76-97% (`reuse_inspect.py --empty`, first 1,000 test surfaces). The hand correction has a cost: H₂ drops to 89-91% (30% in the seed that misses the maxima), because the rest of the network had adapted to the wrong labels. With separate weights the same correction does not help.
+- **Sharing helps the part that counts pieces for H₀.** In an otherwise exact network it is right on 72% of surfaces with shared weights, and 25% with separate ones (new start, repaired G). With separate weights it never gets good examples to learn from; a shared module can learn them in its other two jobs.
 - **Sharing does not give better final answers.** At either start and with either G, shared weights score lower than separate ones.
-- **The start decides which answer is learned.** Usual start, separate weights: H_0 in 8 runs of 10, H_2 in none. New start: H_2 in all 20 runs, H_0 in one.
+- **The start decides which answer is learned.** Usual start, separate weights: H₀ in 8 runs of 10, H₂ in none. New start: H₂ in all 20 runs, H₀ in one.
 - **One run solved the task from scratch:** separate weights, new start, repaired G, seed 4: 99.8%. It does so with a quiet signal: P(minimum) is about 0.24 at true minima and at most 0.07 elsewhere, which the next part has learned to read. Limited to yes/no answers it falls to 5%. So the fixed wiring *can* be trained from scratch, rarely, and without the designed roles.
 
 **What this says.** Neither the wiring nor forced reuse was enough *without any hint*. The nearest miss is the shared module with the new start, where
@@ -336,7 +336,7 @@ are critical, or about the roles. Everything else is as in section 11: fixed wir
 Width 56 gives the shared G about as many parameters (64,560) as three separate ones (69,264). Pre-trained G, for comparison: 99.97.
 
 - **One fact is nearly enough to replace pre-training here.** With separate weights all ten runs solve the task, five of them on fresh seeds after the result was predicted.
-- **It needs the new start as well.** With the usual start the fact fixes the minima and H_0, but not saddles, ordinary vertices or H_2.
+- **It needs the new start as well.** With the usual start the fact fixes the minima and H₀, but not saddles, ordinary vertices or H₂.
 - **The designed roles often appear, not always.** In five of those ten runs the detector labels at least 95% of every kind correctly. The others mislabel many
   saddles and still answer correctly. In at least two runs the detector gives the exact ranks of all 14 of the most common lower links, though it was never told them.
 - **Larger surfaces.** Closed surfaces given as graphs, first 1,000 matched examples (`reuse_larger.py`). The ten separate runs: 99.4-99.8% at 14-40 vertices, 82-91% at 41-60. The four solved shared runs of width 56: 98.9-99.3%
@@ -354,7 +354,7 @@ show it. If one node shows only a small part of the domain, training there can p
   otherwise exact network, and the whole network with yes/no answers scores 65-89%.
 - **It is not a general graph module.** On random graphs its number of components is right 49-76% of the time in the solved runs, against 100% for pre-trained G.
 
-**What was not reached.** By the strict rule fixed in section 11 (95% with yes/no answers) *no run finds the module*. The best is 89%. The rule is harsh on H_1, whose Euler count needs exact ranks at every
+**What was not reached.** By the strict rule fixed in section 11 (95% with yes/no answers) *no run finds the module*. The best is 89%. The rule is harsh on H₁, whose Euler count needs exact ranks at every
 vertex: one run labels every kind correctly but writes each maximum as "1 component, 2 loops", and scores 3%.
 
 **What did not work.** Passing on only yes/no answers in half of the training batches (`--yesno`, 10 runs) made training unstable: the error grew, and the average accuracy was 5-10%. This says nothing about the idea with a better method.
@@ -373,12 +373,12 @@ Reproduce: `experiments/small_hints.sh`, `experiments/one_fact_checks.sh`, then 
 **Question.** Sections 11 and 12 fixed the wiring; section 6 fixed the parts. What if both are blank?
 
 **Setup.** Three blank modules (width 56), with the new start, the one fact and surfaces of up to 6 pieces. By trial and error the network chooses: which module works in each of
-the three places (every distinct module costs a little), what the nodes and connectors of the H_0 and H_2 graphs are, which way to walk, whether to subtract 1 for a
-boundary, and one of 27 formulas for H_1. The choices are fixed after half of the 8,000 steps. Still given: the sweep, lower links, steepest paths and the menu.
+the three places (every distinct module costs a little), what the nodes and connectors of the H₀ and H₂ graphs are, which way to walk, whether to subtract 1 for a
+boundary, and one of 27 formulas for H₁. The choices are fixed after half of the 8,000 steps. Still given: the sweep, lower links, steepest paths and the menu.
 
 **Results** (matched test, 5 seeds each; "solved" is at least 99%):
 
-| what is learned | solved | all three right | H_0, H_1, H_2 (average) | modules used |
+| what is learned | solved | all three right | H₀, H₁, H₂ (average) | modules used |
 |---|---|---|---|---|
 | wiring only, perfect parts (pilot, 4 seeds, 600 steps) | 4 of 4 found the right wiring | | | |
 | parts and which module goes where, no cost | 4 of 5 | 95.6 | 99.98, 96.8, 97.1 | one in 2 runs, two in 3 |
@@ -387,33 +387,33 @@ boundary, and one of 27 formulas for H_1. The choices are fixed after half of th
 
 - **Networks can choose to reuse a module.** Given the wiring and three blank modules, 6 of 10 runs put one module in all three places, and 5 of those 6 solve the task.
   The runs that used two shared one module between the two counting jobs and kept another for finding critical points.
-- **With the wiring open as well, every run fails in the same way.** All five find the right wiring for H_0, one of 36. All five then choose the *same* other wiring for H_2, and set H_1 = H_0.
+- **With the wiring open as well, every run fails in the same way.** All five find the right wiring for H₀, one of 36. All five then choose the *same* other wiring for H₂, and set H₁ = H₀.
 
-**The wiring for H_2 is not wrong: it is another theorem.** Close the boundary with a cone; then H_2 is the number of pieces of the result, minus 1 if there was a boundary. The runs count those pieces
-with the *minima*, walking down, as for H_0. We had designed a count with the maxima. For theirs to work, connectors must fire at saddles, through the "has a loop" signal, although the
+**The wiring for H₂ is not wrong: it is another theorem.** Close the boundary with a cone; then H₂ is the number of pieces of the result, minus 1 if there was a boundary. The runs count those pieces
+with the *minima*, walking down, as for H₀. We had designed a count with the maxima. For theirs to work, connectors must fire at saddles, through the "has a loop" signal, although the
 link of a saddle has no loop. Firing at other non-minima does no harm.
 
-![Two correct ways to H_2, and what each leaves for H_1](figures/shortcut.svg)
+![Two correct ways to H₂, and what each leaves for H₁](figures/shortcut.svg)
 
-**Check** (`selfwire_inspect.py`, first 1,000 test surfaces). With exact parts this wiring gets 86.5% on H_2. If the exact detector is changed to report a loop at saddles too, H_2 is right on 100%, and
+**Check** (`selfwire_inspect.py`, first 1,000 test surfaces). With exact parts this wiring gets 86.5% on H₂. If the exact detector is changed to report a loop at saddles too, H₂ is right on 100%, and
 the Euler count is right on 0%. In the five trained networks the detector recognizes minima exactly and is blurred elsewhere, and the Euler count is right on 0-19%.
 
-So each answer found a locally good method, and the methods do not fit together. The H_2 method needs a detector that is wrong in exactly the way that ruins H_1.
-A likely reason that it stays there, not tested: the choices for H_2 are rewarded only for H_2, and once the H_1 formula drops the Euler count, nothing asks the detector for exact numbers any more.
+So each answer found a locally good method, and the methods do not fit together. The H₂ method needs a detector that is wrong in exactly the way that ruins H₁.
+A likely reason that it stays there, not tested: the choices for H₂ are rewarded only for H₂, and once the H₁ formula drops the Euler count, nothing asks the detector for exact numbers any more.
 
 **Attempts at a fix** (`experiments/selfwire_pilots.sh`: two spare seeds each, stopped at step 4,000 when the choices would be fixed). Rule set beforehand: go on to five fresh seeds only if a
 version finds the complete right wiring. None did, so the search stopped here.
 
 | version | right wiring | what it chose |
 |---|---|---|
-| every choice rewarded for all three answers | 0 of 2 | the same shortcut, H_1 = H_0 |
-| the H_1 formula sees the true H_0 and H_2 while exploring | 0 of 2 | the same shortcut; H_1 = H_0 once, H_1 = H_0 - Euler count once |
-| the same, and a free choice of module for the Euler count | 0 of 2 | the same shortcut; H_1 = H_0 - Euler count both times |
+| every choice rewarded for all three answers | 0 of 2 | the same shortcut, H₁ = H₀ |
+| the H₁ formula sees the true H₀ and H₂ while exploring | 0 of 2 | the same shortcut; H₁ = H₀ once, H₁ = H₀ - Euler count once |
+| the same, and a free choice of module for the Euler count | 0 of 2 | the same shortcut; H₁ = H₀ - Euler count both times |
 | all of these | 0 of 2 | the same |
 
-With true H_0 and H_2 the network usually starts to use the Euler count, but leaves out H_2, and H_1 then ends at 50-58% on the matched test. The separate module for the Euler count was a fair chance to
+With true H₀ and H₂ the network usually starts to use the Euler count, but leaves out H₂, and H₁ then ends at 50-58% on the matched test. The separate module for the Euler count was a fair chance to
 undo the conflict, but all four of those runs ended with one module everywhere, so they do not show what a truly separate one would do. The price on modules may be the reason; it was not varied.
-All eight runs chose the shortcut for H_2, as did the five full runs: 13 of 13.
+All eight runs chose the shortcut for H₂, as did the five full runs: 13 of 13.
 
 **What this says about the hypotheses.** Reuse arose by choice, most reliably with a small price on extra modules. The designed wiring did not arise, although the same learner finds it
 within 600 steps when the parts are perfect. The obstacle is learning both at once. This fits section 7, where learning everything at once also did worst.
@@ -432,7 +432,7 @@ within 600 steps when the parts are perfect. The obstacle is learning both at on
   act on accuracy only through those choices.
 - **Without any price, similar jobs share a module.** 17 of 20 runs use one module for both counting jobs and another for finding critical points; a random choice would do so in 22%. None uses three modules.
   Over all prices, all 24 runs with two modules divide the work this way (prediction 58), and all 24 are solved. That the jobs share *because* they are similar is the natural explanation, not a tested one.
-- **Every failure uses one module**: 25 of 36 such runs are solved. The 11 others end at 56-80%, with H_0 right and H_1 and H_2 wrong. When one module works, it works as well as two (99.95% against 99.98%).
+- **Every failure uses one module**: 25 of 36 such runs are solved. The 11 others end at 56-80%, with H₀ right and H₁ and H₂ wrong. When one module works, it works as well as two (99.95% against 99.98%).
 - **More training did not rescue them.** The runs were first stopped at step 4,000 (`experiments/selfwire_price.sh`), when 12 were below 99%. Only 1 of the 12 recovered in the second half. A different or longer
   learning-rate schedule was not tried, and why some runs with one module get stuck is not known.
 
@@ -454,7 +454,7 @@ Share of graphs with pieces and loops both right, solved runs only. "Links": the
 | section 13, critical points only (24) | 83 (69-100) | 45 (32-54) |
 | section 13, both counting jobs (24) | 21 (6-29) | 20 (2-29) |
 | section 12, critical points (10) | 76 (38-92) | 24 (14-30) |
-| section 12, counting for H_0 (10) / for H_2 (10) | 22 / 26 | 13 / 14 |
+| section 12, counting for H₀ (10) / for H₂ (10) | 22 / 26 | 13 / 14 |
 
 - **None is a general G.** The loop answer is trained only in the first place, where a graph never has more than one loop. In the other two places it is ignored. The counting places see few and small graphs, mostly with 2 to 5 vertices.
 - **One module everywhere comes closest, for pieces of small graphs.** 14 of the 25 are right on all 64 labelled graphs with 4 vertices, 12 on at least 95% of the 1,024 with 5. Four are right on all 917 links.
@@ -489,8 +489,8 @@ Training on surfaces left something useful for general graphs, mostly for pieces
 | raw graph (5 seeds, from the table above) | 68 | 77 | 80 |
 | untrained module of width 32 (5) | 64 | 72 | 74 |
 | critical-point part (10) | 74 | 77 | 78 |
-| counting part for H_0 (10) | 50 | 55 | 59 |
-| counting part for H_2 (10) | 54 | 59 | 62 |
+| counting part for H₀ (10) | 50 | 55 | 59 |
+| counting part for H₂ (10) | 54 | 59 | 62 |
 
 The critical-point parts give a small network a head start at the smallest width only. The counting parts do worse than an untrained module of the same shape: training on surfaces seems to have discarded information about general graphs. (Why was not tested.)
 
@@ -550,7 +550,7 @@ Reproduce: `experiments/stability.sh 7`, then with `eps` and with `slow` as seco
 
 **Question.** The assembled network of section 4 has three learned uses of G; everything else is code we wrote. Can trained networks do those steps too?
 
-**Setup.** Each operation on values is done by a small network trained only on that operation: is u lower than v; "a and b" and "a and not b"; reading G's answer as minimum, saddle or maximum; counting the vertices seen so far (to put them in G's first slots); choosing between two values (the boundary shift); and two linear layers for the Euler characteristic and for H_1, fitted by least squares.
+**Setup.** Each operation on values is done by a small network trained only on that operation: is u lower than v; "a and b" and "a and not b"; reading G's answer as minimum, saddle or maximum; counting the vertices seen so far (to put them in G's first slots); choosing between two values (the boundary shift); and two linear layers for the Euler characteristic and for H₁, fitted by least squares.
 18,023 parameters in all, trained in about a minute and a half. G is the pre-trained one. Nothing is trained after assembly. Steepest paths are found by composing "one step down" with itself, using the "and" network and a maximum.
 
 **Still by hand:** which entry feeds which network, and where maxima and sums are taken. So the operations are learned and the wiring is not.
@@ -576,7 +576,7 @@ Reproduce: `flag_experiment.py data`, `morse_experiment.py data`, then `neural_s
 
 **Question.** Section 16 used a few very small gate networks, shared between several boxes of the diagram. Can each box be one network of its own?
 
-**Setup.** One module per box, with its own weights: build lower links (a height comparison and a recurrent network that fills D's input slots), label points, build graph, compute H_1, and a step for
+**Setup.** One module per box, with its own weights: build lower links (a height comparison and a recurrent network that fills D's input slots), label points, build graph, compute H₁, and a step for
 surfaces with boundary. "Build graph" passes messages along edges: each point listens to the neighbour it scores highest (the score is learned from "pick the lowest"), six times squared, then saddles pass
 on the ends they reach. One such module serves both minima and maxima. D is the pre-trained one. Each part is taught from correct answers on its own job; nothing is trained after assembly.
 
@@ -590,7 +590,7 @@ this shows that each box can be packaged as a network, not that a general-purpos
 | plain graphs, 14-40 vertices, first 500 | 100% | 100% |
 | plain graphs, 41-60 vertices, first 300 | 100% | 99.67% |
 
-Parameters: D 23,056; build graph 9,262; label points 7,540; build lower links 6,892; boundary 1,217; compute H_1 4; total 47,971.
+Parameters: D 23,056; build graph 9,262; label points 7,540; build lower links 6,892; boundary 1,217; compute H₁ 4; total 47,971.
 - Predictions 74 and 75 hold.
 - **The new parts matter.** With one network inside "build graph" re-randomized, the share right on 300 matched-test surfaces falls to 11% (step score), 21% ("was there a message?") or 87% (height comparison).
 - It runs about 40 times faster than section 16's version, because messages are matrix products rather than a network call per entry.
@@ -601,10 +601,10 @@ Parameters: D 23,056; build graph 9,262; label points 7,540; build lower links 6
 **Question.** In sections 16 and 17 much of the algorithm was still code inside the boxes (following paths, joining saddles, filling D's slots). Can general networks learn whole boxes?
 
 **Setup.** "Build lower links" and "build graph" are transformers over the surface's points, told which pairs share an edge, followed by ten output slots; nothing in them is specific to the algorithm. Each is taught
-from the correct output of its own box. "Label points" is a small network applied to each point, with one summed output for chi. "Compute H_1" is one linear layer. D is the pre-trained one. No training after assembly.
+from the correct output of its own box. "Label points" is a small network applied to each point, with one summed output for chi. "Compute H₁" is one linear layer. D is the pre-trained one. No training after assembly.
 
 **Still by hand:** which box feeds which, in what format; running the links box and D once per point and the graph box once for minima and once for maxima (a flag tells it which); rounding graph outputs to yes/no;
-the choice of what each box is taught (for H_2 the graph box learns to leave out the piece that holds the boundary point, so no separate boundary step is needed). The graph box also reads the surface's edges
+the choice of what each box is taught (for H₂ the graph box learns to leave out the piece that holds the boundary point, so no separate boundary step is needed). The graph box also reads the surface's edges
 directly, an arrow the post's diagram does not draw.
 
 **Results.**
@@ -613,10 +613,10 @@ directly, an arrow the post's diagram does not draw.
 | build lower links | 420,434 | 12,000 steps, 20 minutes | graph exactly right at 100% of the points of 200 test surfaces |
 | build graph | 620,962 | 30,000 steps, 77 minutes | graph exactly right 98.3% (minima), 99.2% (maxima); piece count right 100% |
 | label points | 7,683 | seconds to minutes | every label right on 99.9% of surfaces |
-| compute H_1 | 24 | least squares | |
+| compute H₁ | 24 | least squares | |
 | D | 23,056 | pre-trained | |
 
-**Assembled, matched test (3,000 surfaces, 14-24 vertices): all three right 99.77%** (H_0 99.93, H_1 99.77, H_2 99.93). By hand: 99.97%. Predictions 76 and 77 hold.
+**Assembled, matched test (3,000 surfaces, 14-24 vertices): all three right 99.77%** (H₀ 99.93, H₁ 99.77, H₂ 99.93). By hand: 99.97%. Predictions 76 and 77 hold.
 - About 1.07 million parameters, against about 48,000 in section 17.
 - The plain transformer of section 8 (900k) was taught only the three final numbers; these boxes are each taught their own intermediate answers. The two results are not a like-for-like comparison.
 **Limits.** One training seed, and one run of each box. The networks take at most 25 points, so larger surfaces were not tested. The box results are on a few hundred surfaces.
@@ -643,7 +643,7 @@ graphs. `Single` wires the boxes into one module. Nothing is trained after assem
 | plain transformer, 12 layers, marked (1 run) | 1,699,278 | 99.2% | 74.6% |
 | best wiring on the menu, exact code around G (section 6) | | 100% | 99.7% |
 
-Smallest single network by box: graph 212,906; links 79,746; D 65,980; label points 6,339; compute H_1 36.
+Smallest single network by box: graph 212,906; links 79,746; D 65,980; label points 6,339; compute H₁ 36.
 - Predictions 78 to 80 hold.
 - The single network is 2.5 to 4.7 times smaller than the 12-layer transformer.
 - On the sizes trained on (14-40), the 12-layer transformer is slightly better. On 41-60, which no network trained on, the single network is better.
@@ -682,8 +682,8 @@ other. It has no output or class tokens, so its token set and masks are simpler 
 | plain transformer, one token per vertex pair, 12 layers | final answers | 824,350 | 99.7% | 63.0% |
 | plain transformer, one token per vertex, 12 layers | final answers | 1,699,278 | 99.2% | 74.6% |
 
-- On the sizes trained on it is the best of these, and better than the design itself. It does not carry over to 41-60: there H_0 is 95.9%, H_2 97.6%, H_1 64.8%. Prediction 83 (better than 74.6%) fails.
-- Why H_1 in particular does not carry over was not examined. Neither was whether any of the design can be found inside.
+- On the sizes trained on it is the best of these, and better than the design itself. It does not carry over to 41-60: there H₀ is 95.9%, H₂ 97.6%, H₁ 64.8%. Prediction 83 (better than 74.6%) fails.
+- Why H₁ in particular does not carry over was not examined. Neither was whether any of the design can be found inside.
 - One training run. It saw about 576,000 surfaces, against 2.3 million for the 12-layer vertex transformer.
 
 ## 21. Looking inside the two 12-layer transformers (`plain_probe.py`)
@@ -698,17 +698,17 @@ other. It has no output or class tokens, so its token set and masks are simpler 
 | a saddle joins minima v and w (same piece) | 0.641 | 0.745 |
 | same, predicted from graph distance alone | | 0.779 |
 | same piece | 0.715 | 0.975 |
-| share of H_0 / H_1 / H_2 (Betti number of the piece over its size) | 0.00 / 0.00 / 0.02 | 0.93 / 0.78 / 0.92 |
+| share of H₀ / H₁ / H₂ (Betti number of the piece over its size) | 0.00 / 0.00 / 0.02 | 0.93 / 0.78 / 0.92 |
 
 The vertex model is the same in kind: minimum, saddle and maximum labels read as well untrained (0.99 / 0.82 / 0.96 against 0.99 / 0.82 / 0.99), and shares appear with training (0.92 / 0.88 / 0.95).
 
 **Switching heads off** (output replaced by its average; 200 surfaces).
 - In both models the first layer matters for all three answers.
-- Some heads matter mainly for H_1. Pair model: two row heads of layer 2 cost H_1 69 and 53 points and H_0, H_2 under 1; heads in layers 7 and 9 cost 5-10. Vertex model: two heads of layer 1, 36 and 12 points.
-- No head matters mainly for H_0 or for H_2. Most heads can be removed singly with little effect (11 of 144 in the pair model and 5 of 48 in the vertex model cost more than 5 points on some answer).
+- Some heads matter mainly for H₁. Pair model: two row heads of layer 2 cost H₁ 69 and 53 points and H₀, H₂ under 1; heads in layers 7 and 9 cost 5-10. Vertex model: two heads of layer 1, 36 and 12 points.
+- No head matters mainly for H₀ or for H₂. Most heads can be removed singly with little effect (11 of 144 in the pair model and 5 of 48 in the vertex model cost more than 5 points on some answer).
 
 **Reading.** No sign of lower links, steepest paths or the two graphs. What training adds is connectivity and per-vertex shares of the three numbers, as in §10. Predictions 84 to 86 hold.
-**Limits.** A linear readout cannot show that a quantity is absent in some other form. Head removal was not compared with random removals of equal size, and H_1 is the easiest answer to break. One model of each kind.
+**Limits.** A linear readout cannot show that a quantity is absent in some other form. Head removal was not compared with random removals of equal size, and H₁ is the easiest answer to break. One model of each kind.
 
 ## Files
 

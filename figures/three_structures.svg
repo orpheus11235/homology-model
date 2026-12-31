@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" width="860" height="350" role="img" font-family="Liberation Sans, Arial, Helvetica, sans-serif"><title>Three kinds of inside: our design, a tangle, and what we found</title><defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.8 L9,5 L0,9.2 z" fill="#5c5c5c"/></marker></defs><rect width="860" height="350" fill="#ffffff"/><text x="145.0" y="28.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">what we designed</text>
 <rect x="32.0" y="238.0" width="56.0" height="34.0" rx="6" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="60.0" y="260.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">H_0</text>
+<text x="60.0" y="260.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">H₀</text>
 <rect x="117.0" y="238.0" width="56.0" height="34.0" rx="6" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="145.0" y="260.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">H_1</text>
+<text x="145.0" y="260.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">H₁</text>
 <rect x="202.0" y="238.0" width="56.0" height="34.0" rx="6" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="230.0" y="260.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">H_2</text>
+<text x="230.0" y="260.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">H₂</text>
 <text x="430.0" y="28.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">no structure</text>
 <rect x="317.0" y="238.0" width="56.0" height="34.0" rx="6" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="345.0" y="260.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">H_0</text>
+<text x="345.0" y="260.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">H₀</text>
 <rect x="402.0" y="238.0" width="56.0" height="34.0" rx="6" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="430.0" y="260.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">H_1</text>
+<text x="430.0" y="260.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">H₁</text>
 <rect x="487.0" y="238.0" width="56.0" height="34.0" rx="6" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="515.0" y="260.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">H_2</text>
+<text x="515.0" y="260.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">H₂</text>
 <text x="715.0" y="28.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">what we found</text>
 <rect x="602.0" y="238.0" width="56.0" height="34.0" rx="6" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="630.0" y="260.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">H_0</text>
+<text x="630.0" y="260.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">H₀</text>
 <rect x="687.0" y="238.0" width="56.0" height="34.0" rx="6" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="715.0" y="260.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">H_1</text>
+<text x="715.0" y="260.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">H₁</text>
 <rect x="772.0" y="238.0" width="56.0" height="34.0" rx="6" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="800.0" y="260.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">H_2</text>
+<text x="800.0" y="260.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">H₂</text>
 <rect x="100.0" y="60.0" width="90.0" height="46.0" rx="8" fill="#fde6da" stroke="#f47230" stroke-width="1.5"/>
 <text x="145.0" y="89.3" font-size="18" fill="#191919" text-anchor="middle" font-weight="600">G</text>
 <rect x="22.0" y="150.0" width="76.0" height="46.0" rx="8" fill="#fde6da" stroke="#f47230" stroke-width="1.5"/>
@@ -91,7 +91,7 @@
 <text x="715.0" y="81.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">shared heads</text>
 <text x="715.0" y="99.7" font-size="13" fill="#5c5c5c" text-anchor="middle">in the first layers</text>
 <rect x="667.0" y="152.0" width="96.0" height="46.0" rx="8" fill="#dcebfb" stroke="#257de0" stroke-width="1.5" stroke-dasharray="5 4"/>
-<text x="715.0" y="180.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_1 head</text>
+<text x="715.0" y="180.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₁ head</text>
 <line x1="647.0" y1="113.0" x2="630.0" y2="232.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <line x1="783.0" y1="113.0" x2="800.0" y2="232.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <line x1="715.0" y1="113.0" x2="715.0" y2="148.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
@@ -101,4 +101,4 @@
 <text x="430.0" y="302.0" font-size="14" fill="#5c5c5c" text-anchor="middle">every part matters a bit</text>
 <text x="430.0" y="320.9" font-size="14" fill="#5c5c5c" text-anchor="middle">for every answer</text>
 <text x="715.0" y="302.0" font-size="14" fill="#5c5c5c" text-anchor="middle">a common core; in 3 of 4</text>
-<text x="715.0" y="320.9" font-size="14" fill="#5c5c5c" text-anchor="middle">copies, one H_1 part</text></svg>
+<text x="715.0" y="320.9" font-size="14" fill="#5c5c5c" text-anchor="middle">copies, one H₁ part</text></svg>

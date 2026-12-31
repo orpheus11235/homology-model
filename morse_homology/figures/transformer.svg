@@ -49,7 +49,7 @@
 <text x="190.0" y="346.0" font-size="18" fill="#191919" text-anchor="middle">+</text>
 <line x1="190.0" y1="355.0" x2="190.0" y2="378.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <rect x="70.0" y="382.0" width="240.0" height="38.0" rx="8" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="190.0" y="406.2" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_0, H_1, H_2</text>
+<text x="190.0" y="406.2" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₀, H₁, H₂</text>
 <text x="530.0" y="62.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600">Token</text>
 <text x="530.0" y="82.0" font-size="14" fill="#5c5c5c" text-anchor="start">A vector of 128 numbers. It starts as the</text>
 <text x="530.0" y="100.9" font-size="14" fill="#5c5c5c" text-anchor="start">vertex's row of the adjacency matrix.</text>

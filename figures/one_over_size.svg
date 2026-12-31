@@ -37,7 +37,7 @@
 <line x1="649.0" y1="130.0" x2="700.0" y2="130.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <rect x="705.0" y="95.0" width="135.0" height="70.0" rx="8" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
 <text x="772.5" y="126.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">2 pieces</text>
-<text x="772.5" y="144.7" font-size="13" fill="#5c5c5c" text-anchor="middle">H_0 = 2</text>
+<text x="772.5" y="144.7" font-size="13" fill="#5c5c5c" text-anchor="middle">H₀ = 2</text>
 <text x="515.0" y="205.0" font-size="14" fill="#5c5c5c" text-anchor="start">A vertex only has to know how big its own</text>
 <text x="515.0" y="223.9" font-size="14" fill="#5c5c5c" text-anchor="start">piece is. No vertex needs to see the whole</text>
 <text x="515.0" y="242.8" font-size="14" fill="#5c5c5c" text-anchor="start">surface to get the total right.</text></svg>

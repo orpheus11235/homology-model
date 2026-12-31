@@ -21,6 +21,6 @@
 <text x="1044.0" y="115.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">layer 6</text>
 <line x1="1120.0" y1="110.0" x2="1138.0" y2="110.0" stroke="#5c5c5c" stroke-width="2" stroke-linecap="round" marker-end="url(#a)"/>
 <rect x="1142.0" y="68.0" width="52.0" height="84.0" rx="8" fill="#d5f4ed" stroke="#00b894" stroke-width="1.5"/>
-<text x="1168.0" y="92.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_0</text>
-<text x="1168.0" y="115.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_1</text>
-<text x="1168.0" y="138.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H_2</text></svg>
+<text x="1168.0" y="92.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₀</text>
+<text x="1168.0" y="115.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₁</text>
+<text x="1168.0" y="138.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">H₂</text></svg>
