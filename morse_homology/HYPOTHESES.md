@@ -348,7 +348,7 @@ directions the fact is still readable (0.90, from 0.94), so it is spread over th
 ## Learned masks: which parts does each Betti number need?
 
 Written 2026-12-23, before any comparison was seen (one short trial had been run: masks for H₀ and H₂, still shrinking,
-keeping 757 and 900 of 1,536 neurons). `plain_masks.py`: for each K, the smallest set of heads and neurons that keeps H_K right.
+keeping 757 and 900 of 1,536 neurons). `plain_masks.py`: for each K, the smallest set of heads and neurons that keeps H<sub>K</sub> right.
 
 - **Separable** if removing "needed for H₀ but not H₂" breaks H₀ and spares H₂, *and* the reverse.
 - **Reused** if the sets for H₀ and H₂ overlap more than chance *and* removing the overlap breaks both, much more than
